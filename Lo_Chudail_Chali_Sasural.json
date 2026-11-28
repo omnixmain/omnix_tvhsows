@@ -15,6 +15,16 @@
             "episodes": [
                 {
                     "seasonNumber": "1",
+                    "episodeNumber": "10",
+                    "duration": "24m",
+                    "episodeCode": "S1-E10",
+                    "episodeName": "Daamad Day Brings A New Mystery",
+                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030180/1795801026686237_LO_CHUDAIL_CHALI_SASURAL_EP_10_landscape_thumb.jpg",
+                    "updateDate": "28-11-2026",
+                    "episodeUrl": "https://www.sonyliv.com/shows/lo-chudail-chali-sasural-1790007924/daamad-day-brings-a-new-mystery-1090557064?watch=true"
+                },
+                {
+                    "seasonNumber": "1",
                     "episodeNumber": "9",
                     "duration": "24m",
                     "episodeCode": "S1-E9",
