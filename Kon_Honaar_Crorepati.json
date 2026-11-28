@@ -15,6 +15,16 @@
             "episodes": [
                 {
                     "seasonNumber": "5",
+                    "episodeNumber": "42",
+                    "duration": "64m",
+                    "episodeCode": "S5-E42",
+                    "episodeName": "Ravi Kishan Plays For Glory",
+                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030241/1795864705195198_KON_HONAR_CROREPATI_S05_EP_42_landscape_thumbnail.jpeg",
+                    "updateDate": "28-11-2026",
+                    "episodeUrl": "https://www.sonyliv.com/shows/kon-honaar-crorepati-1790007862/ravi-kishan-plays-for-glory-1090556087?watch=true"
+                },
+                {
+                    "seasonNumber": "5",
                     "episodeNumber": "41",
                     "duration": "61m",
                     "episodeCode": "S5-E41",
