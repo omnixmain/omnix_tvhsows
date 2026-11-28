@@ -2,7 +2,7 @@
     "tvShows": [
         {
             "name": "The Great Indian Kapil Show",
-            "banner": "https://occ-0-4875-2186.1.nflxso.net/dnm/api/v6/MgXQGyNr1xbI8tJSYiMWv5kXg5g/AAAABbuO8JI3Ips3FcAe3KETJVEPSdD0DbSnK3SLYAf0FtLecymslEuNs-jftUuodFyiGAWYxQsZIk8kF0ADhalffbGklBhY_o1YMl75XAIATbpoqShPDBshw8qFrg.webp?r=4b3",
+            "banner": "https://occ-0-4875-2186.1.nflxso.net/dnm/api/v6/MgXQGyNr1xbI8tJSYiMWv5kXg5g/AAAABWVfk-ggaB1879PiCYZn4g0oH6ZgZg26gEhb3jyhUCR2NfMEckeUNLjFS6_uUcu6qtLLZBH_WCdoFuUe3qvdSizv4YDa2VlQdh4uc6YR1Phq-v3K-A2pPhm8oA.webp?r=448",
             "genre": "Talk Shows, Comedies, Variety TV",
             "rating": "8.2",
             "year": "2026",
@@ -13,6 +13,16 @@
             "ottReleaseDate": "March 30, 2024",
             "description": "Comedian Kapil Sharma hosts this laugh-out-loud variety talk show with celebrity guests, hilarious antics and his signature supporting cast.",
             "episodes": [
+                {
+                    "seasonNumber": "5",
+                    "episodeNumber": "10",
+                    "duration": "1h 7m",
+                    "episodeCode": "S5-E10",
+                    "episodeName": "Acting Ke Powerhouse - Ashutosh Rana & Manoj Bajpayee",
+                    "episodeBanner": "https://occ-0-4875-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABURpCkosUdSBGMB9oj2F_VGnFTb-ZSRaalMWTzbzzpvOtDZbGdoZZfjnF4WspMegsiztyEVCHK6juTAdbjSpoc8gZ1Xar97XXKBya7QW4f5WzMOSO3qL7ggs.webp?r=281",
+                    "updateDate": "28-11-2026",
+                    "episodeUrl": ""
+                },
                 {
                     "seasonNumber": "5",
                     "episodeNumber": "9",
