@@ -15,6 +15,16 @@
             "episodes": [
                 {
                     "seasonNumber": "1",
+                    "episodeNumber": "21",
+                    "duration": "70m",
+                    "episodeCode": "S1-E21",
+                    "episodeName": "Chennai Express vs Khandani Dhurandhar",
+                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030242/1795865020387128_FAMILY_FULL_HOUSE_WITH_ROHIT_SHARMA_EP_21_landscape_thumbnail.jpeg",
+                    "updateDate": "28-11-2026",
+                    "episodeUrl": "https://www.sonyliv.com/shows/family-full-house-with-rohit-sharma-1790007851/chennai-express-vs-khandani-dhurandhar-1090557095?watch=true"
+                },
+                {
+                    "seasonNumber": "1",
                     "episodeNumber": "20",
                     "duration": "59m",
                     "episodeCode": "S1-E20",
