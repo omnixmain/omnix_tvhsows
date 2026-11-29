@@ -15,6 +15,16 @@
             "episodes": [
                 {
                     "seasonNumber": "1",
+                    "episodeNumber": "221",
+                    "duration": "24m",
+                    "episodeCode": "S1-E221",
+                    "episodeName": "Aparajita Alerts Rakshit",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/4675/1795911854675-h",
+                    "updateDate": "29-11-2026",
+                    "episodeUrl": "https://serialtvmaza.sbs/o-humnava-tum-dena-saath-mera-29th-november-2026-today-episode-update/"
+                },
+                {
+                    "seasonNumber": "1",
                     "episodeNumber": "220",
                     "duration": "22m",
                     "episodeCode": "S1-E220",
