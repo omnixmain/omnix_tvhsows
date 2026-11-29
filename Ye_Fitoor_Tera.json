@@ -15,6 +15,16 @@
             "episodes": [
                 {
                     "seasonNumber": "1",
+                    "episodeNumber": "115",
+                    "duration": "26m",
+                    "episodeCode": "S1-E115",
+                    "episodeName": "Saumya Stands up to Neeta",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/8797/1795911908797-h",
+                    "updateDate": "29-11-2026",
+                    "episodeUrl": ""
+                },
+                {
+                    "seasonNumber": "1",
                     "episodeNumber": "114",
                     "duration": "27m",
                     "episodeCode": "S1-E114",
