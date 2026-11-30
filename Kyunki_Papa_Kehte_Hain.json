@@ -15,6 +15,16 @@
             "episodes": [
                 {
                     "seasonNumber": "1",
+                    "episodeNumber": "60",
+                    "duration": "22m",
+                    "episodeCode": "S1-E60",
+                    "episodeName": "A Wealthy Act Under Pressure",
+                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030337/1796020804705986_KYUNKI_PAPA_KEHTE_HAIN_EP_60_landscape.jpg",
+                    "updateDate": "30-11-2026",
+                    "episodeUrl": "https://serialtvmaza.sbs/kyunki-papa-kehte-hain-30th-november-2026-today-episode-update/"
+                },
+                {
+                    "seasonNumber": "1",
                     "episodeNumber": "59",
                     "duration": "22m",
                     "episodeCode": "S1-E59",
