@@ -15,6 +15,16 @@
             "episodes": [
                 {
                     "seasonNumber": "1",
+                    "episodeNumber": "69",
+                    "duration": "21m",
+                    "episodeCode": "S1-E69",
+                    "episodeName": "Kabir's Condition Worries Everyone",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/4948/1795998704948-h",
+                    "updateDate": "30-11-2026",
+                    "episodeUrl": "https://serialtvmaza.sbs/sayonee-30th-november-2026-today-episode-update/"
+                },
+                {
+                    "seasonNumber": "1",
                     "episodeNumber": "68",
                     "duration": "21m",
                     "episodeCode": "S1-E68",
