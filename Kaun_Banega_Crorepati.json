@@ -15,6 +15,16 @@
             "episodes": [
                 {
                     "seasonNumber": "18",
+                    "episodeNumber": "71",
+                    "duration": "75m",
+                    "episodeCode": "S18-E71",
+                    "episodeName": "Kirtiraj Harichandan Takes The Hot Seat",
+                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030337/1796020838233986_KAUN-BANEGA-CROREPATI-S18-EP-71_landscape.jpg",
+                    "updateDate": "30-11-2026",
+                    "episodeUrl": "https://www.sonyliv.com/shows/kaun-banega-crorepati-1700000195/kirtiraj-harichandan-takes-the-hot-seat-1090557384?watch=true"
+                },
+                {
+                    "seasonNumber": "18",
                     "episodeNumber": "70",
                     "duration": "86m",
                     "episodeCode": "S18-E70",
