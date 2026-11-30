@@ -15,6 +15,16 @@
             "episodes": [
                 {
                     "seasonNumber": "15",
+                    "episodeNumber": "1403",
+                    "duration": "22m",
+                    "episodeCode": "S15-E1403",
+                    "episodeName": "Bapudra's Redevelopment Proposal",
+                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030339/1796022248439994_PUSHPA_IMPOSSIBLE_EP_1403_landscape.jpg",
+                    "updateDate": "30-11-2026",
+                    "episodeUrl": "https://serialtvmaza.sbs/pushpa-impossible-30th-november-2026-today-episode-update/"
+                },
+                {
+                    "seasonNumber": "15",
                     "episodeNumber": "1402",
                     "duration": "22m",
                     "episodeCode": "S15-E1402",
