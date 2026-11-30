@@ -15,6 +15,16 @@
             "episodes": [
                 {
                     "seasonNumber": "5",
+                    "episodeNumber": "43",
+                    "duration": "63m",
+                    "episodeCode": "S5-E43",
+                    "episodeName": "Milind Choudhary Takes The Hot Seat",
+                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030344/1796023727934780_KON-HONAR-CROREPATI-S05-EP_43_landscape.jpg",
+                    "updateDate": "30-11-2026",
+                    "episodeUrl": "https://www.sonyliv.com/shows/kon-honaar-crorepati-1790007862/milind-choudhary-takes-the-hot-seat-1090557098?watch=true"
+                },
+                {
+                    "seasonNumber": "5",
                     "episodeNumber": "42",
                     "duration": "64m",
                     "episodeCode": "S5-E42",
