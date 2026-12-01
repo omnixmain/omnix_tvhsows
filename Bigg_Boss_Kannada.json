@@ -15,6 +15,16 @@
             "episodes": [
                 {
                     "seasonNumber": "13",
+                    "episodeNumber": "87",
+                    "duration": "1h 4m",
+                    "episodeCode": "S13-E87",
+                    "episodeName": "BBKan Day 86: Family Week Begins",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/9387/1796133769387-h",
+                    "updateDate": "01-12-2026",
+                    "episodeUrl": ""
+                },
+                {
+                    "seasonNumber": "13",
                     "episodeNumber": "86",
                     "duration": "1h 4m",
                     "episodeCode": "S13-E86",
