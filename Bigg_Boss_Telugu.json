@@ -15,6 +15,16 @@
             "episodes": [
                 {
                     "seasonNumber": "10",
+                    "episodeNumber": "87",
+                    "duration": "1h 9m",
+                    "episodeCode": "S10-E87",
+                    "episodeName": "BBTel Day 86: The 'Ticket to Finale' Begins",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/9919/1796134329919-h",
+                    "updateDate": "01-12-2026",
+                    "episodeUrl": ""
+                },
+                {
+                    "seasonNumber": "10",
                     "episodeNumber": "86",
                     "duration": "1h 15m",
                     "episodeCode": "S10-E86",
