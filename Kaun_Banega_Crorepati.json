@@ -15,6 +15,16 @@
             "episodes": [
                 {
                     "seasonNumber": "18",
+                    "episodeNumber": "72",
+                    "duration": "80m",
+                    "episodeCode": "S18-E72",
+                    "episodeName": "Anurag Kumar's Big Moment",
+                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030416/1796106013639937_KAUN_BANEGA_CROREPATI_S18_EP_72_landscape_thumbnail.jpeg",
+                    "updateDate": "01-12-2026",
+                    "episodeUrl": "https://www.sonyliv.com/shows/kaun-banega-crorepati-1700000195/anurag-kumars-big-moment-1090557684?watch=true"
+                },
+                {
+                    "seasonNumber": "18",
                     "episodeNumber": "71",
                     "duration": "75m",
                     "episodeCode": "S18-E71",
