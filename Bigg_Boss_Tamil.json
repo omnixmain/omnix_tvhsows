@@ -15,6 +15,16 @@
             "episodes": [
                 {
                     "seasonNumber": "10",
+                    "episodeNumber": "87",
+                    "duration": "1h 10m",
+                    "episodeCode": "S10-E87",
+                    "episodeName": "BBTam Day 86: Mind Games and Killer Coins",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/4654/1796135584654-h",
+                    "updateDate": "01-12-2026",
+                    "episodeUrl": ""
+                },
+                {
+                    "seasonNumber": "10",
                     "episodeNumber": "86",
                     "duration": "1h 6m",
                     "episodeCode": "S10-E86",
