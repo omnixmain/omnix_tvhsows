@@ -15,6 +15,16 @@
             "episodes": [
                 {
                     "seasonNumber": "1",
+                    "episodeNumber": "12",
+                    "duration": "22m",
+                    "episodeCode": "S1-E12",
+                    "episodeName": "The Family Gathering",
+                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030392/1796058742621599_LO_CHUDAIL_CHALI_SASURAL_EP_12_landscape_thumb.jpg",
+                    "updateDate": "01-12-2026",
+                    "episodeUrl": "https://www.sonyliv.com/shows/lo-chudail-chali-sasural-1790007924/the-family-gathering-1090557687?watch=true"
+                },
+                {
+                    "seasonNumber": "1",
                     "episodeNumber": "11",
                     "duration": "22m",
                     "episodeCode": "S1-E11",
