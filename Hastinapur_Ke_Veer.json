@@ -15,13 +15,23 @@
             "episodes": [
                 {
                     "seasonNumber": "2",
+                    "episodeNumber": "158",
+                    "duration": "22m",
+                    "episodeCode": "S2-E158",
+                    "episodeName": "Arjun's Disappearance Triggers A Search",
+                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030478/1796149595807492_Hastinapur-Ke-Veer-Ep-158_landscape_thumb.jpg",
+                    "updateDate": "02-12-2026",
+                    "episodeUrl": "https://serialtvmaza.sbs/hastinapur-ke-veer-2nd-december-2026-full-episode-video-watch-online/"
+                },
+                {
+                    "seasonNumber": "2",
                     "episodeNumber": "157",
                     "duration": "22m",
                     "episodeCode": "S2-E157",
                     "episodeName": "Karna's First Trial",
                     "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030392/1796058809720599_Hastinapur-Ke-Veer-Ep-157_landscape_thumb.jpg",
                     "updateDate": "01-12-2026",
-                    "episodeUrl": "https://serialtvmaza.sbs/hastinapur-ke-veer-1st-december-2026-today-episode-update/"
+                    "episodeUrl": "https://www.sonyliv.com/shows/hastinapur-ke-veer-1790007734/karnas-first-trial-1090557695?watch=true"
                 },
                 {
                     "seasonNumber": "2",
