@@ -15,6 +15,16 @@
             "episodes": [
                 {
                     "seasonNumber": "10",
+                    "episodeNumber": "88",
+                    "duration": "1h 10m",
+                    "episodeCode": "S10-E88",
+                    "episodeName": "BBTam Day 87: What's the Final Score?",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/9975/1796221359975-h",
+                    "updateDate": "02-12-2026",
+                    "episodeUrl": ""
+                },
+                {
+                    "seasonNumber": "10",
                     "episodeNumber": "87",
                     "duration": "1h 10m",
                     "episodeCode": "S10-E87",
