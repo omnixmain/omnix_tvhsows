@@ -15,6 +15,16 @@
             "episodes": [
                 {
                     "seasonNumber": "9",
+                    "episodeNumber": "8",
+                    "duration": "55m",
+                    "episodeCode": "S9-E8",
+                    "episodeName": "Sharvari, Lakshya and Vedang Raina",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/7574/1796109287574-h",
+                    "updateDate": "02-12-2026",
+                    "episodeUrl": ""
+                },
+                {
+                    "seasonNumber": "9",
                     "episodeNumber": "7",
                     "duration": "56m",
                     "episodeCode": "S9-E7",
