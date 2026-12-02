@@ -15,6 +15,16 @@
             "episodes": [
                 {
                     "seasonNumber": "8",
+                    "episodeNumber": "88",
+                    "duration": "1h 19m",
+                    "episodeCode": "S8-E88",
+                    "episodeName": "BBMal Day 87: Double Standards and Comeback War",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/4994/1796220624994-h",
+                    "updateDate": "02-12-2026",
+                    "episodeUrl": ""
+                },
+                {
+                    "seasonNumber": "8",
                     "episodeNumber": "87",
                     "duration": "1h 22m",
                     "episodeCode": "S8-E87",
