@@ -10,13 +10,13 @@
             "streaming": "JioHotstar",
             "streamingLogo": "https://img.hotstar.com/image/upload/v1737554969/web-assets/prod/images/rebrand/logo.png",
             "language": "Hindi",
-            "ottReleaseDate": "December 01, 2026",
+            "ottReleaseDate": "December 02, 2026",
             "description": "Watch Bigg Boss on JioHotstar.",
             "episodes": [
                 {
                     "seasonNumber": "20",
                     "episodeNumber": "87",
-                    "duration": "1h 13m",
+                    "duration": "1h 11m",
                     "episodeCode": "S20-E87",
                     "episodeName": "BBHin Day 86: It Is Family Time!",
                     "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/8882/1796134158882-h",
