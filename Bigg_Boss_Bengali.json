@@ -15,6 +15,16 @@
             "episodes": [
                 {
                     "seasonNumber": "1",
+                    "episodeNumber": "95",
+                    "duration": "1h 9m",
+                    "episodeCode": "S1-E95",
+                    "episodeName": "BBBan Day 94: The Final Luxury Budget Task",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/2650/1796219432650-h",
+                    "updateDate": "02-12-2026",
+                    "episodeUrl": ""
+                },
+                {
+                    "seasonNumber": "1",
                     "episodeNumber": "94",
                     "duration": "1h 11m",
                     "episodeCode": "S1-E94",
