@@ -10,13 +10,13 @@
             "streaming": "JioHotstar",
             "streamingLogo": "https://img.hotstar.com/image/upload/v1737554969/web-assets/prod/images/rebrand/logo.png",
             "language": "Malayalam",
-            "ottReleaseDate": "December 01, 2026",
+            "ottReleaseDate": "December 02, 2026",
             "description": "Watch Bigg Boss Malayalam on JioHotstar.",
             "episodes": [
                 {
                     "seasonNumber": "8",
                     "episodeNumber": "87",
-                    "duration": "1h 23m",
+                    "duration": "1h 22m",
                     "episodeCode": "S8-E87",
                     "episodeName": "BBMal Day 86: Blindfolded in the Race of Fate",
                     "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/5054/1796135355054-h",
