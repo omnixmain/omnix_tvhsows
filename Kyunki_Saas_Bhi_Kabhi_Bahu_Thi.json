@@ -10,9 +10,209 @@
             "streaming": "JioHotstar",
             "streamingLogo": "https://img.hotstar.com/image/upload/v1737554969/web-assets/prod/images/rebrand/logo.png",
             "language": "Hindi",
-            "ottReleaseDate": "December 02, 2026",
+            "ottReleaseDate": "December 03, 2026",
             "description": "After a ten-year ‘Vanvaas' of jail, Tulsi returns home! But amid broken family ties, will she be able to revive the long-lost glow of Shantiniketan?\n Watch Kyunki Saas Bhi Kabhi Bahu Thi - Hindi Drama Family serial on JioHotstar now.",
             "episodes": [
+                {
+                    "seasonNumber": "2",
+                    "episodeNumber": "100",
+                    "duration": "24m",
+                    "episodeCode": "S2-E100",
+                    "episodeName": "Angad's Inner Conflict",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/5364/1762347475364-h",
+                    "updateDate": "05-11-2025",
+                    "episodeUrl": ""
+                },
+                {
+                    "seasonNumber": "2",
+                    "episodeNumber": "99",
+                    "duration": "24m",
+                    "episodeCode": "S2-E99",
+                    "episodeName": "Is Angad in Love with Vrinda?",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/9891/1762261409891-h",
+                    "updateDate": "04-11-2025",
+                    "episodeUrl": ""
+                },
+                {
+                    "seasonNumber": "2",
+                    "episodeNumber": "98",
+                    "duration": "23m",
+                    "episodeCode": "S2-E98",
+                    "episodeName": "Tulsi, Mihir's Clash over Pari",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/1069/1762181991069-h",
+                    "updateDate": "03-11-2025",
+                    "episodeUrl": ""
+                },
+                {
+                    "seasonNumber": "2",
+                    "episodeNumber": "97",
+                    "duration": "23m",
+                    "episodeCode": "S2-E97",
+                    "episodeName": "Angad Faces Mihir's Wrath",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/7302/1762089717302-h",
+                    "updateDate": "02-11-2025",
+                    "episodeUrl": ""
+                },
+                {
+                    "seasonNumber": "2",
+                    "episodeNumber": "96",
+                    "duration": "23m",
+                    "episodeCode": "S2-E96",
+                    "episodeName": "Suhas Seeks Revenge on Angad",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/8181/1762008018181-h",
+                    "updateDate": "01-11-2025",
+                    "episodeUrl": ""
+                },
+                {
+                    "seasonNumber": "2",
+                    "episodeNumber": "95",
+                    "duration": "23m",
+                    "episodeCode": "S2-E95",
+                    "episodeName": "Angad Rescues Vrinda",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/6625/1761917136625-h",
+                    "updateDate": "31-10-2025",
+                    "episodeUrl": ""
+                },
+                {
+                    "seasonNumber": "2",
+                    "episodeNumber": "94",
+                    "duration": "24m",
+                    "episodeCode": "S2-E94",
+                    "episodeName": "Angad's Doubt Over Suhas",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/2780/1761833582780-h",
+                    "updateDate": "30-10-2025",
+                    "episodeUrl": ""
+                },
+                {
+                    "seasonNumber": "2",
+                    "episodeNumber": "93",
+                    "duration": "23m",
+                    "episodeCode": "S2-E93",
+                    "episodeName": "Noina's Confession to Tulsi",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/8081/1761745328081-h",
+                    "updateDate": "29-10-2025",
+                    "episodeUrl": ""
+                },
+                {
+                    "seasonNumber": "2",
+                    "episodeNumber": "92",
+                    "duration": "25m",
+                    "episodeCode": "S2-E92",
+                    "episodeName": "Mihir Appreciates Khushi's Help",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/4276/1761729794276-h",
+                    "updateDate": "29-10-2025",
+                    "episodeUrl": ""
+                },
+                {
+                    "seasonNumber": "2",
+                    "episodeNumber": "91",
+                    "duration": "24m",
+                    "episodeCode": "S2-E91",
+                    "episodeName": "Mihir Returns Home",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/3852/1761657843852-h",
+                    "updateDate": "28-10-2025",
+                    "episodeUrl": ""
+                },
+                {
+                    "seasonNumber": "2",
+                    "episodeNumber": "90",
+                    "duration": "24m",
+                    "episodeCode": "S2-E90",
+                    "episodeName": "Hemant Cautions Mihir About Noina",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/8827/1761570658827-h",
+                    "updateDate": "27-10-2025",
+                    "episodeUrl": ""
+                },
+                {
+                    "seasonNumber": "2",
+                    "episodeNumber": "89",
+                    "duration": "23m",
+                    "episodeCode": "S2-E89",
+                    "episodeName": "Angad Rescues Vrinda",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/7385/1761485437385-h",
+                    "updateDate": "26-10-2025",
+                    "episodeUrl": ""
+                },
+                {
+                    "seasonNumber": "2",
+                    "episodeNumber": "88",
+                    "duration": "24m",
+                    "episodeCode": "S2-E88",
+                    "episodeName": "Noina Confesses Her Love to Mihir",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/2855/1761398392855-h",
+                    "updateDate": "25-10-2025",
+                    "episodeUrl": ""
+                },
+                {
+                    "seasonNumber": "2",
+                    "episodeNumber": "87",
+                    "duration": "22m",
+                    "episodeCode": "S2-E87",
+                    "episodeName": "Pari's Jealousy Trick Backfires",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/7869/1761311667869-h",
+                    "updateDate": "24-10-2025",
+                    "episodeUrl": ""
+                },
+                {
+                    "seasonNumber": "2",
+                    "episodeNumber": "86",
+                    "duration": "23m",
+                    "episodeCode": "S2-E86",
+                    "episodeName": "Tulsi's Insightful Conversation with Bill Gates",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/5248/1761225865248-h",
+                    "updateDate": "23-10-2025",
+                    "episodeUrl": ""
+                },
+                {
+                    "seasonNumber": "2",
+                    "episodeNumber": "85",
+                    "duration": "24m",
+                    "episodeCode": "S2-E85",
+                    "episodeName": "Vrinda's Hesitant Invite",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/8831/1761137518831-h",
+                    "updateDate": "22-10-2025",
+                    "episodeUrl": ""
+                },
+                {
+                    "seasonNumber": "2",
+                    "episodeNumber": "84",
+                    "duration": "24m",
+                    "episodeCode": "S2-E84",
+                    "episodeName": "Mihir's Moment of Glory",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/9197/1761013619197-h",
+                    "updateDate": "21-10-2025",
+                    "episodeUrl": ""
+                },
+                {
+                    "seasonNumber": "2",
+                    "episodeNumber": "83",
+                    "duration": "23m",
+                    "episodeCode": "S2-E83",
+                    "episodeName": "Baa's Letter Moves Tulsi",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/4997/1760942964997-h",
+                    "updateDate": "20-10-2025",
+                    "episodeUrl": ""
+                },
+                {
+                    "seasonNumber": "2",
+                    "episodeNumber": "82",
+                    "duration": "24m",
+                    "episodeCode": "S2-E82",
+                    "episodeName": "Pari's Quest for Mansion",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/8063/1760842848063-h",
+                    "updateDate": "19-10-2025",
+                    "episodeUrl": ""
+                },
+                {
+                    "seasonNumber": "2",
+                    "episodeNumber": "81",
+                    "duration": "24m",
+                    "episodeCode": "S2-E81",
+                    "episodeName": "Parvati, Om Visit the Viranis",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/4112/1760788084112-h",
+                    "updateDate": "18-10-2025",
+                    "episodeUrl": ""
+                },
                 {
                     "seasonNumber": "2",
                     "episodeNumber": "80",
