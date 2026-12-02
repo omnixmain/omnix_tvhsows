@@ -15,6 +15,16 @@
             "episodes": [
                 {
                     "seasonNumber": "1",
+                    "episodeNumber": "13",
+                    "duration": "22m",
+                    "episodeCode": "S1-E13",
+                    "episodeName": "Can Aarav Convince Meenakshi?",
+                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030478/1796149488376492_LO_CHUDAIL_CHALI_SASURAL_EP_13_landscape_thumb.jpg",
+                    "updateDate": "02-12-2026",
+                    "episodeUrl": "https://www.sonyliv.com/shows/lo-chudail-chali-sasural-1790007924/can-aarav-convince-meenakshi-1090557792?watch=true"
+                },
+                {
+                    "seasonNumber": "1",
                     "episodeNumber": "12",
                     "duration": "22m",
                     "episodeCode": "S1-E12",
