@@ -10,9 +10,19 @@
             "streaming": "JioHotstar",
             "streamingLogo": "https://img.hotstar.com/image/upload/v1737554969/web-assets/prod/images/rebrand/logo.png",
             "language": "Hindi",
-            "ottReleaseDate": "December 01, 2026",
+            "ottReleaseDate": "December 02, 2026",
             "description": "For young Saanvi, the word mother equals world. When fate brings her close to her long-lost mother, a promise stands between their reunion! But for how long? Watch Sayoneee - Hindi Drama Family serial on JioHotstar now.",
             "episodes": [
+                {
+                    "seasonNumber": "1",
+                    "episodeNumber": "71",
+                    "duration": "21m",
+                    "episodeCode": "S1-E71",
+                    "episodeName": "Kabir Refuses to See His Family",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/4944/1796171994944-h",
+                    "updateDate": "02-12-2026",
+                    "episodeUrl": "https://serialtvmaza.sbs/sayonee-2nd-december-2026-full-episode-video-watch-online/"
+                },
                 {
                     "seasonNumber": "1",
                     "episodeNumber": "70",
