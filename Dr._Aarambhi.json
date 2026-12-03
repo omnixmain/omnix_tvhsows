@@ -15,6 +15,16 @@
             "episodes": [
                 {
                     "seasonNumber": "1",
+                    "episodeNumber": "255",
+                    "duration": "28m",
+                    "episodeCode": "S1-E255",
+                    "episodeName": "Vishwas Discovers Sonam's Identity",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/2460/1796261502460-h",
+                    "updateDate": "03-12-2026",
+                    "episodeUrl": "https://serialtvmaza.sbs/dr-aarambhi-3rd-december-2026-today-episode-update/"
+                },
+                {
+                    "seasonNumber": "1",
                     "episodeNumber": "254",
                     "duration": "26m",
                     "episodeCode": "S1-E254",
