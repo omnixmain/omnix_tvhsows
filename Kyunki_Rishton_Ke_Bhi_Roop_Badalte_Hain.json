@@ -15,6 +15,16 @@
             "episodes": [
                 {
                     "seasonNumber": "1",
+                    "episodeNumber": "258",
+                    "duration": "21m",
+                    "episodeCode": "S1-E258",
+                    "episodeName": "Mayuri Reveals the Truth",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/3754/1796259143754-h",
+                    "updateDate": "03-12-2026",
+                    "episodeUrl": "https://serialtvmaza.sbs/kyunki-rishton-ke-bhi-roop-badalte-hai-3rd-december-2026-today-episode-update/"
+                },
+                {
+                    "seasonNumber": "1",
                     "episodeNumber": "257",
                     "duration": "21m",
                     "episodeCode": "S1-E257",
