@@ -15,6 +15,16 @@
             "episodes": [
                 {
                     "seasonNumber": "18",
+                    "episodeNumber": "74",
+                    "duration": "88m",
+                    "episodeCode": "S18-E74",
+                    "episodeName": "Sujeet Kumar's Journey To The Jackpot",
+                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030527/1796281180729180_KAUN_BANEGA_CROREPATI_S18_EP_74_landscape_thumbnail.jpeg",
+                    "updateDate": "03-12-2026",
+                    "episodeUrl": "https://www.sonyliv.com/shows/kaun-banega-crorepati-1700000195/sujeet-kumars-journey-to-the-jackpot-1090557937?watch=true"
+                },
+                {
+                    "seasonNumber": "18",
                     "episodeNumber": "73",
                     "duration": "82m",
                     "episodeCode": "S18-E73",
