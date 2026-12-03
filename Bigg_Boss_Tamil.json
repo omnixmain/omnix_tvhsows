@@ -15,6 +15,16 @@
             "episodes": [
                 {
                     "seasonNumber": "10",
+                    "episodeNumber": "89",
+                    "duration": "1h 8m",
+                    "episodeCode": "S10-E89",
+                    "episodeName": "BBTam Day 88: Tempers Sky-high!",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/5726/1796304935726-h",
+                    "updateDate": "03-12-2026",
+                    "episodeUrl": ""
+                },
+                {
+                    "seasonNumber": "10",
                     "episodeNumber": "88",
                     "duration": "1h 9m",
                     "episodeCode": "S10-E88",
