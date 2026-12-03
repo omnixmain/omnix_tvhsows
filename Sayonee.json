@@ -15,6 +15,16 @@
             "episodes": [
                 {
                     "seasonNumber": "1",
+                    "episodeNumber": "72",
+                    "duration": "21m",
+                    "episodeCode": "S1-E72",
+                    "episodeName": "Saanvi Stands Up to Maya's Insults",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/127/1796257090127-h",
+                    "updateDate": "03-12-2026",
+                    "episodeUrl": "https://serialtvmaza.sbs/sayonee-3rd-december-2026-today-episode-update/"
+                },
+                {
+                    "seasonNumber": "1",
                     "episodeNumber": "71",
                     "duration": "21m",
                     "episodeCode": "S1-E71",
