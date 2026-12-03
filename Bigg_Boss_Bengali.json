@@ -15,6 +15,16 @@
             "episodes": [
                 {
                     "seasonNumber": "1",
+                    "episodeNumber": "96",
+                    "duration": "1h 8m",
+                    "episodeCode": "S1-E96",
+                    "episodeName": "BBBan Day 95: A Canvas of Memories and Emotions",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/8795/1796304818795-h",
+                    "updateDate": "03-12-2026",
+                    "episodeUrl": ""
+                },
+                {
+                    "seasonNumber": "1",
                     "episodeNumber": "95",
                     "duration": "1h 9m",
                     "episodeCode": "S1-E95",
