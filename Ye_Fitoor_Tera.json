@@ -15,6 +15,16 @@
             "episodes": [
                 {
                     "seasonNumber": "1",
+                    "episodeNumber": "119",
+                    "duration": "28m",
+                    "episodeCode": "S1-E119",
+                    "episodeName": "Neeti's Plan Exposed?",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/3231/1796258923231-h",
+                    "updateDate": "03-12-2026",
+                    "episodeUrl": "https://serialtvmaza.sbs/yeh-fitoor-tera-3rd-december-2026-today-episode-update/"
+                },
+                {
+                    "seasonNumber": "1",
                     "episodeNumber": "118",
                     "duration": "29m",
                     "episodeCode": "S1-E118",
@@ -41,7 +51,7 @@
                     "episodeName": "Saumya Secures a New Job",
                     "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/7930/1795998747930-h",
                     "updateDate": "30-11-2026",
-                    "episodeUrl": "https://serialtvmaza.sbs/yeh-fitoor-tera-30th-november-2026-today-episode-update/"
+                    "episodeUrl": ""
                 },
                 {
                     "seasonNumber": "1",
