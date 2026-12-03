@@ -15,6 +15,16 @@
             "episodes": [
                 {
                     "seasonNumber": "2",
+                    "episodeNumber": "38",
+                    "duration": "25m",
+                    "episodeCode": "S2-E38",
+                    "episodeName": "Mannat Falls into Sarika's Trap",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/3292/1796261673292-h",
+                    "updateDate": "03-12-2026",
+                    "episodeUrl": ""
+                },
+                {
+                    "seasonNumber": "2",
                     "episodeNumber": "37",
                     "duration": "26m",
                     "episodeCode": "S2-E37",
