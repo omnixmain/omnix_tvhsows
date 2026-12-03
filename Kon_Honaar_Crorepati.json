@@ -15,6 +15,16 @@
             "episodes": [
                 {
                     "seasonNumber": "5",
+                    "episodeNumber": "46",
+                    "duration": "57m",
+                    "episodeCode": "S5-E46",
+                    "episodeName": "Swapnil Gaikwad Takes The Hot Seat",
+                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030528/1796281182765970_KON_HONAR_CROREPATI_S05_EP_46_landscape_thumbnail.jpeg",
+                    "updateDate": "03-12-2026",
+                    "episodeUrl": "https://www.sonyliv.com/shows/kon-honaar-crorepati-1790007862/swapnil-gaikwad-takes-the-hot-seat-1090557931?watch=true"
+                },
+                {
+                    "seasonNumber": "5",
                     "episodeNumber": "45",
                     "duration": "52m",
                     "episodeCode": "S5-E45",
