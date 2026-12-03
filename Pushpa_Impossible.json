@@ -15,13 +15,23 @@
             "episodes": [
                 {
                     "seasonNumber": "15",
+                    "episodeNumber": "1406",
+                    "duration": "22m",
+                    "episodeCode": "S15-E1406",
+                    "episodeName": "Shanya's Confession Sparks Trouble",
+                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030522/1796234821591619_PUSHPA_IMPOSSIBLE_EP_1406_landscape_thumb.jpg",
+                    "updateDate": "03-12-2026",
+                    "episodeUrl": "https://serialtvmaza.sbs/pushpa-impossible-3rd-december-2026-today-episode-update/"
+                },
+                {
+                    "seasonNumber": "15",
                     "episodeNumber": "1405",
                     "duration": "22m",
                     "episodeCode": "S15-E1405",
                     "episodeName": "An Honest Conversation",
                     "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030478/1796149459053492_PUSHPA_IMPOSSIBLE_EP_1405_landscape_thumb.jpg",
                     "updateDate": "02-12-2026",
-                    "episodeUrl": "https://serialtvmaza.sbs/pushpa-impossible-2nd-december-2026-full-episode-video-watch-online/"
+                    "episodeUrl": "https://www.sonyliv.com/shows/pushpa-impossible-1700000921/an-honest-conversation-1090557794?watch=true"
                 },
                 {
                     "seasonNumber": "15",
