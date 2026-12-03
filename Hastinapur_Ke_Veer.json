@@ -15,13 +15,23 @@
             "episodes": [
                 {
                     "seasonNumber": "2",
+                    "episodeNumber": "159",
+                    "duration": "22m",
+                    "episodeCode": "S2-E159",
+                    "episodeName": "Can Veer Break Sadanand's Curse?",
+                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030522/1796234900630619_Hastinapur-Ke-Veer-Ep159_landscape_thumb.jpg",
+                    "updateDate": "03-12-2026",
+                    "episodeUrl": "https://serialtvmaza.sbs/hastinapur-ke-veer-3rd-december-2026-today-episode-update/"
+                },
+                {
+                    "seasonNumber": "2",
                     "episodeNumber": "158",
                     "duration": "22m",
                     "episodeCode": "S2-E158",
                     "episodeName": "Arjun's Disappearance Triggers A Search",
                     "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030478/1796149595807492_Hastinapur-Ke-Veer-Ep-158_landscape_thumb.jpg",
                     "updateDate": "02-12-2026",
-                    "episodeUrl": "https://serialtvmaza.sbs/hastinapur-ke-veer-2nd-december-2026-full-episode-video-watch-online/"
+                    "episodeUrl": "https://www.sonyliv.com/shows/hastinapur-ke-veer-1790007734/arjuns-disappearance-triggers-a-search-1090557793?watch=true"
                 },
                 {
                     "seasonNumber": "2",
