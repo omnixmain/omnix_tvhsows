@@ -15,13 +15,23 @@
             "episodes": [
                 {
                     "seasonNumber": "1",
+                    "episodeNumber": "63",
+                    "duration": "22m",
+                    "episodeCode": "S1-E63",
+                    "episodeName": "Can Pawan Join The Act?",
+                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030522/1796234863844619_KYUNKI_PAPA_KEHTE_HAIN_EP_63_landscape_thumb.jpg",
+                    "updateDate": "03-12-2026",
+                    "episodeUrl": "https://serialtvmaza.sbs/kyunki-papa-kehte-hain-3rd-december-2026-today-episode-update/"
+                },
+                {
+                    "seasonNumber": "1",
                     "episodeNumber": "62",
                     "duration": "22m",
                     "episodeCode": "S1-E62",
                     "episodeName": "The Act Gets Harder To Maintain",
                     "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030478/1796149531917492_KYUNKI_PAPA_KEHTE_HAIN_EP_62_landscape_thumb.jpg",
                     "updateDate": "02-12-2026",
-                    "episodeUrl": "https://serialtvmaza.sbs/kyunki-papa-kehte-hain-2nd-december-2026-full-episode-video-watch-online/"
+                    "episodeUrl": "https://www.sonyliv.com/shows/kyunki-papa-kehte-hain-1790007859/the-act-gets-harder-to-maintain-1090557791?watch=true"
                 },
                 {
                     "seasonNumber": "1",
