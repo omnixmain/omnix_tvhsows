@@ -15,6 +15,16 @@
             "episodes": [
                 {
                     "seasonNumber": "20",
+                    "episodeNumber": "90",
+                    "duration": "1h 10m",
+                    "episodeCode": "S20-E90",
+                    "episodeName": "BBHin Day 89: Mahhi Meets Her Kids",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/7450/1796395617450-h",
+                    "updateDate": "04-12-2026",
+                    "episodeUrl": "https://serialtvmaza.sbs/bigg-boss-20-4th-december-2026-today-episode-update/"
+                },
+                {
+                    "seasonNumber": "20",
                     "episodeNumber": "89",
                     "duration": "1h 14m",
                     "episodeCode": "S20-E89",
