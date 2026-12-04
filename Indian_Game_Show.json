@@ -15,6 +15,16 @@
             "episodes": [
                 {
                     "seasonNumber": "2",
+                    "episodeNumber": "79",
+                    "duration": "56m",
+                    "episodeCode": "S2-E79",
+                    "episodeName": "Maze, Moves & Mayhem",
+                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030582/1796322518339233_INDIAN_GAME_SHOW-WITH-BHARTI-AND_HARSSH_S01_EP_79_landscape_thumb.jpg",
+                    "updateDate": "04-12-2026",
+                    "episodeUrl": "https://www.sonyliv.com/shows/indian-game-show-1790007836/maze-moves-mayhem-1090557936?watch=true"
+                },
+                {
+                    "seasonNumber": "2",
                     "episodeNumber": "78",
                     "duration": "52m",
                     "episodeCode": "S2-E78",
