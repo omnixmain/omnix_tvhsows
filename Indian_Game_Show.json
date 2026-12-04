@@ -126,7 +126,7 @@
                 {
                     "seasonNumber": "2",
                     "episodeNumber": "67",
-                    "duration": "58m",
+                    "duration": "57m",
                     "episodeCode": "S2-E67",
                     "episodeName": "Flying Towards Victory",
                     "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029287/1794982339930991_INDIAN_GAME_SHOW_WITH_BHARTI_AND_HARSSH_S01_EP_67_landscape_thumbnail.jpeg",
@@ -472,6 +472,16 @@
                     "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000025415/1790767768837199_IGS_33_landscape_thumb.jpg",
                     "updateDate": "01-10-2026",
                     "episodeUrl": "https://www.sonyliv.com/shows/indian-game-show-1790007836/the-pillar-knockdown-1090546190?watch=true"
+                },
+                {
+                    "seasonNumber": "2",
+                    "episodeNumber": "32",
+                    "duration": "51m",
+                    "episodeCode": "S2-E32",
+                    "episodeName": "Zorb Ball Showdown",
+                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000025307/1790690435156264_IGS_32_landscape_thumb.jpg",
+                    "updateDate": "30-09-2026",
+                    "episodeUrl": "https://www.sonyliv.com/shows/indian-game-show-1790007836/zorb-ball-showdown-1090545837?watch=true"
                 },
                 {
                     "seasonNumber": "2",
