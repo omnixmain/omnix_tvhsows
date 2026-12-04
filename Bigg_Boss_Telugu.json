@@ -10,13 +10,13 @@
             "streaming": "JioHotstar",
             "streamingLogo": "https://img.hotstar.com/image/upload/v1737554969/web-assets/prod/images/rebrand/logo.png",
             "language": "Telugu",
-            "ottReleaseDate": "December 03, 2026",
+            "ottReleaseDate": "December 04, 2026",
             "description": "Watch Bigg Boss Telugu on JioHotstar.",
             "episodes": [
                 {
                     "seasonNumber": "10",
                     "episodeNumber": "89",
-                    "duration": "1h 4m",
+                    "duration": "1h 3m",
                     "episodeCode": "S10-E89",
                     "episodeName": "BBTel Day 88: Strategies and Setbacks",
                     "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/5068/1796306365068-h",
