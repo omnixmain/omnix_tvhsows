@@ -15,13 +15,23 @@
             "episodes": [
                 {
                     "seasonNumber": "15",
+                    "episodeNumber": "1407",
+                    "duration": "22m",
+                    "episodeCode": "S15-E1407",
+                    "episodeName": "Varun’s Obsession",
+                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030600/1796380282128252_PUSHPA_IMPOSSIBLE_EP_1407_landscape_thumbnail.jpeg",
+                    "updateDate": "04-12-2026",
+                    "episodeUrl": "https://serialtvmaza.sbs/pushpa-impossible-4th-december-2026-today-episode-update/"
+                },
+                {
+                    "seasonNumber": "15",
                     "episodeNumber": "1406",
                     "duration": "22m",
                     "episodeCode": "S15-E1406",
                     "episodeName": "Shanya's Confession Sparks Trouble",
                     "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030522/1796234821591619_PUSHPA_IMPOSSIBLE_EP_1406_landscape_thumb.jpg",
                     "updateDate": "03-12-2026",
-                    "episodeUrl": "https://serialtvmaza.sbs/pushpa-impossible-3rd-december-2026-today-episode-update/"
+                    "episodeUrl": "https://www.sonyliv.com/shows/pushpa-impossible-1700000921/shanyas-confession-sparks-trouble-1090557947?watch=true"
                 },
                 {
                     "seasonNumber": "15",
@@ -13236,12 +13246,12 @@
                 {
                     "seasonNumber": "1",
                     "episodeNumber": "84",
-                    "duration": "22m",
+                    "duration": "43m",
                     "episodeCode": "S1-E84",
-                    "episodeName": "Mock Fire Drill",
-                    "episodeBanner": "https://origin-staticv2.sonyliv.com/landscape_thumb/show_sab_pushapaimpossible_ep84_Landscape_thumb.jpg",
-                    "updateDate": "10-09-2022",
-                    "episodeUrl": "https://www.sonyliv.com/shows/pushpa-impossible-1700000921/mock-fire-drill-1000188082?watch=true"
+                    "episodeName": "Golu Hua Lapata - Maha Episode Part 1",
+                    "episodeBanner": "https://origin-staticv2.sonyliv.com/landscape_thumb/show_sab_pushapaimpossible_ep84_1_landscape_thumb.jpg",
+                    "updateDate": "12-09-2022",
+                    "episodeUrl": "https://www.sonyliv.com/shows/pushpa-impossible-1700000921/golu-hua-lapata-maha-episode-part-1-1000188435?watch=true"
                 },
                 {
                     "seasonNumber": "1",
