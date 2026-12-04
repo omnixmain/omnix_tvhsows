@@ -15,6 +15,16 @@
             "episodes": [
                 {
                     "seasonNumber": "21",
+                    "episodeNumber": "15",
+                    "duration": "1h 30m",
+                    "episodeCode": "S21-E15",
+                    "episodeName": "Priorities or Loyalties?",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/1747/1796370771747-h",
+                    "updateDate": "04-12-2026",
+                    "episodeUrl": "https://serialtvmaza.sbs/mtv-roadies-rebirth-4th-december-2026-today-episode-update/"
+                },
+                {
+                    "seasonNumber": "21",
                     "episodeNumber": "14",
                     "duration": "1h 25m",
                     "episodeCode": "S21-E14",
