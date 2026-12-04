@@ -15,6 +15,16 @@
             "episodes": [
                 {
                     "seasonNumber": "5",
+                    "episodeNumber": "47",
+                    "duration": "22m",
+                    "episodeCode": "S5-E47",
+                    "episodeName": "Kon Honaar Crorepati",
+                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030020/1795680826209865_KHC26_generic_simulcast_26nov_landscape_thumb.jpg",
+                    "updateDate": "04-12-2026",
+                    "episodeUrl": "https://www.sonyliv.com/shows/kon-honaar-crorepati-1790007862/kon-honaar-crorepati-1090547482?watch=true"
+                },
+                {
+                    "seasonNumber": "5",
                     "episodeNumber": "46",
                     "duration": "57m",
                     "episodeCode": "S5-E46",
