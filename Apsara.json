@@ -10,15 +10,25 @@
             "streaming": "JioHotstar",
             "streamingLogo": "https://img.hotstar.com/image/upload/v1737554969/web-assets/prod/images/rebrand/logo.png",
             "language": "Hindi",
-            "ottReleaseDate": "December 03, 2026",
+            "ottReleaseDate": "December 04, 2026",
             "description": "Braving modern-day evils, power-blessed Sunheri is the sole protector of her celestial clan! But her blood sister Dhara stands in her way! Can she fight her? Watch Apsara - Hindi Fantasy Thriller Romance serial on JioHotstar now.",
             "episodes": [
+                {
+                    "seasonNumber": "1",
+                    "episodeNumber": "45",
+                    "duration": "22m",
+                    "episodeCode": "S1-E45",
+                    "episodeName": "Shaurya's Shocking Proposal",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/519/1796319030519-h",
+                    "updateDate": "04-12-2026",
+                    "episodeUrl": "https://serialtvmaza.sbs/apsara-4th-december-2026-today-episode-update/"
+                },
                 {
                     "seasonNumber": "1",
                     "episodeNumber": "44",
                     "duration": "22m",
                     "episodeCode": "S1-E44",
-                    "episodeName": "Shaurya Announces Marrying Sunheri",
+                    "episodeName": "Shaurya Agrees to Marry Dhara?",
                     "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/1495/1796260651495-h",
                     "updateDate": "03-12-2026",
                     "episodeUrl": "https://serialtvmaza.sbs/apsara-3rd-december-2026-today-episode-update/"
