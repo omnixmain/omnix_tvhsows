@@ -2,7 +2,7 @@
     "tvShows": [
         {
             "name": "The Great Indian Kapil Show",
-            "banner": "https://occ-0-4875-2186.1.nflxso.net/dnm/api/v6/MgXQGyNr1xbI8tJSYiMWv5kXg5g/AAAABWVfk-ggaB1879PiCYZn4g0oH6ZgZg26gEhb3jyhUCR2NfMEckeUNLjFS6_uUcu6qtLLZBH_WCdoFuUe3qvdSizv4YDa2VlQdh4uc6YR1Phq-v3K-A2pPhm8oA.webp?r=448",
+            "banner": "https://occ-0-4875-2186.1.nflxso.net/dnm/api/v6/MgXQGyNr1xbI8tJSYiMWv5kXg5g/AAAABZMCO5iZZM2S5JPlDgctYAmsN_AD-e7S3xS-KqZUU9MU6C7UvZIGBWydph9nnGRQ0gE35ihlY1T8L9TN9xpJEWym0GDPh1nwYiZGX7RDFPRr7m_0qdVUwIRESQ.webp?r=e4b",
             "genre": "Talk Shows, Comedies, Variety TV",
             "rating": "8.2",
             "year": "2026",
@@ -13,6 +13,16 @@
             "ottReleaseDate": "March 30, 2024",
             "description": "Comedian Kapil Sharma hosts this laugh-out-loud variety talk show with celebrity guests, hilarious antics and his signature supporting cast.",
             "episodes": [
+                {
+                    "seasonNumber": "5",
+                    "episodeNumber": "11",
+                    "duration": "1h 5m",
+                    "episodeCode": "S5-E11",
+                    "episodeName": "80s ke Superstars - Mithun Chakraborty, Shakti Kapoor, Poonam Dhillon & Padmini Kolhapure",
+                    "episodeBanner": "https://occ-0-4875-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYwf-FqKmLDkw4KQnCE__wbjvYRYy9TfvbWErc_3qbg-s6O5KP_b9T6Ycp4DQyFyHJHGlXDnyXk5MiDjs6JUUT9GhpHRxZgJCXmKWx13xCDuWRTP4LuQwmrl.webp?r=55e",
+                    "updateDate": "05-12-2026",
+                    "episodeUrl": ""
+                },
                 {
                     "seasonNumber": "5",
                     "episodeNumber": "10",
@@ -29,7 +39,7 @@
                     "duration": "1h 11m",
                     "episodeCode": "S5-E9",
                     "episodeName": "Sur Ki Rani, Rap Ka Badshah: Shreya Ghoshal & Badshah",
-                    "episodeBanner": "https://occ-0-4875-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUzvALTw0C57C1DEQlUhgj8-RAgvjvmdjkG8Wn_vnFt07Yx1TEqvEhKze-w7x5RguLokR0J3H5XxwaGE-sUKkv0Lk66-OvLyYzM.webp?r=474",
+                    "episodeBanner": "https://occ-0-4875-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQOTZDJNqkGBB-aqTUbKYRaEya14rTEwil52srGITnAlrzC2LG5FUM-NEJNTl3aD-It_2L3DGLSTh9MTthGHgz5DnnelWfpxwmVad5rbfm9lTJb21sJ5gQTx.webp?r=474",
                     "updateDate": "21-11-2026",
                     "episodeUrl": ""
                 },
@@ -39,7 +49,7 @@
                     "duration": "1h 7m",
                     "episodeCode": "S5-E8",
                     "episodeName": "Prem Bhara Parivaar - Sooraj R. Barjatya, Ayushmann Khurrana & Sharvari",
-                    "episodeBanner": "https://occ-0-4875-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXfCH_3K9sdLF8ITGhYu5D0Jv4IZrPh7FY6S9HdipXhxplg-UOI36S_S3nVRHjdPOZCfo_FkDeWjltDdkEC4N4la0a9hbrHyRMU.webp?r=144",
+                    "episodeBanner": "https://occ-0-4875-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdeo58rjsOXZi1-JktdnYXwW9hWv2NUac3CBSJo5j8ddYxW7-bJoheQBuWeJ4Rre9QCkUcnPb-_eiNxdnEgo9RzWtqSxrkoXiFkZBzm7uha1X7F4--q7ZA2j.webp?r=144",
                     "updateDate": "14-11-2026",
                     "episodeUrl": ""
                 },
@@ -101,16 +111,6 @@
                     "episodeName": "Into the Vvan: Sidharth Malhotra and Tamannaah Bhatia",
                     "episodeBanner": "https://occ-0-4875-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUaNQQ-4Sj6-qdC_-juAvggPz_GNzkYsm6bJ0VZSECSRSOMxwC-WZEkojSIRmgrQXFT4Hh_QaN06qdoCC6RbYR6Dou1IbWxIMOI.webp?r=965",
                     "updateDate": "03-10-2026",
-                    "episodeUrl": ""
-                },
-                {
-                    "seasonNumber": "5",
-                    "episodeNumber": "1",
-                    "duration": "1h 6m",
-                    "episodeCode": "S5-E1",
-                    "episodeName": "Hassi Ka Tyohaar - With Ajay Devgn",
-                    "episodeBanner": "https://occ-0-4875-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZLIIZg41YL9eB8Sn6OhKRln3xkl5wp2K7gHPeWWY19WA4F3ZRXly54pSZZ7-djaLjBLR8SDojZresC6KIHpYS6Jaz7uyxRljQWt4mp5KsrjmTvNwxXjumDJ.webp?r=712",
-                    "updateDate": "26-09-2026",
                     "episodeUrl": ""
                 },
                 {
