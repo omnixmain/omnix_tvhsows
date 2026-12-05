@@ -15,13 +15,23 @@
             "episodes": [
                 {
                     "seasonNumber": "2",
+                    "episodeNumber": "161",
+                    "duration": "22m",
+                    "episodeCode": "S2-E161",
+                    "episodeName": "Duryodhan: The Fire Of Jealousy",
+                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030650/1796409624333806_Hastinapur-Ke-Veer-Ep161_landscape_thumb.jpg",
+                    "updateDate": "05-12-2026",
+                    "episodeUrl": "https://serialtvmaza.sbs/hastinapur-ke-veer-5th-december-2026-today-episode-update/"
+                },
+                {
+                    "seasonNumber": "2",
                     "episodeNumber": "160",
                     "duration": "22m",
                     "episodeCode": "S2-E160",
                     "episodeName": "Sadanand Challenges Veer",
                     "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030599/1796380228504928_Hastinapur_Ke_Veer_Ep_160_landscape_thumbnail.jpeg",
                     "updateDate": "04-12-2026",
-                    "episodeUrl": "https://serialtvmaza.sbs/hastinapur-ke-veer-4th-december-2026-today-episode-update/"
+                    "episodeUrl": "https://www.sonyliv.com/shows/hastinapur-ke-veer-1790007734/sadanand-challenges-veer-1090557946?watch=true"
                 },
                 {
                     "seasonNumber": "2",
