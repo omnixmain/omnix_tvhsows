@@ -15,6 +15,16 @@
             "episodes": [
                 {
                     "seasonNumber": "1",
+                    "episodeNumber": "16",
+                    "duration": "23m",
+                    "episodeCode": "S1-E16",
+                    "episodeName": "A Test Of Truth",
+                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030664/1796467708828957_LO_CHUDAIL_CHALI_SASURAL_EP_16_landscape_thumb.jpg",
+                    "updateDate": "05-12-2026",
+                    "episodeUrl": "https://www.sonyliv.com/shows/lo-chudail-chali-sasural-1790007924/a-test-of-truth-1090558141?watch=true"
+                },
+                {
+                    "seasonNumber": "1",
                     "episodeNumber": "15",
                     "duration": "24m",
                     "episodeCode": "S1-E15",
