@@ -10,9 +10,19 @@
             "streaming": "JioHotstar",
             "streamingLogo": "https://img.hotstar.com/image/upload/v1737554969/web-assets/prod/images/rebrand/logo.png",
             "language": "Hindi",
-            "ottReleaseDate": "December 04, 2026",
+            "ottReleaseDate": "December 05, 2026",
             "description": "Young and ambitious, Sangam ends up marrying the carefree Krishna Bacchan! But the Bacchans have never lived with a woman, so how will the ‘new Bahu’ fare? Watch Bareilly Ke Bacchan - Hindi Drama Family Romance serial on JioHotstar now.",
             "episodes": [
+                {
+                    "seasonNumber": "1",
+                    "episodeNumber": "152",
+                    "duration": "25m",
+                    "episodeCode": "S1-E152",
+                    "episodeName": "Raghuvendra's Growing Jealousy",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/4782/1796433794782-h",
+                    "updateDate": "05-12-2026",
+                    "episodeUrl": "https://serialtvmaza.sbs/bareilly-ke-bachchan-5th-december-2026-today-episode-update/"
+                },
                 {
                     "seasonNumber": "1",
                     "episodeNumber": "151",
@@ -1101,16 +1111,6 @@
                     "episodeName": "Ajab's Gift for the Couple",
                     "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/1106/1785428911106-h",
                     "updateDate": "31-07-2026",
-                    "episodeUrl": ""
-                },
-                {
-                    "seasonNumber": "1",
-                    "episodeNumber": "42",
-                    "duration": "23m",
-                    "episodeCode": "S1-E42",
-                    "episodeName": "Sangam, Krishna's Reception",
-                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/8056/1785358038056-h",
-                    "updateDate": "30-07-2026",
                     "episodeUrl": ""
                 }
             ]
