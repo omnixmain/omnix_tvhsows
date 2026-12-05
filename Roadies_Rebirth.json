@@ -10,9 +10,19 @@
             "streaming": "JioHotstar",
             "streamingLogo": "https://img.hotstar.com/image/upload/v1737554969/web-assets/prod/images/rebrand/logo.png",
             "language": "Hindi",
-            "ottReleaseDate": "December 04, 2026",
+            "ottReleaseDate": "December 05, 2026",
             "description": "A new era begins as Roadies returns with Rebirth! 6 Gang Leaders, 2 gangs and the ultimate OGs vs NewGs showdown. Who will rule the road? Watch Roadies - Rebirth - Hindi Reality Adventure serial on JioHotstar now.",
             "episodes": [
+                {
+                    "seasonNumber": "21",
+                    "episodeNumber": "16",
+                    "duration": "1h 45m",
+                    "episodeCode": "S21-E16",
+                    "episodeName": "Power Tower",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/873/1796435440873-h",
+                    "updateDate": "05-12-2026",
+                    "episodeUrl": "https://serialtvmaza.sbs/mtv-roadies-rebirth-5th-december-2026-today-episode-update/"
+                },
                 {
                     "seasonNumber": "21",
                     "episodeNumber": "15",
