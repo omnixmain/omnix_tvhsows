@@ -2,7 +2,7 @@
     "tvShows": [
         {
             "name": "Bigg Boss Malayalam",
-            "banner": "https://img10.hotstar.com/image/upload/f_auto,q_auto/sources/r1/cms/prod/5904/1788861895904-i",
+            "banner": "https://img10.hotstar.com/image/upload/f_auto,q_auto/sources/r1/cms/prod/3788/1788861863788-i",
             "genre": "Drama, Entertainment",
             "rating": "8.0",
             "year": "2026",
@@ -10,13 +10,13 @@
             "streaming": "JioHotstar",
             "streamingLogo": "https://img.hotstar.com/image/upload/v1737554969/web-assets/prod/images/rebrand/logo.png",
             "language": "Malayalam",
-            "ottReleaseDate": "December 05, 2026",
+            "ottReleaseDate": "December 06, 2026",
             "description": "Watch Bigg Boss Malayalam on JioHotstar.",
             "episodes": [
                 {
                     "seasonNumber": "8",
                     "episodeNumber": "91",
-                    "duration": "45m",
+                    "duration": "1h 15m",
                     "episodeCode": "S8-E91",
                     "episodeName": "BBMal Day 90: One Task Left in Ticket To Finale",
                     "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/7064/1796481757064-h",
