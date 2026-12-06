@@ -15,6 +15,16 @@
             "episodes": [
                 {
                     "seasonNumber": "10",
+                    "episodeNumber": "92",
+                    "duration": "1h 39m",
+                    "episodeCode": "S10-E92",
+                    "episodeName": "BBTel Day 91: A Double Blow",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/9803/1796565829803-h",
+                    "updateDate": "06-12-2026",
+                    "episodeUrl": ""
+                },
+                {
+                    "seasonNumber": "10",
                     "episodeNumber": "91",
                     "duration": "59m",
                     "episodeCode": "S10-E91",
