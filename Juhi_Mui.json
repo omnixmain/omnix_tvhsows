@@ -10,9 +10,59 @@
             "streaming": "JioHotstar",
             "streamingLogo": "https://img.hotstar.com/image/upload/v1737554969/web-assets/prod/images/rebrand/logo.png",
             "language": "Hindi",
-            "ottReleaseDate": "December 05, 2026",
+            "ottReleaseDate": "December 06, 2026",
             "description": "Sharp-witted Juhi is an autistic prodigy, often ridiculed by the world! When chaos strikes, she dons the lawyer’s cape, with her brother as the guiding light. Watch Juhi Mui - Hindi Drama Romance serial on JioHotstar now.",
             "episodes": [
+                {
+                    "seasonNumber": "1",
+                    "episodeNumber": "85",
+                    "duration": "32m",
+                    "episodeCode": "S1-E85",
+                    "episodeName": "Sanyam Arrests Deshraj and Mukul",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/4557/1791510444557-h",
+                    "updateDate": "09-10-2026",
+                    "episodeUrl": ""
+                },
+                {
+                    "seasonNumber": "1",
+                    "episodeNumber": "84",
+                    "duration": "29m",
+                    "episodeCode": "S1-E84",
+                    "episodeName": "A Heartbreaking Truth for Juhi",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/8458/1791424698458-h",
+                    "updateDate": "08-10-2026",
+                    "episodeUrl": ""
+                },
+                {
+                    "seasonNumber": "1",
+                    "episodeNumber": "83",
+                    "duration": "29m",
+                    "episodeCode": "S1-E83",
+                    "episodeName": "Juhi Probes Sanyam's Hidden Truth",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/7041/1791337827041-h",
+                    "updateDate": "07-10-2026",
+                    "episodeUrl": ""
+                },
+                {
+                    "seasonNumber": "1",
+                    "episodeNumber": "82",
+                    "duration": "30m",
+                    "episodeCode": "S1-E82",
+                    "episodeName": "Sanyam Exposes Deshraj's Truth",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/5472/1791251285472-h",
+                    "updateDate": "06-10-2026",
+                    "episodeUrl": ""
+                },
+                {
+                    "seasonNumber": "1",
+                    "episodeNumber": "81",
+                    "duration": "26m",
+                    "episodeCode": "S1-E81",
+                    "episodeName": "Sanyam Saves Juhi",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/695/1791168710695-h",
+                    "updateDate": "05-10-2026",
+                    "episodeUrl": ""
+                },
                 {
                     "seasonNumber": "1",
                     "episodeNumber": "80",
