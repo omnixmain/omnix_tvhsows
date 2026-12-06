@@ -10,13 +10,13 @@
             "streaming": "JioHotstar",
             "streamingLogo": "https://img.hotstar.com/image/upload/v1737554969/web-assets/prod/images/rebrand/logo.png",
             "language": "Tamil",
-            "ottReleaseDate": "December 05, 2026",
+            "ottReleaseDate": "December 06, 2026",
             "description": "Watch Bigg Boss Tamil on JioHotstar.",
             "episodes": [
                 {
                     "seasonNumber": "10",
                     "episodeNumber": "91",
-                    "duration": "45m",
+                    "duration": "1h 5m",
                     "episodeCode": "S10-E91",
                     "episodeName": "BBTam Day 90: VJS' Take on the TTF Week",
                     "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/6068/1796481456068-h",
