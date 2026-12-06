@@ -15,6 +15,16 @@
             "episodes": [
                 {
                     "seasonNumber": "1",
+                    "episodeNumber": "16",
+                    "duration": "71m",
+                    "episodeCode": "S1-E16",
+                    "episodeName": "More Melodies With Neha Kakkar",
+                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030685/1796490691462245_INDIAN_IDOL_LEGENDS_RETURN_EP_16_landscape_thumb.jpg",
+                    "updateDate": "06-12-2026",
+                    "episodeUrl": "https://www.sonyliv.com/shows/indian-idol-legends-return-1790007916/more-melodies-with-neha-kakkar-1090558193?watch=true"
+                },
+                {
+                    "seasonNumber": "1",
                     "episodeNumber": "15",
                     "duration": "74m",
                     "episodeCode": "S1-E15",
