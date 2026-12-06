@@ -15,6 +15,16 @@
             "episodes": [
                 {
                     "seasonNumber": "1",
+                    "episodeNumber": "24",
+                    "duration": "61m",
+                    "episodeCode": "S1-E24",
+                    "episodeName": "Channel 45 vs Channel 264: Remote Out Of Control",
+                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030685/1796490705869245_FAMILY-FULL-HOUSE-WITH-ROHIT-SHARMA_EP_24_landscape_thumb.jpg",
+                    "updateDate": "06-12-2026",
+                    "episodeUrl": "https://www.sonyliv.com/shows/family-full-house-with-rohit-sharma-1790007851/channel-45-vs-channel-264-remote-out-of-control-1090558401?watch=true"
+                },
+                {
+                    "seasonNumber": "1",
                     "episodeNumber": "23",
                     "duration": "70m",
                     "episodeCode": "S1-E23",
