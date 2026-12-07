@@ -15,6 +15,16 @@
             "episodes": [
                 {
                     "seasonNumber": "1",
+                    "episodeNumber": "17",
+                    "duration": "22m",
+                    "episodeCode": "S1-E17",
+                    "episodeName": "The Footprint Trap",
+                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030712/17966282400645_LO_CHUDAIL_CHALI_SASURAL_EP_17_landscape_thumbnail.jpeg",
+                    "updateDate": "07-12-2026",
+                    "episodeUrl": "https://www.sonyliv.com/shows/lo-chudail-chali-sasural-1790007924/the-footprint-trap-1090558436?watch=true"
+                },
+                {
+                    "seasonNumber": "1",
                     "episodeNumber": "16",
                     "duration": "23m",
                     "episodeCode": "S1-E16",
