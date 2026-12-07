@@ -15,6 +15,16 @@
             "episodes": [
                 {
                     "seasonNumber": "1",
+                    "episodeNumber": "66",
+                    "duration": "22m",
+                    "episodeCode": "S1-E66",
+                    "episodeName": "A Birthday To Remember",
+                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030711/1796628230343508_KYUNKI_PAPA_KEHTE_HAIN_EP_66_landscape_thumbnail.jpeg",
+                    "updateDate": "07-12-2026",
+                    "episodeUrl": "https://serialtvmaza.sbs/kyunki-papa-kehte-hain-7th-december-2026-today-episode-update/"
+                },
+                {
+                    "seasonNumber": "1",
                     "episodeNumber": "65",
                     "duration": "22m",
                     "episodeCode": "S1-E65",
