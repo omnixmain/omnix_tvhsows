@@ -10,9 +10,19 @@
             "streaming": "JioHotstar",
             "streamingLogo": "https://img.hotstar.com/image/upload/v1737554969/web-assets/prod/images/rebrand/logo.png",
             "language": "Hindi",
-            "ottReleaseDate": "December 07, 2026",
+            "ottReleaseDate": "December 08, 2026",
             "description": "Radhika is a reserved lawyer who stays away from the spotlight. When fate ties her to Bollywood superstar Krish, their hate-to-love story becomes a hot goss! Watch Oh Humnava - Tum Dena Saath Mera - Hindi Romance Drama serial on JioHotstar now.",
             "episodes": [
+                {
+                    "seasonNumber": "2",
+                    "episodeNumber": "5",
+                    "duration": "21m",
+                    "episodeCode": "S2-E5",
+                    "episodeName": "Dhurva Joins Krish on Set",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/9254/1796611649254-h",
+                    "updateDate": "07-12-2026",
+                    "episodeUrl": "https://serialtvmaza.sbs/o-humnava-tum-dena-saath-mera-7th-december-2026-today-episode-update/"
+                },
                 {
                     "seasonNumber": "2",
                     "episodeNumber": "4",
