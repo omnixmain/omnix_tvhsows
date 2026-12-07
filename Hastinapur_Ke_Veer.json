@@ -15,6 +15,16 @@
             "episodes": [
                 {
                     "seasonNumber": "2",
+                    "episodeNumber": "162",
+                    "duration": "21m",
+                    "episodeCode": "S2-E162",
+                    "episodeName": "Shakuni’s Plot To Divide The Pandavas",
+                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030709/1796628208243451_Hastinapur_Ke_Veer_Ep_162_landscape_thumbnail.jpeg",
+                    "updateDate": "07-12-2026",
+                    "episodeUrl": "https://serialtvmaza.sbs/hastinapur-ke-veer-7th-december-2026-today-episode-update/"
+                },
+                {
+                    "seasonNumber": "2",
                     "episodeNumber": "161",
                     "duration": "22m",
                     "episodeCode": "S2-E161",
