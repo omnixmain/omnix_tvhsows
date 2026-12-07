@@ -2,7 +2,7 @@
     "tvShows": [
         {
             "name": "Bigg Boss Malayalam",
-            "banner": "https://img10.hotstar.com/image/upload/f_auto,q_auto/sources/r1/cms/prod/5921/1789147755921-i",
+            "banner": "https://img10.hotstar.com/image/upload/f_auto,q_auto/sources/r1/cms/prod/5904/1788861895904-i",
             "genre": "Drama, Entertainment",
             "rating": "8.0",
             "year": "2026",
@@ -15,8 +15,18 @@
             "episodes": [
                 {
                     "seasonNumber": "8",
+                    "episodeNumber": "93",
+                    "duration": "1h 19m",
+                    "episodeCode": "S8-E93",
+                    "episodeName": "BBMal Day 92: Final Week Nominations and Role Swap",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/6449/1796652606449-h",
+                    "updateDate": "07-12-2026",
+                    "episodeUrl": ""
+                },
+                {
+                    "seasonNumber": "8",
                     "episodeNumber": "92",
-                    "duration": "1h 13m",
+                    "duration": "1h 9m",
                     "episodeCode": "S8-E92",
                     "episodeName": "BBMal Day 91: A Final 5 Spot and Weekend Eviction",
                     "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/7385/1796561637385-h",
