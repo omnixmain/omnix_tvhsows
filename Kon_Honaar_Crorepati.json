@@ -15,6 +15,16 @@
             "episodes": [
                 {
                     "seasonNumber": "5",
+                    "episodeNumber": "49",
+                    "duration": "52m",
+                    "episodeCode": "S5-E49",
+                    "episodeName": "Amruta Fadnavis Takes The Hotseat",
+                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030732/1796642559156426_KON_HONAR_CROREPATI_S05_EP_49_landscape_thumbnail.jpeg",
+                    "updateDate": "07-12-2026",
+                    "episodeUrl": "https://www.sonyliv.com/shows/kon-honaar-crorepati-1790007862/amruta-fadnavis-takes-the-hotseat-1090558447?watch=true"
+                },
+                {
+                    "seasonNumber": "5",
                     "episodeNumber": "48",
                     "duration": "64m",
                     "episodeCode": "S5-E48",
