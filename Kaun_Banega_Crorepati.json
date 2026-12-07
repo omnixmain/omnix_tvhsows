@@ -15,6 +15,16 @@
             "episodes": [
                 {
                     "seasonNumber": "18",
+                    "episodeNumber": "76",
+                    "duration": "90m",
+                    "episodeCode": "S18-E76",
+                    "episodeName": "Anand Kumar Srivastava Takes The Hot Seat",
+                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030710/1796628223306575_KAUN_BANEGA_CROREPATI_S18_EP_76_landscape_thumbnail.jpeg",
+                    "updateDate": "07-12-2026",
+                    "episodeUrl": "https://www.sonyliv.com/shows/kaun-banega-crorepati-1700000195/anand-kumar-srivastava-takes-the-hot-seat-1090558432?watch=true"
+                },
+                {
+                    "seasonNumber": "18",
                     "episodeNumber": "75",
                     "duration": "110m",
                     "episodeCode": "S18-E75",
