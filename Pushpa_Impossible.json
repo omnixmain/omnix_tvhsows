@@ -15,6 +15,16 @@
             "episodes": [
                 {
                     "seasonNumber": "15",
+                    "episodeNumber": "1409",
+                    "duration": "22m",
+                    "episodeCode": "S15-E1409",
+                    "episodeName": "The Redevelopment Dilemma",
+                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030713/179662824755832_PUSHPA_IMPOSSIBLE_EP_1409_landscape_thumbnail.jpeg",
+                    "updateDate": "07-12-2026",
+                    "episodeUrl": "https://serialtvmaza.sbs/pushpa-impossible-7th-december-2026-today-episode-update/"
+                },
+                {
+                    "seasonNumber": "15",
                     "episodeNumber": "1408",
                     "duration": "22m",
                     "episodeCode": "S15-E1408",
