@@ -15,6 +15,16 @@
             "episodes": [
                 {
                     "seasonNumber": "2",
+                    "episodeNumber": "81",
+                    "duration": "51m",
+                    "episodeCode": "S2-E81",
+                    "episodeName": "Slips, Slides And Surprise Wins",
+                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030766/1796710868671168_IGS_8th_Dec_Ep81_landscape_thumb.jpg",
+                    "updateDate": "08-12-2026",
+                    "episodeUrl": "https://www.sonyliv.com/shows/indian-game-show-1790007836/slips-slides-and-surprise-wins-1090558468?watch=true"
+                },
+                {
+                    "seasonNumber": "2",
                     "episodeNumber": "80",
                     "duration": "55m",
                     "episodeCode": "S2-E80",
