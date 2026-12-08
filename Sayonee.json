@@ -15,6 +15,16 @@
             "episodes": [
                 {
                     "seasonNumber": "1",
+                    "episodeNumber": "77",
+                    "duration": "22m",
+                    "episodeCode": "S1-E77",
+                    "episodeName": "Maya Slaps Saanvi",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/8150/1796694258150-h",
+                    "updateDate": "08-12-2026",
+                    "episodeUrl": "https://serialtvmaza.sbs/sayonee-8th-december-2026-today-episode-update/"
+                },
+                {
+                    "seasonNumber": "1",
                     "episodeNumber": "76",
                     "duration": "23m",
                     "episodeCode": "S1-E76",
