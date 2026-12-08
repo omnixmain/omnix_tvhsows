@@ -15,6 +15,16 @@
             "episodes": [
                 {
                     "seasonNumber": "18",
+                    "episodeNumber": "77",
+                    "duration": "79m",
+                    "episodeCode": "S18-E77",
+                    "episodeName": "Aakansha Verma Takes The Hot Seat",
+                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030773/1796717004535851_KAUN_BANEGA_CROREPATI_S18_EP_77_landscape_thumbnail.jpeg",
+                    "updateDate": "08-12-2026",
+                    "episodeUrl": "https://www.sonyliv.com/shows/kaun-banega-crorepati-1700000195/aakansha-verma-takes-the-hot-seat-1090558469?watch=true"
+                },
+                {
+                    "seasonNumber": "18",
                     "episodeNumber": "76",
                     "duration": "90m",
                     "episodeCode": "S18-E76",
