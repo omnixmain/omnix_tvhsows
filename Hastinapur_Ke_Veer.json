@@ -15,13 +15,23 @@
             "episodes": [
                 {
                     "seasonNumber": "2",
+                    "episodeNumber": "163",
+                    "duration": "22m",
+                    "episodeCode": "S2-E163",
+                    "episodeName": "Kunti's Fear And Determination",
+                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030760/1796667390192155_Hastinapur_Ke_Veer_Ep163_landscape_thumb.jpg",
+                    "updateDate": "08-12-2026",
+                    "episodeUrl": "https://serialtvmaza.sbs/hastinapur-ke-veer-8th-december-2026-today-episode-update/"
+                },
+                {
+                    "seasonNumber": "2",
                     "episodeNumber": "162",
                     "duration": "21m",
                     "episodeCode": "S2-E162",
                     "episodeName": "Shakuni’s Plot To Divide The Pandavas",
                     "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030709/1796628208243451_Hastinapur_Ke_Veer_Ep_162_landscape_thumbnail.jpeg",
                     "updateDate": "07-12-2026",
-                    "episodeUrl": "https://serialtvmaza.sbs/hastinapur-ke-veer-7th-december-2026-today-episode-update/"
+                    "episodeUrl": "https://www.sonyliv.com/shows/hastinapur-ke-veer-1790007734/shakunis-plot-to-divide-the-pandavas-1090558439?watch=true"
                 },
                 {
                     "seasonNumber": "2",
