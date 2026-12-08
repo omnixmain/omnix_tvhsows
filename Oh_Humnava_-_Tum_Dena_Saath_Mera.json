@@ -15,6 +15,16 @@
             "episodes": [
                 {
                     "seasonNumber": "2",
+                    "episodeNumber": "6",
+                    "duration": "24m",
+                    "episodeCode": "S2-E6",
+                    "episodeName": "Renuka Confronts Madhuri",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/6858/1796694246858-h",
+                    "updateDate": "08-12-2026",
+                    "episodeUrl": "https://serialtvmaza.sbs/o-humnava-tum-dena-saath-mera-8th-december-2026-today-episode-update/"
+                },
+                {
+                    "seasonNumber": "2",
                     "episodeNumber": "5",
                     "duration": "21m",
                     "episodeCode": "S2-E5",
