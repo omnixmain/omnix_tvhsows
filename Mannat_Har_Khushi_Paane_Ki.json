@@ -15,6 +15,16 @@
             "episodes": [
                 {
                     "seasonNumber": "2",
+                    "episodeNumber": "43",
+                    "duration": "26m",
+                    "episodeCode": "S2-E43",
+                    "episodeName": "Mannat Arrives at Oberoi House",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/1423/1796694171423-h",
+                    "updateDate": "08-12-2026",
+                    "episodeUrl": ""
+                },
+                {
+                    "seasonNumber": "2",
                     "episodeNumber": "42",
                     "duration": "26m",
                     "episodeCode": "S2-E42",
