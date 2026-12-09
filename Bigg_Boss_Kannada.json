@@ -15,6 +15,16 @@
             "episodes": [
                 {
                     "seasonNumber": "13",
+                    "episodeNumber": "95",
+                    "duration": "1h 2m",
+                    "episodeCode": "S13-E95",
+                    "episodeName": "BBKan Day 94: Major Twists in TTF",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/9780/1796816219780-h",
+                    "updateDate": "09-12-2026",
+                    "episodeUrl": ""
+                },
+                {
+                    "seasonNumber": "13",
                     "episodeNumber": "94",
                     "duration": "1h 4m",
                     "episodeCode": "S13-E94",
