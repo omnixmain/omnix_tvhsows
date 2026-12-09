@@ -15,6 +15,16 @@
             "episodes": [
                 {
                     "seasonNumber": "2",
+                    "episodeNumber": "82",
+                    "duration": "54m",
+                    "episodeCode": "S2-E82",
+                    "episodeName": "Hammer Block Showdown",
+                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030801/179675309617625_INDIAN_GAME_SHOW_WITH_BHARTI_AND_HARSSH_S01_EP_82_landscape_thumb.jpg",
+                    "updateDate": "09-12-2026",
+                    "episodeUrl": "https://www.sonyliv.com/shows/indian-game-show-1790007836/hammer-block-showdown-1090558584?watch=true"
+                },
+                {
+                    "seasonNumber": "2",
                     "episodeNumber": "81",
                     "duration": "51m",
                     "episodeCode": "S2-E81",
