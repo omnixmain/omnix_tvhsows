@@ -15,6 +15,16 @@
             "episodes": [
                 {
                     "seasonNumber": "10",
+                    "episodeNumber": "95",
+                    "duration": "1h 9m",
+                    "episodeCode": "S10-E95",
+                    "episodeName": "BBTel Day 94: The Ultimate Money Deal",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/2846/1796822202846-h",
+                    "updateDate": "09-12-2026",
+                    "episodeUrl": ""
+                },
+                {
+                    "seasonNumber": "10",
                     "episodeNumber": "94",
                     "duration": "1h 1m",
                     "episodeCode": "S10-E94",
@@ -601,6 +611,96 @@
                     "episodeName": "BBTel Day 34: Nagarjuna Slams Unworthy Faces",
                     "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/4357/1791633674357-h",
                     "updateDate": "10-10-2026",
+                    "episodeUrl": ""
+                },
+                {
+                    "seasonNumber": "10",
+                    "episodeNumber": "34",
+                    "duration": "1h 13m",
+                    "episodeCode": "S10-E34",
+                    "episodeName": "BBTel Day 33: Jhansi Activates the Magic Key",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/5773/1791549245773-h",
+                    "updateDate": "09-10-2026",
+                    "episodeUrl": ""
+                },
+                {
+                    "seasonNumber": "10",
+                    "episodeNumber": "33",
+                    "duration": "1h 18m",
+                    "episodeCode": "S10-E33",
+                    "episodeName": "BBTel Day 32: Aman, Trigun Win Immunity",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/7540/1791462457540-h",
+                    "updateDate": "08-10-2026",
+                    "episodeUrl": ""
+                },
+                {
+                    "seasonNumber": "10",
+                    "episodeNumber": "32",
+                    "duration": "1h 7m",
+                    "episodeCode": "S10-E32",
+                    "episodeName": "BBTel Day 31: Super Star Challenge",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/3193/1791378733193-h",
+                    "updateDate": "07-10-2026",
+                    "episodeUrl": ""
+                },
+                {
+                    "seasonNumber": "10",
+                    "episodeNumber": "31",
+                    "duration": "1h 13m",
+                    "episodeCode": "S10-E31",
+                    "episodeName": "BBTel Day 30: Who Will Get Maximum Votes?",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/7959/1791291387959-h",
+                    "updateDate": "06-10-2026",
+                    "episodeUrl": ""
+                },
+                {
+                    "seasonNumber": "10",
+                    "episodeNumber": "30",
+                    "duration": "1h 16m",
+                    "episodeCode": "S10-E30",
+                    "episodeName": "BBTel Day 29: Road to Reload Nominations",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/6151/1791205416151-h",
+                    "updateDate": "05-10-2026",
+                    "episodeUrl": ""
+                },
+                {
+                    "seasonNumber": "10",
+                    "episodeNumber": "29",
+                    "duration": "1h 25m",
+                    "episodeCode": "S10-E29",
+                    "episodeName": "BBTel Day 28: Fun Night with Nagarjuna",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/5343/1791110925343-h",
+                    "updateDate": "04-10-2026",
+                    "episodeUrl": ""
+                },
+                {
+                    "seasonNumber": "10",
+                    "episodeNumber": "28",
+                    "duration": "1h 16m",
+                    "episodeCode": "S10-E28",
+                    "episodeName": "BBTel Day 27: Nagarjuna Exposes Game Secrets",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/741/1791034720741-h",
+                    "updateDate": "03-10-2026",
+                    "episodeUrl": ""
+                },
+                {
+                    "seasonNumber": "10",
+                    "episodeNumber": "27",
+                    "duration": "1h 11m",
+                    "episodeCode": "S10-E27",
+                    "episodeName": "BBTel Day 26: Immunity Up for Grabs",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/7176/1790947937176-h",
+                    "updateDate": "02-10-2026",
+                    "episodeUrl": ""
+                },
+                {
+                    "seasonNumber": "10",
+                    "episodeNumber": "26",
+                    "duration": "1h 16m",
+                    "episodeCode": "S10-E26",
+                    "episodeName": "BBTel Day 25: Daggers and Drama",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/4371/1790863764371-h",
+                    "updateDate": "01-10-2026",
                     "episodeUrl": ""
                 }
             ]
