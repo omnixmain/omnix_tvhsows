@@ -15,6 +15,16 @@
             "episodes": [
                 {
                     "seasonNumber": "5",
+                    "episodeNumber": "51",
+                    "duration": "60m",
+                    "episodeCode": "S5-E51",
+                    "episodeName": "Ketaki Kavane Aims High On The Hot Seat",
+                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030839/1796807068059695_KON_HONAR_CROREPATI_S05_EP_51_landscape_thumbnail.jpeg",
+                    "updateDate": "09-12-2026",
+                    "episodeUrl": "https://www.sonyliv.com/shows/kon-honaar-crorepati-1790007862/ketaki-kavane-aims-high-on-the-hot-seat-1090558479?watch=true"
+                },
+                {
+                    "seasonNumber": "5",
                     "episodeNumber": "50",
                     "duration": "54m",
                     "episodeCode": "S5-E50",
