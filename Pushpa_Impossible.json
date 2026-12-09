@@ -15,13 +15,23 @@
             "episodes": [
                 {
                     "seasonNumber": "15",
+                    "episodeNumber": "1411",
+                    "duration": "22m",
+                    "episodeCode": "S15-E1411",
+                    "episodeName": "Chirag And Shanaya Step Towards A New Beginning",
+                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030801/179675296485225_PUSHPA_IMPOSSIBLE_EP_1411_landscape_thumb.jpg",
+                    "updateDate": "09-12-2026",
+                    "episodeUrl": ""
+                },
+                {
+                    "seasonNumber": "15",
                     "episodeNumber": "1410",
                     "duration": "22m",
                     "episodeCode": "S15-E1410",
                     "episodeName": "Varun’s Big Move",
                     "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030760/1796667317434155_PUSHPA_IMPOSSIBLE_EP_1410_landscape_thumb.jpg",
                     "updateDate": "08-12-2026",
-                    "episodeUrl": "https://serialtvmaza.sbs/pushpa-impossible-8th-december-2026-today-episode-update/"
+                    "episodeUrl": "https://www.sonyliv.com/shows/pushpa-impossible-1700000921/varuns-big-move-1090558478?watch=true"
                 },
                 {
                     "seasonNumber": "15",
