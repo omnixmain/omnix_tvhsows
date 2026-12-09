@@ -10,13 +10,13 @@
             "streaming": "JioHotstar",
             "streamingLogo": "https://img.hotstar.com/image/upload/v1737554969/web-assets/prod/images/rebrand/logo.png",
             "language": "Telugu",
-            "ottReleaseDate": "December 08, 2026",
+            "ottReleaseDate": "December 09, 2026",
             "description": "Watch Bigg Boss Telugu on JioHotstar.",
             "episodes": [
                 {
                     "seasonNumber": "10",
                     "episodeNumber": "94",
-                    "duration": "1h 2m",
+                    "duration": "1h 1m",
                     "episodeCode": "S10-E94",
                     "episodeName": "BBTel Day 93: Cash Causes Clashes",
                     "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/406/1796733120406-h",
@@ -501,6 +501,106 @@
                     "episodeName": "BBTel Day 44: Nominations Spark Clashes",
                     "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/2267/1792500472267-h",
                     "updateDate": "20-10-2026",
+                    "episodeUrl": ""
+                },
+                {
+                    "seasonNumber": "10",
+                    "episodeNumber": "44",
+                    "duration": "1h 15m",
+                    "episodeCode": "S10-E44",
+                    "episodeName": "BBTel Day 43: Most Dreaded Phase - Nominations!",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/4144/1792416314144-h",
+                    "updateDate": "19-10-2026",
+                    "episodeUrl": ""
+                },
+                {
+                    "seasonNumber": "10",
+                    "episodeNumber": "43",
+                    "duration": "1h 11m",
+                    "episodeCode": "S10-E43",
+                    "episodeName": "BBTel Day 42: Dakshi Gets 2-Week Penalty!",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/261/1792328280261-h",
+                    "updateDate": "18-10-2026",
+                    "episodeUrl": ""
+                },
+                {
+                    "seasonNumber": "10",
+                    "episodeNumber": "42",
+                    "duration": "1h 25m",
+                    "episodeCode": "S10-E42",
+                    "episodeName": "BBTel Day 41: Nagarjuna’s Brutal Punishment",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/1516/1792248481516-h",
+                    "updateDate": "17-10-2026",
+                    "episodeUrl": ""
+                },
+                {
+                    "seasonNumber": "10",
+                    "episodeNumber": "41",
+                    "duration": "1h 14m",
+                    "episodeCode": "S10-E41",
+                    "episodeName": "BBTel Day 40: Referee's Rage Roars",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/6599/1792152476599-h",
+                    "updateDate": "16-10-2026",
+                    "episodeUrl": ""
+                },
+                {
+                    "seasonNumber": "10",
+                    "episodeNumber": "40",
+                    "duration": "1h 7m",
+                    "episodeCode": "S10-E40",
+                    "episodeName": "BBTel Day 39: Lines Drawn and Bonds Tested",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/2898/1792072012898-h",
+                    "updateDate": "15-10-2026",
+                    "episodeUrl": ""
+                },
+                {
+                    "seasonNumber": "10",
+                    "episodeNumber": "39",
+                    "duration": "1h 6m",
+                    "episodeCode": "S10-E39",
+                    "episodeName": "BBTel Day 38: OGs vs Wildfires Territory War",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/9875/1791984589875-h",
+                    "updateDate": "14-10-2026",
+                    "episodeUrl": ""
+                },
+                {
+                    "seasonNumber": "10",
+                    "episodeNumber": "38",
+                    "duration": "1h 10m",
+                    "episodeCode": "S10-E38",
+                    "episodeName": "BBTel Day 37: This Week's Nominations Declared!",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/5774/1791893645774-h",
+                    "updateDate": "13-10-2026",
+                    "episodeUrl": ""
+                },
+                {
+                    "seasonNumber": "10",
+                    "episodeNumber": "37",
+                    "duration": "1h 12m",
+                    "episodeCode": "S10-E37",
+                    "episodeName": "BBTel Day 36: Road Block Week",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/8602/1791811248602-h",
+                    "updateDate": "12-10-2026",
+                    "episodeUrl": ""
+                },
+                {
+                    "seasonNumber": "10",
+                    "episodeNumber": "36",
+                    "duration": "3h 5m",
+                    "episodeCode": "S10-E36",
+                    "episodeName": "BBTel Day 35: Wildcards Strike Shalini!",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/4945/1791719834945-h",
+                    "updateDate": "11-10-2026",
+                    "episodeUrl": ""
+                },
+                {
+                    "seasonNumber": "10",
+                    "episodeNumber": "35",
+                    "duration": "1h 15m",
+                    "episodeCode": "S10-E35",
+                    "episodeName": "BBTel Day 34: Nagarjuna Slams Unworthy Faces",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/4357/1791633674357-h",
+                    "updateDate": "10-10-2026",
                     "episodeUrl": ""
                 }
             ]
