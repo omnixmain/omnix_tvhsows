@@ -15,6 +15,16 @@
             "episodes": [
                 {
                     "seasonNumber": "18",
+                    "episodeNumber": "78",
+                    "duration": "75m",
+                    "episodeCode": "S18-E78",
+                    "episodeName": "Aman Jain Takes The Hotseat",
+                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030831/179680091862390_KAUN_BANEGA_CROREPATI_S18_EP_78_landscape_thumbnail.jpeg",
+                    "updateDate": "09-12-2026",
+                    "episodeUrl": "https://www.sonyliv.com/shows/kaun-banega-crorepati-1700000195/aman-jain-takes-the-hotseat-1090558587?watch=true"
+                },
+                {
+                    "seasonNumber": "18",
                     "episodeNumber": "77",
                     "duration": "79m",
                     "episodeCode": "S18-E77",
