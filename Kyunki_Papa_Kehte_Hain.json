@@ -15,13 +15,23 @@
             "episodes": [
                 {
                     "seasonNumber": "1",
+                    "episodeNumber": "73",
+                    "duration": "21m",
+                    "episodeCode": "S1-E73",
+                    "episodeName": "Simran Makes Her Decision",
+                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031101/1797270834801315_KYUNKI_PAPA_KEHTE_HAIN_EP_73_landscape_thumb.jpg",
+                    "updateDate": "15-12-2026",
+                    "episodeUrl": ""
+                },
+                {
+                    "seasonNumber": "1",
                     "episodeNumber": "72",
                     "duration": "22m",
                     "episodeCode": "S1-E72",
                     "episodeName": "Simran's Secret Plan",
                     "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031068/1797236471433525_KYUNKI_PAPA_KEHTE_HAIN_EP_72_landscape_thumb.jpg",
                     "updateDate": "14-12-2026",
-                    "episodeUrl": ""
+                    "episodeUrl": "https://www.sonyliv.com/shows/kyunki-papa-kehte-hain-1790007859/simrans-secret-plan-1090559313?watch=true"
                 },
                 {
                     "seasonNumber": "1",
