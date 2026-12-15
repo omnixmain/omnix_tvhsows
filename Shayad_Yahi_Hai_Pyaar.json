@@ -10,9 +10,49 @@
             "streaming": "JioHotstar",
             "streamingLogo": "https://img.hotstar.com/image/upload/v1737554969/web-assets/prod/images/rebrand/logo.png",
             "language": "Hindi",
-            "ottReleaseDate": "December 10, 2026",
+            "ottReleaseDate": "December 15, 2026",
             "description": "Escaping a toxic relationship, 35-year-old Preeti finds love and solace with Aarav. But the age gap stigma follows them everywhere! Can love overpower it all? Watch Shayad Yahi Hai Pyaar - Hindi Romance Drama serial on JioHotstar now.",
             "episodes": [
+                {
+                    "seasonNumber": "1",
+                    "episodeNumber": "62",
+                    "duration": "34m",
+                    "episodeCode": "S1-E62",
+                    "episodeName": "Aarav Rejects Zoe's Proposal",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/9853/1797276649853-h",
+                    "updateDate": "15-12-2026",
+                    "episodeUrl": ""
+                },
+                {
+                    "seasonNumber": "1",
+                    "episodeNumber": "61",
+                    "duration": "32m",
+                    "episodeCode": "S1-E61",
+                    "episodeName": "Aarav and Preeti's True Love",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/6728/1797215156728-h",
+                    "updateDate": "14-12-2026",
+                    "episodeUrl": ""
+                },
+                {
+                    "seasonNumber": "1",
+                    "episodeNumber": "60",
+                    "duration": "33m",
+                    "episodeCode": "S1-E60",
+                    "episodeName": "Preeti Fears Losing Aarav",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/1838/1797059941838-h",
+                    "updateDate": "12-12-2026",
+                    "episodeUrl": ""
+                },
+                {
+                    "seasonNumber": "1",
+                    "episodeNumber": "59",
+                    "duration": "27m",
+                    "episodeCode": "S1-E59",
+                    "episodeName": "Zoe Prepares to Propose to Aarav",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/2616/1796951192616-h",
+                    "updateDate": "11-12-2026",
+                    "episodeUrl": ""
+                },
                 {
                     "seasonNumber": "1",
                     "episodeNumber": "58",
