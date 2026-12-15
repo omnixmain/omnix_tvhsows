@@ -365,6 +365,16 @@
                 },
                 {
                     "seasonNumber": "13",
+                    "episodeNumber": "65",
+                    "duration": "1h 4m",
+                    "episodeCode": "S13-E65",
+                    "episodeName": "BBKan Day 64: Manja Enters with Special Surprise",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/6344/1794234736344-h",
+                    "updateDate": "09-11-2026",
+                    "episodeUrl": ""
+                },
+                {
+                    "seasonNumber": "13",
                     "episodeNumber": "64",
                     "duration": "1h 23m",
                     "episodeCode": "S13-E64",
