@@ -15,6 +15,16 @@
             "episodes": [
                 {
                     "seasonNumber": "1",
+                    "episodeNumber": "195",
+                    "duration": "21m",
+                    "episodeCode": "S1-E195",
+                    "episodeName": "Parshuram's Final Reunion",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/7882/1787016897882-h",
+                    "updateDate": "18-08-2026",
+                    "episodeUrl": ""
+                },
+                {
+                    "seasonNumber": "1",
                     "episodeNumber": "194",
                     "duration": "21m",
                     "episodeCode": "S1-E194",
@@ -1271,6 +1281,16 @@
                     "episodeName": "Aradhya Seeks Mercy",
                     "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/3207/1776085733207-h",
                     "updateDate": "13-04-2026",
+                    "episodeUrl": ""
+                },
+                {
+                    "seasonNumber": "1",
+                    "episodeNumber": "68",
+                    "duration": "43m",
+                    "episodeCode": "S1-E68",
+                    "episodeName": "Mahasangam: Anjali Saves the Day",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/2737/1776080752737-h",
+                    "updateDate": "12-04-2026",
                     "episodeUrl": ""
                 },
                 {
