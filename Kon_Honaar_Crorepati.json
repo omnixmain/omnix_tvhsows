@@ -2,7 +2,7 @@
     "tvShows": [
         {
             "name": "Kon Honaar Crorepati",
-            "banner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029411/1795100744487848_KHC_India_poster-image.jpg",
+            "banner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031095/1797258354000144_KHC_India_poster-image.jpg",
             "genre": "Game show",
             "rating": "8.0",
             "year": "2013",
@@ -13,6 +13,46 @@
             "ottReleaseDate": "October 12, 2026",
             "description": "Hosted by Madhuri Dixit, Kon Honar Crorepati is a thrilling Marathi quiz show where knowledge, courage and smart decisions can change lives. Contestants take on challenging questions for a chance to win a life-changing prize, while the new season raises the stakes with a fresh energy and one promise: Aata Khel Badalnar!",
             "episodes": [
+                {
+                    "seasonNumber": "5",
+                    "episodeNumber": "55",
+                    "duration": "56m",
+                    "episodeCode": "S5-E55",
+                    "episodeName": "Dhanashri Bhosale Takes The Hot Seat",
+                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031068/1797236401826525_KHC_EP_55_landscape_thumb.jpg",
+                    "updateDate": "14-12-2026",
+                    "episodeUrl": "https://www.sonyliv.com/shows/kon-honaar-crorepati-1790007862/dhanashri-bhosale-takes-the-hot-seat-1090558484?watch=true"
+                },
+                {
+                    "seasonNumber": "5",
+                    "episodeNumber": "54",
+                    "duration": "35m",
+                    "episodeCode": "S5-E54",
+                    "episodeName": "Dilip Kulkarni Makes KHC History",
+                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031020/1797081799543334_KON-HONAR-CROREPATI-S05-EP_54_landscape.jpg",
+                    "updateDate": "12-12-2026",
+                    "episodeUrl": "https://www.sonyliv.com/shows/kon-honaar-crorepati-1790007862/dilip-kulkarni-makes-khc-history-1090558482?watch=true"
+                },
+                {
+                    "seasonNumber": "5",
+                    "episodeNumber": "53",
+                    "duration": "55m",
+                    "episodeCode": "S5-E53",
+                    "episodeName": "Dilip Kulkarni On The Hot Seat",
+                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030968/1796982566204590_KON-HONAR-CROREPATI-S05-EP_53_landscape_thumb.jpg",
+                    "updateDate": "11-12-2026",
+                    "episodeUrl": "https://www.sonyliv.com/shows/kon-honaar-crorepati-1790007862/dilip-kulkarni-on-the-hot-seat-1090558481?watch=true"
+                },
+                {
+                    "seasonNumber": "5",
+                    "episodeNumber": "52",
+                    "duration": "50m",
+                    "episodeCode": "S5-E52",
+                    "episodeName": "Valmik Chitte Faces The Hot Seat",
+                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030892/1796893768967697_KON-HONAR-CROREPATI-S05-EP_52_landscape_thumb.jpg",
+                    "updateDate": "10-12-2026",
+                    "episodeUrl": "https://www.sonyliv.com/shows/kon-honaar-crorepati-1790007862/valmik-chitte-faces-the-hot-seat-1090558480?watch=true"
+                },
                 {
                     "seasonNumber": "5",
                     "episodeNumber": "51",
@@ -29,7 +69,7 @@
                     "duration": "54m",
                     "episodeCode": "S5-E50",
                     "episodeName": "Radhika Gandhe Takes The Hotseat",
-                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030780/1796722413116638_KHC_8th_Dec_Ep50_landscape_thumb.jpg",
+                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030768/1796712417837262_KON_HONAR_CROREPATI_S05_EP_50_landscape_thumbnail.jpeg",
                     "updateDate": "08-12-2026",
                     "episodeUrl": "https://www.sonyliv.com/shows/kon-honaar-crorepati-1790007862/radhika-gandhe-takes-the-hotseat-1090558466?watch=true"
                 },
