@@ -15,13 +15,53 @@
             "episodes": [
                 {
                     "seasonNumber": "15",
+                    "episodeNumber": "1415",
+                    "duration": "21m",
+                    "episodeCode": "S15-E1415",
+                    "episodeName": "The Mysterious Parcel Theft",
+                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031074/179723999263919_PUSHPA_IMPOSSIBLE_EP_1415_landscape.jpg",
+                    "updateDate": "14-12-2026",
+                    "episodeUrl": ""
+                },
+                {
+                    "seasonNumber": "15",
+                    "episodeNumber": "1414",
+                    "duration": "22m",
+                    "episodeCode": "S15-E1414",
+                    "episodeName": "Trouble For Shanaya",
+                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030999/1797012009563888_PUSHPA_IMPOSSIBLE_EP_1414_landscape_thumb.jpg",
+                    "updateDate": "12-12-2026",
+                    "episodeUrl": "https://www.sonyliv.com/shows/pushpa-impossible-1700000921/trouble-for-shanaya-1090559126?watch=true"
+                },
+                {
+                    "seasonNumber": "15",
+                    "episodeNumber": "1413",
+                    "duration": "22m",
+                    "episodeCode": "S15-E1413",
+                    "episodeName": "Tiger's Jealousy Knows No Bounds",
+                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030931/1796927547219332_PUSHPA_IMPOSSIBLE_EP_1413_landscape_thumb.jpg",
+                    "updateDate": "11-12-2026",
+                    "episodeUrl": "https://www.sonyliv.com/shows/pushpa-impossible-1700000921/tigers-jealousy-knows-no-bounds-1090559000?watch=true"
+                },
+                {
+                    "seasonNumber": "15",
+                    "episodeNumber": "1412",
+                    "duration": "22m",
+                    "episodeCode": "S15-E1412",
+                    "episodeName": "Will Varun Stop The Engagement?",
+                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030888/179688622780738_PUSHPA_IMPOSSIBLE_EP_1412_landscape_thumb.jpg",
+                    "updateDate": "10-12-2026",
+                    "episodeUrl": "https://www.sonyliv.com/shows/pushpa-impossible-1700000921/will-varun-stop-the-engagement-1090558825?watch=true"
+                },
+                {
+                    "seasonNumber": "15",
                     "episodeNumber": "1411",
                     "duration": "22m",
                     "episodeCode": "S15-E1411",
                     "episodeName": "Chirag And Shanaya Step Towards A New Beginning",
                     "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030801/179675296485225_PUSHPA_IMPOSSIBLE_EP_1411_landscape_thumb.jpg",
                     "updateDate": "09-12-2026",
-                    "episodeUrl": ""
+                    "episodeUrl": "https://www.sonyliv.com/shows/pushpa-impossible-1700000921/chirag-and-shanaya-step-towards-a-new-beginning-1090558597?watch=true"
                 },
                 {
                     "seasonNumber": "15",
