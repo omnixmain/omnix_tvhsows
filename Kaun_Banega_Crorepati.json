@@ -15,6 +15,36 @@
             "episodes": [
                 {
                     "seasonNumber": "18",
+                    "episodeNumber": "81",
+                    "duration": "73m",
+                    "episodeCode": "S18-E81",
+                    "episodeName": "Virendra Damade Takes The Hot Seat",
+                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031068/1797236420574525_KAUN-BANEGA-CROREPATI-S18-EP-81_landscape_thumb.jpg",
+                    "updateDate": "14-12-2026",
+                    "episodeUrl": "https://www.sonyliv.com/shows/kaun-banega-crorepati-1700000195/virendra-damade-takes-the-hot-seat-1090559306?watch=true"
+                },
+                {
+                    "seasonNumber": "18",
+                    "episodeNumber": "80",
+                    "duration": "77m",
+                    "episodeCode": "S18-E80",
+                    "episodeName": "S. Sunaina Ayenger On The Hot Seat",
+                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030956/179697197420845_KAUN-BANEGA-CROREPATI-S18-EP-80_landscape_thumb.jpg",
+                    "updateDate": "11-12-2026",
+                    "episodeUrl": "https://www.sonyliv.com/shows/kaun-banega-crorepati-1700000195/s-sunaina-ayenger-on-the-hot-seat-1090558983?watch=true"
+                },
+                {
+                    "seasonNumber": "18",
+                    "episodeNumber": "79",
+                    "duration": "84m",
+                    "episodeCode": "S18-E79",
+                    "episodeName": "Aman Jain Continues His Hot Seat Journey",
+                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030892/1796893787091697_KAUN-BANEGA-CROREPATI-S18-EP-79_landscape_thumb.jpg",
+                    "updateDate": "10-12-2026",
+                    "episodeUrl": "https://www.sonyliv.com/shows/kaun-banega-crorepati-1700000195/aman-jain-continues-his-hot-seat-journey-1090558806?watch=true"
+                },
+                {
+                    "seasonNumber": "18",
                     "episodeNumber": "78",
                     "duration": "75m",
                     "episodeCode": "S18-E78",
