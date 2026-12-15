@@ -185,6 +185,16 @@
                 },
                 {
                     "seasonNumber": "1",
+                    "episodeNumber": "9",
+                    "duration": "1h 9m",
+                    "episodeCode": "S1-E9",
+                    "episodeName": "Ladies Special",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/9708/1792179789708-h",
+                    "updateDate": "17-10-2026",
+                    "episodeUrl": ""
+                },
+                {
+                    "seasonNumber": "1",
                     "episodeNumber": "8",
                     "duration": "1h 10m",
                     "episodeCode": "S1-E8",
