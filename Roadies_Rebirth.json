@@ -10,9 +10,29 @@
             "streaming": "JioHotstar",
             "streamingLogo": "https://img.hotstar.com/image/upload/v1737554969/web-assets/prod/images/rebrand/logo.png",
             "language": "Hindi",
-            "ottReleaseDate": "December 10, 2026",
+            "ottReleaseDate": "December 15, 2026",
             "description": "A new era begins as Roadies returns with Rebirth! 6 Gang Leaders, 2 gangs and the ultimate OGs vs NewGs showdown. Who will rule the road? Watch Roadies - Rebirth - Hindi Reality Adventure serial on JioHotstar now.",
             "episodes": [
+                {
+                    "seasonNumber": "21",
+                    "episodeNumber": "18",
+                    "duration": "1h 49m",
+                    "episodeCode": "S21-E18",
+                    "episodeName": "Chaos Is Back!",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/362/1797046770362-h",
+                    "updateDate": "12-12-2026",
+                    "episodeUrl": ""
+                },
+                {
+                    "seasonNumber": "21",
+                    "episodeNumber": "17",
+                    "duration": "1h 40m",
+                    "episodeCode": "S21-E17",
+                    "episodeName": "Mohar-Mohar Ke Dhaage!",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/4841/1796965824841-h",
+                    "updateDate": "11-12-2026",
+                    "episodeUrl": ""
+                },
                 {
                     "seasonNumber": "21",
                     "episodeNumber": "16",
