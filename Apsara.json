@@ -10,9 +10,59 @@
             "streaming": "JioHotstar",
             "streamingLogo": "https://img.hotstar.com/image/upload/v1737554969/web-assets/prod/images/rebrand/logo.png",
             "language": "Hindi",
-            "ottReleaseDate": "December 10, 2026",
+            "ottReleaseDate": "December 15, 2026",
             "description": "Braving modern-day evils, power-blessed Sunheri is the sole protector of her celestial clan! But her blood sister Dhara stands in her way! Can she fight her? Watch Apsara - Hindi Fantasy Thriller Romance serial on JioHotstar now.",
             "episodes": [
+                {
+                    "seasonNumber": "1",
+                    "episodeNumber": "56",
+                    "duration": "21m",
+                    "episodeCode": "S1-E56",
+                    "episodeName": "Shaurya Comes to Sunheri-Dhara's Rescue",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/6348/1797286556348-h",
+                    "updateDate": "15-12-2026",
+                    "episodeUrl": ""
+                },
+                {
+                    "seasonNumber": "1",
+                    "episodeNumber": "55",
+                    "duration": "22m",
+                    "episodeCode": "S1-E55",
+                    "episodeName": "Saira's Ploy to Expose Sunheri",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/8987/1797215018987-h",
+                    "updateDate": "14-12-2026",
+                    "episodeUrl": ""
+                },
+                {
+                    "seasonNumber": "1",
+                    "episodeNumber": "54",
+                    "duration": "22m",
+                    "episodeCode": "S1-E54",
+                    "episodeName": "Sunheri Discovers Saira's Plan",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/4465/1797123284465-h",
+                    "updateDate": "13-12-2026",
+                    "episodeUrl": ""
+                },
+                {
+                    "seasonNumber": "1",
+                    "episodeNumber": "53",
+                    "duration": "21m",
+                    "episodeCode": "S1-E53",
+                    "episodeName": "Saira's Scheme against Sunheri",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/527/1797059820527-h",
+                    "updateDate": "12-12-2026",
+                    "episodeUrl": ""
+                },
+                {
+                    "seasonNumber": "1",
+                    "episodeNumber": "52",
+                    "duration": "22m",
+                    "episodeCode": "S1-E52",
+                    "episodeName": "Shaurya Vows to Protect Sunheri",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/3106/1796951193106-h",
+                    "updateDate": "11-12-2026",
+                    "episodeUrl": ""
+                },
                 {
                     "seasonNumber": "1",
                     "episodeNumber": "51",
