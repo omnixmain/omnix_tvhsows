@@ -385,11 +385,31 @@
                 },
                 {
                     "seasonNumber": "1",
+                    "episodeNumber": "25",
+                    "duration": "26m",
+                    "episodeCode": "S1-E25",
+                    "episodeName": "Aarav's Special Surprise for Preeti",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/2542/1792984452542-h",
+                    "updateDate": "26-10-2026",
+                    "episodeUrl": ""
+                },
+                {
+                    "seasonNumber": "1",
                     "episodeNumber": "24",
                     "duration": "26m",
                     "episodeCode": "S1-E24",
                     "episodeName": "Aarav and Preeti Get Closer",
                     "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/788/1792984440788-h",
+                    "updateDate": "26-10-2026",
+                    "episodeUrl": ""
+                },
+                {
+                    "seasonNumber": "1",
+                    "episodeNumber": "23",
+                    "duration": "25m",
+                    "episodeCode": "S1-E23",
+                    "episodeName": "Aarav and Preeti's Rainy Moments",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/8534/1792984428534-h",
                     "updateDate": "26-10-2026",
                     "episodeUrl": ""
                 },
@@ -590,26 +610,6 @@
                     "episodeCode": "S1-E3",
                     "episodeName": "A Shocker for Preeti",
                     "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/9130/1790624519130-h",
-                    "updateDate": "28-09-2026",
-                    "episodeUrl": ""
-                },
-                {
-                    "seasonNumber": "1",
-                    "episodeNumber": "2",
-                    "duration": "27m",
-                    "episodeCode": "S1-E2",
-                    "episodeName": "Preeti's Efforts to Impress Gaurav",
-                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/7190/1790685947190-h",
-                    "updateDate": "28-09-2026",
-                    "episodeUrl": ""
-                },
-                {
-                    "seasonNumber": "1",
-                    "episodeNumber": "1",
-                    "duration": "44m",
-                    "episodeCode": "S1-E1",
-                    "episodeName": "Preeti's World Turns Upside Down",
-                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/1646/1790610271646-h",
                     "updateDate": "28-09-2026",
                     "episodeUrl": ""
                 }
