@@ -115,6 +115,16 @@
                 },
                 {
                     "seasonNumber": "15",
+                    "episodeNumber": "11",
+                    "duration": "1h 8m",
+                    "episodeCode": "S15-E11",
+                    "episodeName": "All Eyes on ‘Special Power’",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/7161/1788605107161-h",
+                    "updateDate": "05-09-2026",
+                    "episodeUrl": ""
+                },
+                {
+                    "seasonNumber": "15",
                     "episodeNumber": "10",
                     "duration": "1h 7m",
                     "episodeCode": "S15-E10",
