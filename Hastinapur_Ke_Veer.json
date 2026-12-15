@@ -15,13 +15,53 @@
             "episodes": [
                 {
                     "seasonNumber": "2",
+                    "episodeNumber": "168",
+                    "duration": "30m",
+                    "episodeCode": "S2-E168",
+                    "episodeName": "Krishna - The Divine Birth.",
+                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031068/1797236437436525_Hastinapur-Ke-Veer-Ep-168_landscape_thumb.jpg",
+                    "updateDate": "14-12-2026",
+                    "episodeUrl": ""
+                },
+                {
+                    "seasonNumber": "2",
+                    "episodeNumber": "167",
+                    "duration": "25m",
+                    "episodeCode": "S2-E167",
+                    "episodeName": "The Pandavas Prove Their Valour",
+                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030999/1797012112280888_Hastinapur-Ke-Veer-Ep_167_landscape_thumb.jpg",
+                    "updateDate": "12-12-2026",
+                    "episodeUrl": "https://www.sonyliv.com/shows/hastinapur-ke-veer-1790007734/the-pandavas-prove-their-valour-1090559123?watch=true"
+                },
+                {
+                    "seasonNumber": "2",
+                    "episodeNumber": "166",
+                    "duration": "22m",
+                    "episodeCode": "S2-E166",
+                    "episodeName": "The Rise Of The Maha-Yoddhas",
+                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030931/1796927776165332_Hastinapur_Ke_Veer_Ep166_landscape_thumb.jpg",
+                    "updateDate": "11-12-2026",
+                    "episodeUrl": "https://www.sonyliv.com/shows/hastinapur-ke-veer-1790007734/the-rise-of-the-maha-yoddhas-1090558999?watch=true"
+                },
+                {
+                    "seasonNumber": "2",
+                    "episodeNumber": "165",
+                    "duration": "22m",
+                    "episodeCode": "S2-E165",
+                    "episodeName": "Nakul And Sahdev Reunite With Kunti",
+                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030888/179688637060938_Hastinapur-Ke-Veer-Ep-165_landscape_thumb.jpg",
+                    "updateDate": "10-12-2026",
+                    "episodeUrl": "https://www.sonyliv.com/shows/hastinapur-ke-veer-1790007734/nakul-and-sahdev-reunite-with-kunti-1090558824?watch=true"
+                },
+                {
+                    "seasonNumber": "2",
                     "episodeNumber": "164",
                     "duration": "22m",
                     "episodeCode": "S2-E164",
                     "episodeName": "Kunti Searches For The Twins",
                     "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030801/179675311348025_Hastinapur_Ke_Veer_Ep164_landscape_thumb.jpg",
                     "updateDate": "09-12-2026",
-                    "episodeUrl": ""
+                    "episodeUrl": "https://www.sonyliv.com/shows/hastinapur-ke-veer-1790007734/kunti-searches-for-the-twins-1090558593?watch=true"
                 },
                 {
                     "seasonNumber": "2",
