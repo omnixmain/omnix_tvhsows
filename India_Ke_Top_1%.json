@@ -10,9 +10,29 @@
             "streaming": "JioHotstar",
             "streamingLogo": "https://img.hotstar.com/image/upload/v1737554969/web-assets/prod/images/rebrand/logo.png",
             "language": "Hindi",
-            "ottReleaseDate": "December 10, 2026",
+            "ottReleaseDate": "December 15, 2026",
             "description": "1-2 ka 4, ya 4-2 ka 1? Hosted by Anil Kapoor, this top-tier quiz show is all about logic and reasoning, where 100 contestants vie to enter the elite 1% club! Watch India Ke Top 1% - Hindi Reality serial on JioHotstar now.",
             "episodes": [
+                {
+                    "seasonNumber": "1",
+                    "episodeNumber": "26",
+                    "duration": "56m",
+                    "episodeCode": "S1-E26",
+                    "episodeName": "Grand Finale Ft. Farah Khan",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/3495/1797086793495-h",
+                    "updateDate": "13-12-2026",
+                    "episodeUrl": ""
+                },
+                {
+                    "seasonNumber": "1",
+                    "episodeNumber": "25",
+                    "duration": "50m",
+                    "episodeCode": "S1-E25",
+                    "episodeName": "Play Along-side Anil Kapoor",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/5499/1797009035499-h",
+                    "updateDate": "12-12-2026",
+                    "episodeUrl": ""
+                },
                 {
                     "seasonNumber": "1",
                     "episodeNumber": "24",
