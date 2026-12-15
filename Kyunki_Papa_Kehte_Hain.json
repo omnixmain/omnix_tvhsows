@@ -15,13 +15,53 @@
             "episodes": [
                 {
                     "seasonNumber": "1",
+                    "episodeNumber": "72",
+                    "duration": "22m",
+                    "episodeCode": "S1-E72",
+                    "episodeName": "Simran's Secret Plan",
+                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031068/1797236471433525_KYUNKI_PAPA_KEHTE_HAIN_EP_72_landscape_thumb.jpg",
+                    "updateDate": "14-12-2026",
+                    "episodeUrl": ""
+                },
+                {
+                    "seasonNumber": "1",
+                    "episodeNumber": "71",
+                    "duration": "22m",
+                    "episodeCode": "S1-E71",
+                    "episodeName": "Ambar's Unexpected Family Twist",
+                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030999/1797012073244888_KYUNKI_PAPA_KEHTE_HAIN_EP_71_landscape_thumb.jpg",
+                    "updateDate": "12-12-2026",
+                    "episodeUrl": "https://www.sonyliv.com/shows/kyunki-papa-kehte-hain-1790007859/ambars-unexpected-family-twist-1090559110?watch=true"
+                },
+                {
+                    "seasonNumber": "1",
+                    "episodeNumber": "70",
+                    "duration": "21m",
+                    "episodeCode": "S1-E70",
+                    "episodeName": "Simran Is Confused",
+                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030931/1796927708908332_KYUNKI_PAPA_KEHTE_HAIN_EP_70_landscape_thumb.jpg",
+                    "updateDate": "11-12-2026",
+                    "episodeUrl": "https://www.sonyliv.com/shows/kyunki-papa-kehte-hain-1790007859/simran-is-confused-1090558986?watch=true"
+                },
+                {
+                    "seasonNumber": "1",
+                    "episodeNumber": "69",
+                    "duration": "22m",
+                    "episodeCode": "S1-E69",
+                    "episodeName": "Amber's Help Turns Into Betrayal",
+                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030888/179688632691738_KYUNKI_PAPA_KEHTE_HAIN_EP_69_landscape_thumb.jpg",
+                    "updateDate": "10-12-2026",
+                    "episodeUrl": "https://www.sonyliv.com/shows/kyunki-papa-kehte-hain-1790007859/ambers-help-turns-into-betrayal-1090558808?watch=true"
+                },
+                {
+                    "seasonNumber": "1",
                     "episodeNumber": "68",
                     "duration": "22m",
                     "episodeCode": "S1-E68",
                     "episodeName": "Pawan Sets A Trap",
                     "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030801/179675306473025_KYUNKI_PAPA_KEHTE_HAIN_EP_68_landscape_thumb.jpg",
                     "updateDate": "09-12-2026",
-                    "episodeUrl": ""
+                    "episodeUrl": "https://www.sonyliv.com/shows/kyunki-papa-kehte-hain-1790007859/pawan-sets-a-trap-1090558590?watch=true"
                 },
                 {
                     "seasonNumber": "1",
