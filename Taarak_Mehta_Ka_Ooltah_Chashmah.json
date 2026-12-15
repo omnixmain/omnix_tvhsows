@@ -15,13 +15,53 @@
             "episodes": [
                 {
                     "seasonNumber": "49",
+                    "episodeNumber": "4893",
+                    "duration": "15m",
+                    "episodeCode": "S49-E4893",
+                    "episodeName": "A Secret Plot Against The Binjola Family",
+                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031084/1797248667965286_Taarak_Mehta_Ka_Oolta_Chashmah_4893_landscape_thumb.jpg",
+                    "updateDate": "14-12-2026",
+                    "episodeUrl": ""
+                },
+                {
+                    "seasonNumber": "49",
+                    "episodeNumber": "4892",
+                    "duration": "20m",
+                    "episodeCode": "S49-E4892",
+                    "episodeName": "The Hidden Side Of Social Media",
+                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031010/1797070637851961_Taarak_Mehta_Ka_Oolta_Chashmah_4892_landscape.jpg",
+                    "updateDate": "12-12-2026",
+                    "episodeUrl": "https://www.sonyliv.com/shows/taarak-mehta-ka-ooltah-chashmah-1700000084/the-hidden-side-of-social-media-1090559121?watch=true"
+                },
+                {
+                    "seasonNumber": "49",
+                    "episodeNumber": "4891",
+                    "duration": "21m",
+                    "episodeCode": "S49-E4891",
+                    "episodeName": "Rupa Bhabhi's 100K Milestone",
+                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030973/1796985775971890_Taarak_Mehta_Ka_Oolta_Chashmah_4891_landscape_thumb.jpg",
+                    "updateDate": "11-12-2026",
+                    "episodeUrl": "https://www.sonyliv.com/shows/taarak-mehta-ka-ooltah-chashmah-1700000084/rupa-bhabhis-100k-milestone-1090558991?watch=true"
+                },
+                {
+                    "seasonNumber": "49",
+                    "episodeNumber": "4890",
+                    "duration": "17m",
+                    "episodeCode": "S49-E4890",
+                    "episodeName": "Will Ratan Drink The Tea?",
+                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030898/1796897680987352_Taarak_Mehta_Ka_Oolta_Chashmah_4890_landscape_thumb.jpg",
+                    "updateDate": "10-12-2026",
+                    "episodeUrl": "https://www.sonyliv.com/shows/taarak-mehta-ka-ooltah-chashmah-1700000084/will-ratan-drink-the-tea-1090558823?watch=true"
+                },
+                {
+                    "seasonNumber": "49",
                     "episodeNumber": "4889",
                     "duration": "21m",
                     "episodeCode": "S49-E4889",
                     "episodeName": "Popatlal Reveals The Real Reason",
                     "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030845/1796812909827632_Taarak_Mehta_Ka_Oolta_Chashmah_4889_landscape_thumbnail.png",
                     "updateDate": "09-12-2026",
-                    "episodeUrl": ""
+                    "episodeUrl": "https://www.sonyliv.com/shows/taarak-mehta-ka-ooltah-chashmah-1700000084/popatlal-reveals-the-real-reason-1090558592?watch=true"
                 },
                 {
                     "seasonNumber": "49",
