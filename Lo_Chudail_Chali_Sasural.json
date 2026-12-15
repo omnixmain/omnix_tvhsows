@@ -15,6 +15,46 @@
             "episodes": [
                 {
                     "seasonNumber": "1",
+                    "episodeNumber": "23",
+                    "duration": "21m",
+                    "episodeCode": "S1-E23",
+                    "episodeName": "Urvashi's Unforgivable Mistake",
+                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031074/179723996253619_LO_CHUDAIL_CHALI_SASURAL_EP_23_landscape.jpg",
+                    "updateDate": "14-12-2026",
+                    "episodeUrl": "https://www.sonyliv.com/shows/lo-chudail-chali-sasural-1790007924/urvashis-unforgivable-mistake-1090559314?watch=true"
+                },
+                {
+                    "seasonNumber": "1",
+                    "episodeNumber": "22",
+                    "duration": "21m",
+                    "episodeCode": "S1-E22",
+                    "episodeName": "Urvashi's Magical Makeover Plan",
+                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030999/1797012028752888_LO_CHUDAIL_CHALI_SASURAL_EP_22_landscape_thumb.jpg",
+                    "updateDate": "12-12-2026",
+                    "episodeUrl": "https://www.sonyliv.com/shows/lo-chudail-chali-sasural-1790007924/urvashis-magical-makeover-plan-1090559118?watch=true"
+                },
+                {
+                    "seasonNumber": "1",
+                    "episodeNumber": "21",
+                    "duration": "22m",
+                    "episodeCode": "S1-E21",
+                    "episodeName": "Urvashi's Refusal",
+                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030931/1796927613140332_LO_CHUDAIL_CHALI_SASURAL_EP_21_landscape_thumb.jpg",
+                    "updateDate": "11-12-2026",
+                    "episodeUrl": "https://www.sonyliv.com/shows/lo-chudail-chali-sasural-1790007924/urvashis-refusal-1090558987?watch=true"
+                },
+                {
+                    "seasonNumber": "1",
+                    "episodeNumber": "20",
+                    "duration": "22m",
+                    "episodeCode": "S1-E20",
+                    "episodeName": "Urvashi's Helpful Plan Backfires",
+                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030888/179688628443838_LO_CHUDAIL_CHALI_SASURAL_EP_20_landscape_thumb.jpg",
+                    "updateDate": "10-12-2026",
+                    "episodeUrl": "https://www.sonyliv.com/shows/lo-chudail-chali-sasural-1790007924/urvashis-helpful-plan-backfires-1090558809?watch=true"
+                },
+                {
+                    "seasonNumber": "1",
                     "episodeNumber": "19",
                     "duration": "22m",
                     "episodeCode": "S1-E19",
