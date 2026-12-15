@@ -65,6 +65,16 @@
                 },
                 {
                     "seasonNumber": "8",
+                    "episodeNumber": "94",
+                    "duration": "1h 19m",
+                    "episodeCode": "S8-E94",
+                    "episodeName": "BBMal Day 93: Special Guests and a Hefty Money Box",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/9080/1796732999080-h",
+                    "updateDate": "08-12-2026",
+                    "episodeUrl": ""
+                },
+                {
+                    "seasonNumber": "8",
                     "episodeNumber": "93",
                     "duration": "1h 18m",
                     "episodeCode": "S8-E93",
@@ -321,6 +331,26 @@
                     "episodeName": "BBMal Day 67: Legends Expose Flaws",
                     "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/8494/1794490258494-h",
                     "updateDate": "12-11-2026",
+                    "episodeUrl": ""
+                },
+                {
+                    "seasonNumber": "8",
+                    "episodeNumber": "67",
+                    "duration": "1h 23m",
+                    "episodeCode": "S8-E67",
+                    "episodeName": "BBMal Day 66: Season 5 Legends Shake Up the House",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/5886/1794402965886-h",
+                    "updateDate": "11-11-2026",
+                    "episodeUrl": ""
+                },
+                {
+                    "seasonNumber": "8",
+                    "episodeNumber": "66",
+                    "duration": "1h 19m",
+                    "episodeCode": "S8-E66",
+                    "episodeName": "BBMal Day 65: The Return of Season 4 Legends",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/9720/1794322659720-h",
+                    "updateDate": "10-11-2026",
                     "episodeUrl": ""
                 },
                 {
