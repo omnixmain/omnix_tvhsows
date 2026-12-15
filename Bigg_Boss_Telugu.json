@@ -10,9 +10,59 @@
             "streaming": "JioHotstar",
             "streamingLogo": "https://img.hotstar.com/image/upload/v1737554969/web-assets/prod/images/rebrand/logo.png",
             "language": "Telugu",
-            "ottReleaseDate": "December 10, 2026",
+            "ottReleaseDate": "December 15, 2026",
             "description": "Watch Bigg Boss Telugu on JioHotstar.",
             "episodes": [
+                {
+                    "seasonNumber": "10",
+                    "episodeNumber": "100",
+                    "duration": "1h 6m",
+                    "episodeCode": "S10-E100",
+                    "episodeName": "BBTel Day 99: A Chance for Vote Appeal",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/3051/1797257193051-h",
+                    "updateDate": "14-12-2026",
+                    "episodeUrl": ""
+                },
+                {
+                    "seasonNumber": "10",
+                    "episodeNumber": "99",
+                    "duration": "1h 26m",
+                    "episodeCode": "S10-E99",
+                    "episodeName": "BBTel Day 98: A Starry Visit and an Exit",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/8810/1797170818810-h",
+                    "updateDate": "13-12-2026",
+                    "episodeUrl": ""
+                },
+                {
+                    "seasonNumber": "10",
+                    "episodeNumber": "98",
+                    "duration": "1h 3m",
+                    "episodeCode": "S10-E98",
+                    "episodeName": "BBTel Day 97: Prize Money to Get Bigger?",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/9432/1797078239432-h",
+                    "updateDate": "12-12-2026",
+                    "episodeUrl": ""
+                },
+                {
+                    "seasonNumber": "10",
+                    "episodeNumber": "97",
+                    "duration": "54m",
+                    "episodeCode": "S10-E97",
+                    "episodeName": "BBTel Day 96: The Stage Is Being Set",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/2963/1796997922963-h",
+                    "updateDate": "11-12-2026",
+                    "episodeUrl": ""
+                },
+                {
+                    "seasonNumber": "10",
+                    "episodeNumber": "96",
+                    "duration": "59m",
+                    "episodeCode": "S10-E96",
+                    "episodeName": "BBTel Day 95: Betrayal and Apologies",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/361/1796910920361-h",
+                    "updateDate": "10-12-2026",
+                    "episodeUrl": ""
+                },
                 {
                     "seasonNumber": "10",
                     "episodeNumber": "95",
