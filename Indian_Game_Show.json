@@ -15,6 +15,16 @@
             "episodes": [
                 {
                     "seasonNumber": "2",
+                    "episodeNumber": "86",
+                    "duration": "48m",
+                    "episodeCode": "S2-E86",
+                    "episodeName": "Swing, Slip And Score!",
+                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031101/1797270921933315_INDIAN_GAME_SHOW-WITH-BHARTI-AND_HARSSH_S01_EP86_landscape_thumb.jpg",
+                    "updateDate": "15-12-2026",
+                    "episodeUrl": "https://www.sonyliv.com/shows/indian-game-show-1790007836/swing-slip-and-score-1090559444?watch=true"
+                },
+                {
+                    "seasonNumber": "2",
                     "episodeNumber": "85",
                     "duration": "58m",
                     "episodeCode": "S2-E85",
