@@ -15,6 +15,36 @@
             "episodes": [
                 {
                     "seasonNumber": "2",
+                    "episodeNumber": "85",
+                    "duration": "58m",
+                    "episodeCode": "S2-E85",
+                    "episodeName": "The Cage Drop Challenge",
+                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031066/1797233072224871_IGS_14th_Dec_Ep85_landscape_thumb.jpg",
+                    "updateDate": "14-12-2026",
+                    "episodeUrl": "https://www.sonyliv.com/shows/indian-game-show-1790007836/the-cage-drop-challenge-1090559303?watch=true"
+                },
+                {
+                    "seasonNumber": "2",
+                    "episodeNumber": "84",
+                    "duration": "54m",
+                    "episodeCode": "S2-E84",
+                    "episodeName": "Water, Wit And Wild Challenges",
+                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030931/1796927744630332_INDIAN_GAME_SHOW_WITH_BHARTI_AND_HARSSH_S01_EP_84_landscape_thumb.jpg",
+                    "updateDate": "11-12-2026",
+                    "episodeUrl": "https://www.sonyliv.com/shows/indian-game-show-1790007836/water-wit-and-wild-challenges-1090558979?watch=true"
+                },
+                {
+                    "seasonNumber": "2",
+                    "episodeNumber": "83",
+                    "duration": "55m",
+                    "episodeCode": "S2-E83",
+                    "episodeName": "Slide, Strike & Score",
+                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030888/179688634316638_INDIAN_GAME_SHOW-WITH-BHARTI-AND_HARSSH_S01_EP_83_landscape_thumb.jpg",
+                    "updateDate": "10-12-2026",
+                    "episodeUrl": "https://www.sonyliv.com/shows/indian-game-show-1790007836/slide-strike-score-1090558724?watch=true"
+                },
+                {
+                    "seasonNumber": "2",
                     "episodeNumber": "82",
                     "duration": "54m",
                     "episodeCode": "S2-E82",
