@@ -10,9 +10,19 @@
             "streaming": "JioHotstar",
             "streamingLogo": "https://img.hotstar.com/image/upload/v1737554969/web-assets/prod/images/rebrand/logo.png",
             "language": "Hindi",
-            "ottReleaseDate": "December 15, 2026",
+            "ottReleaseDate": "December 16, 2026",
             "description": "Escaping a toxic relationship, 35-year-old Preeti finds love and solace with Aarav. But the age gap stigma follows them everywhere! Can love overpower it all? Watch Shayad Yahi Hai Pyaar - Hindi Romance Drama serial on JioHotstar now.",
             "episodes": [
+                {
+                    "seasonNumber": "1",
+                    "episodeNumber": "63",
+                    "duration": "30m",
+                    "episodeCode": "S1-E63",
+                    "episodeName": "Preeti's Secret Burden",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/3538/1797346503538-h",
+                    "updateDate": "16-12-2026",
+                    "episodeUrl": ""
+                },
                 {
                     "seasonNumber": "1",
                     "episodeNumber": "62",
@@ -610,6 +620,26 @@
                     "episodeCode": "S1-E3",
                     "episodeName": "A Shocker for Preeti",
                     "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/9130/1790624519130-h",
+                    "updateDate": "28-09-2026",
+                    "episodeUrl": ""
+                },
+                {
+                    "seasonNumber": "1",
+                    "episodeNumber": "2",
+                    "duration": "27m",
+                    "episodeCode": "S1-E2",
+                    "episodeName": "Preeti's Efforts to Impress Gaurav",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/7190/1790685947190-h",
+                    "updateDate": "28-09-2026",
+                    "episodeUrl": ""
+                },
+                {
+                    "seasonNumber": "1",
+                    "episodeNumber": "1",
+                    "duration": "44m",
+                    "episodeCode": "S1-E1",
+                    "episodeName": "Preeti's World Turns Upside Down",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/1646/1790610271646-h",
                     "updateDate": "28-09-2026",
                     "episodeUrl": ""
                 }
