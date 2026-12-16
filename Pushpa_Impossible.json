@@ -15,13 +15,23 @@
             "episodes": [
                 {
                     "seasonNumber": "15",
+                    "episodeNumber": "1416",
+                    "duration": "21m",
+                    "episodeCode": "S15-E1416",
+                    "episodeName": "Varun Caught In Randhawa's Trap",
+                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031101/1797270788157315_PUSHPA_IMPOSSIBLE_EP_1416_landscape_thumb.jpg",
+                    "updateDate": "15-12-2026",
+                    "episodeUrl": ""
+                },
+                {
+                    "seasonNumber": "15",
                     "episodeNumber": "1415",
                     "duration": "21m",
                     "episodeCode": "S15-E1415",
                     "episodeName": "The Mysterious Parcel Theft",
                     "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031074/179723999263919_PUSHPA_IMPOSSIBLE_EP_1415_landscape.jpg",
                     "updateDate": "14-12-2026",
-                    "episodeUrl": ""
+                    "episodeUrl": "https://www.sonyliv.com/shows/pushpa-impossible-1700000921/the-mysterious-parcel-theft-1090559319?watch=true"
                 },
                 {
                     "seasonNumber": "15",
