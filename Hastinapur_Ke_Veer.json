@@ -15,13 +15,23 @@
             "episodes": [
                 {
                     "seasonNumber": "2",
+                    "episodeNumber": "169",
+                    "duration": "23m",
+                    "episodeCode": "S2-E169",
+                    "episodeName": "Krishna's Birth Brings Joy To Gokul",
+                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031101/1797270932099315_Hastinapur-Ke-Veer-Ep169_landscape_thumb.jpg",
+                    "updateDate": "15-12-2026",
+                    "episodeUrl": ""
+                },
+                {
+                    "seasonNumber": "2",
                     "episodeNumber": "168",
                     "duration": "30m",
                     "episodeCode": "S2-E168",
                     "episodeName": "Krishna - The Divine Birth.",
                     "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031068/1797236437436525_Hastinapur-Ke-Veer-Ep-168_landscape_thumb.jpg",
                     "updateDate": "14-12-2026",
-                    "episodeUrl": ""
+                    "episodeUrl": "https://www.sonyliv.com/shows/hastinapur-ke-veer-1790007734/krishna-the-divine-birth-1090559318?watch=true"
                 },
                 {
                     "seasonNumber": "2",
