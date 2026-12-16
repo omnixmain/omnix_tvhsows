@@ -15,6 +15,16 @@
             "episodes": [
                 {
                     "seasonNumber": "18",
+                    "episodeNumber": "82",
+                    "duration": "76m",
+                    "episodeCode": "S18-E82",
+                    "episodeName": "Gaurav Khairnar Steps Into The Spotlight",
+                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031109/179731719339068_KAUN-BANEGA-CROREPATI-S18-EP-82_landscape.jpg",
+                    "updateDate": "15-12-2026",
+                    "episodeUrl": "https://www.sonyliv.com/shows/kaun-banega-crorepati-1700000195/gaurav-khairnar-steps-into-the-spotlight-1090559446?watch=true"
+                },
+                {
+                    "seasonNumber": "18",
                     "episodeNumber": "81",
                     "duration": "73m",
                     "episodeCode": "S18-E81",
