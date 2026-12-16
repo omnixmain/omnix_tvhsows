@@ -15,13 +15,23 @@
             "episodes": [
                 {
                     "seasonNumber": "49",
+                    "episodeNumber": "4894",
+                    "duration": "16m",
+                    "episodeCode": "S49-E4894",
+                    "episodeName": "Ratan Trapped In An Online Scam",
+                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031134/1797335117019829_Taarak_Mehta_Ka_Oolta_Chashmah_4894_landscape_thumb.jpg",
+                    "updateDate": "15-12-2026",
+                    "episodeUrl": ""
+                },
+                {
+                    "seasonNumber": "49",
                     "episodeNumber": "4893",
                     "duration": "15m",
                     "episodeCode": "S49-E4893",
                     "episodeName": "A Secret Plot Against The Binjola Family",
                     "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031084/1797248667965286_Taarak_Mehta_Ka_Oolta_Chashmah_4893_landscape_thumb.jpg",
                     "updateDate": "14-12-2026",
-                    "episodeUrl": ""
+                    "episodeUrl": "https://www.sonyliv.com/shows/taarak-mehta-ka-ooltah-chashmah-1700000084/a-secret-plot-against-the-binjola-family-1090559317?watch=true"
                 },
                 {
                     "seasonNumber": "49",
