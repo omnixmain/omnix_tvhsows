@@ -2,7 +2,7 @@
     "tvShows": [
         {
             "name": "Indian Game Show",
-            "banner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000026009/1791448636568483_INDIAN_GAME_SHOW_2026_poster-image.jpg",
+            "banner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031154/1797408644575590_IGS_Poster_Image.jpg",
             "genre": "Game show, Comedy",
             "rating": "8.0",
             "year": "2021",
@@ -13,6 +13,16 @@
             "ottReleaseDate": "August 11, 2026",
             "description": "Indian Game Show with Bharti and Harssh is a lively entertainment game show hosted by the popular duo. Celebrities take on fun physical, comedy and skill-based challenges, competing for exciting prizes while facing amusing punishments. With audience participation, engaging interactions and Harssh-Bharti's signature humour, each episode delivers laughter, surprises and family entertainment.",
             "episodes": [
+                {
+                    "seasonNumber": "2",
+                    "episodeNumber": "87",
+                    "duration": "58m",
+                    "episodeCode": "S2-E87",
+                    "episodeName": "Wobbles, Tangles And Wild Challenges!",
+                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031147/1797356015857240_INDIAN_GAME_SHOW_WITH_BHARTI_AND_HARSSH_S01_EP_87_landscape_thumb.jpg",
+                    "updateDate": "16-12-2026",
+                    "episodeUrl": "https://www.sonyliv.com/shows/indian-game-show-1790007836/wobbles-tangles-and-wild-challenges-1090559578?watch=true"
+                },
                 {
                     "seasonNumber": "2",
                     "episodeNumber": "86",
