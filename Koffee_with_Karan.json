@@ -10,9 +10,19 @@
             "streaming": "JioHotstar",
             "streamingLogo": "https://img.hotstar.com/image/upload/v1737554969/web-assets/prod/images/rebrand/logo.png",
             "language": "Hindi",
-            "ottReleaseDate": "December 16, 2026",
+            "ottReleaseDate": "December 17, 2026",
             "description": "Gossip, glamour and unfiltered conversations! Karan Johar returns for the final season of this pop culture phenomenon with a potent brew of steaming hot koffee. Watch Koffee With Karan - Hindi English Talk Show serial on JioHotstar now.",
             "episodes": [
+                {
+                    "seasonNumber": "9",
+                    "episodeNumber": "10",
+                    "duration": "58m",
+                    "episodeCode": "S9-E10",
+                    "episodeName": "Disha Patani, Aditya Roy Kapur and Tara Sutaria",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/7298/1797347077298-h",
+                    "updateDate": "16-12-2026",
+                    "episodeUrl": ""
+                },
                 {
                     "seasonNumber": "9",
                     "episodeNumber": "9",
@@ -21,7 +31,7 @@
                     "episodeName": "Sara Ali Khan and Ibrahim Ali Khan",
                     "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/5734/1796799375734-h",
                     "updateDate": "09-12-2026",
-                    "episodeUrl": "1080P:https://vcloud.my/m1t3mmvfjrl114m#720P:https://vcloud.my/tfpikqmimqjv3qs"
+                    "episodeUrl": ""
                 },
                 {
                     "seasonNumber": "9",
@@ -31,7 +41,7 @@
                     "episodeName": "Sharvari, Lakshya and Vedang Raina",
                     "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/7574/1796109287574-h",
                     "updateDate": "02-12-2026",
-                    "episodeUrl": "1080P:https://vcloud.my/1s10zbgzs2ggxyg#720P:https://vcloud.my/q-otf44fzpqpdqh"
+                    "episodeUrl": ""
                 },
                 {
                     "seasonNumber": "9",
@@ -41,7 +51,7 @@
                     "episodeName": "Akshay Kumar and Ravi Kishan",
                     "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/9486/1795599979486-h",
                     "updateDate": "25-11-2026",
-                    "episodeUrl": "1080P:https://vcloud.my/8mbyj2hsj3hxham#720P:https://vcloud.my/fnksfd0stdi01fk"
+                    "episodeUrl": ""
                 },
                 {
                     "seasonNumber": "9",
@@ -51,7 +61,7 @@
                     "episodeName": "Ananya Birla and Ananya Panday",
                     "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/6712/1794993456712-h",
                     "updateDate": "18-11-2026",
-                    "episodeUrl": "1080P:https://vcloud.my/_tzj_khj6as__xg#720P:https://vcloud.my/1e8eqhvpovp7bsb"
+                    "episodeUrl": ""
                 },
                 {
                     "seasonNumber": "9",
@@ -61,7 +71,7 @@
                     "episodeName": "Kiara Advani and Sidharth Malhotra",
                     "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/3141/1794386523141-h",
                     "updateDate": "11-11-2026",
-                    "episodeUrl": "1080P:https://vcloud.my/r-xj2j-5hmmn5pq#720P:https://vcloud.my/4hkkklzkphzp2cd"
+                    "episodeUrl": ""
                 },
                 {
                     "seasonNumber": "9",
@@ -71,7 +81,7 @@
                     "episodeName": "Saif Ali Khan and Kareena Kapoor Khan",
                     "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/7112/1793787757112-h",
                     "updateDate": "04-11-2026",
-                    "episodeUrl": "1080P:https://vcloud.my/mm11vxuonnkonsm#720P:https://vcloud.my/xx0x00wm60x0pwx"
+                    "episodeUrl": ""
                 },
                 {
                     "seasonNumber": "9",
@@ -81,7 +91,7 @@
                     "episodeName": "Varun Dhawan and Janhvi Kapoor",
                     "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/2821/1793182602821-h",
                     "updateDate": "28-10-2026",
-                    "episodeUrl": "1080P:https://vcloud.my/wqxws5lc5dcz1en#720P:https://vcloud.my/cvegggozdvhzgl6"
+                    "episodeUrl": ""
                 },
                 {
                     "seasonNumber": "9",
@@ -91,7 +101,7 @@
                     "episodeName": "Vijay Deverakonda and Rashmika Mandanna",
                     "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/2579/1792569742579-h",
                     "updateDate": "21-10-2026",
-                    "episodeUrl": "1080P:https://vcloud.my/m7ecc0wcouon-cu#720P:https://vcloud.my/m6kwqcm8osmmooo"
+                    "episodeUrl": ""
                 },
                 {
                     "seasonNumber": "9",
@@ -101,7 +111,7 @@
                     "episodeName": "Salman Khan",
                     "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/6925/1791964726925-h",
                     "updateDate": "14-10-2026",
-                    "episodeUrl": "1080P:https://vcloud.my/cxveibofcwzsbse#720P:https://vcloud.my/d4urk4gz0uz3kzi"
+                    "episodeUrl": ""
                 }
             ]
         }
