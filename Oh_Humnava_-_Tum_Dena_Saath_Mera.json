@@ -10,9 +10,29 @@
             "streaming": "JioHotstar",
             "streamingLogo": "https://img.hotstar.com/image/upload/v1737554969/web-assets/prod/images/rebrand/logo.png",
             "language": "Hindi",
-            "ottReleaseDate": "December 15, 2026",
+            "ottReleaseDate": "December 17, 2026",
             "description": "Radhika is a reserved lawyer who stays away from the spotlight. When fate ties her to Bollywood superstar Krish, their hate-to-love story becomes a hot goss! Watch Oh Humnava - Tum Dena Saath Mera - Hindi Romance Drama serial on JioHotstar now.",
             "episodes": [
+                {
+                    "seasonNumber": "2",
+                    "episodeNumber": "15",
+                    "duration": "21m",
+                    "episodeCode": "S2-E15",
+                    "episodeName": "Radhika Agrees to Train Krish",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/1917/1797470161917-h",
+                    "updateDate": "17-12-2026",
+                    "episodeUrl": ""
+                },
+                {
+                    "seasonNumber": "2",
+                    "episodeNumber": "14",
+                    "duration": "21m",
+                    "episodeCode": "S2-E14",
+                    "episodeName": "Renuka Slaps Durva",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/4298/1797384574298-h",
+                    "updateDate": "16-12-2026",
+                    "episodeUrl": ""
+                },
                 {
                     "seasonNumber": "2",
                     "episodeNumber": "13",
@@ -28,7 +48,7 @@
                     "episodeNumber": "12",
                     "duration": "21m",
                     "episodeCode": "S2-E12",
-                    "episodeName": "Dhurva's Shooting with Krish",
+                    "episodeName": "Durva's Shooting with Krish",
                     "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/8749/1797215128749-h",
                     "updateDate": "14-12-2026",
                     "episodeUrl": ""
@@ -98,7 +118,7 @@
                     "episodeNumber": "5",
                     "duration": "21m",
                     "episodeCode": "S2-E5",
-                    "episodeName": "Dhurva Joins Krish on Set",
+                    "episodeName": "Durva Joins Krish on Set",
                     "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/9254/1796611649254-h",
                     "updateDate": "07-12-2026",
                     "episodeUrl": ""
@@ -118,7 +138,7 @@
                     "episodeNumber": "3",
                     "duration": "21m",
                     "episodeCode": "S2-E3",
-                    "episodeName": "Radhika and Dhurva's Emotional Bond",
+                    "episodeName": "Radhika and Durva's Emotional Bond",
                     "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/2663/1796433892663-h",
                     "updateDate": "05-12-2026",
                     "episodeUrl": ""
