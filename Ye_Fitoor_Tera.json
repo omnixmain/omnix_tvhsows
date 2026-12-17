@@ -10,15 +10,25 @@
             "streaming": "JioHotstar",
             "streamingLogo": "https://img.hotstar.com/image/upload/v1737554969/web-assets/prod/images/rebrand/logo.png",
             "language": "Hindi",
-            "ottReleaseDate": "December 16, 2026",
+            "ottReleaseDate": "December 17, 2026",
             "description": "Reclusive Saumya finds the strength to reclaim her life when she meets Jeet, a free-spirited rebel. A passionate love story blooms in the heart of Prayagraj. Watch Yeh Fitoor Tera - Hindi Romance Drama serial on JioHotstar now.",
             "episodes": [
+                {
+                    "seasonNumber": "1",
+                    "episodeNumber": "133",
+                    "duration": "23m",
+                    "episodeCode": "S1-E133",
+                    "episodeName": "Jeet-Saumya Secure Bail",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/9107/1797469989107-h",
+                    "updateDate": "17-12-2026",
+                    "episodeUrl": ""
+                },
                 {
                     "seasonNumber": "1",
                     "episodeNumber": "132",
                     "duration": "23m",
                     "episodeCode": "S1-E132",
-                    "episodeName": "Saumya Behind Bars",
+                    "episodeName": "Saumya Is Behind the Bars!",
                     "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/6189/1797384626189-h",
                     "updateDate": "16-12-2026",
                     "episodeUrl": ""
