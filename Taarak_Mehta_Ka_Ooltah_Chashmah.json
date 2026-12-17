@@ -15,13 +15,23 @@
             "episodes": [
                 {
                     "seasonNumber": "49",
+                    "episodeNumber": "4895",
+                    "duration": "21m",
+                    "episodeCode": "S49-E4895",
+                    "episodeName": "Ratan Blames Rupa ",
+                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031167/1797420781911955_Taarak_Mehta_Ka_Oolta_Chashmah_4895_landscape_thumb.jpg",
+                    "updateDate": "16-12-2026",
+                    "episodeUrl": ""
+                },
+                {
+                    "seasonNumber": "49",
                     "episodeNumber": "4894",
                     "duration": "16m",
                     "episodeCode": "S49-E4894",
-                    "episodeName": "Ratan Trapped In An Online Scam",
+                    "episodeName": "Ratan Rushes To Gokuldham",
                     "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031134/1797335117019829_Taarak_Mehta_Ka_Oolta_Chashmah_4894_landscape_thumb.jpg",
                     "updateDate": "15-12-2026",
-                    "episodeUrl": ""
+                    "episodeUrl": "https://www.sonyliv.com/shows/taarak-mehta-ka-ooltah-chashmah-1700000084/ratan-rushes-to-gokuldham-1090559450?watch=true"
                 },
                 {
                     "seasonNumber": "49",
