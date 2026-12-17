@@ -15,6 +15,16 @@
             "episodes": [
                 {
                     "seasonNumber": "5",
+                    "episodeNumber": "57",
+                    "duration": "49m",
+                    "episodeCode": "S5-E57",
+                    "episodeName": "Navanath Ghait Takes The Hotseat",
+                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031168/1797418624084105_KON-HONAR-CROREPATI-S05-EP-57_landscape_thumb.jpg",
+                    "updateDate": "16-12-2026",
+                    "episodeUrl": "https://www.sonyliv.com/shows/kon-honaar-crorepati-1790007862/navanath-ghait-takes-the-hotseat-1090559575?watch=true"
+                },
+                {
+                    "seasonNumber": "5",
                     "episodeNumber": "56",
                     "duration": "61m",
                     "episodeCode": "S5-E56",
