@@ -15,6 +15,16 @@
             "episodes": [
                 {
                     "seasonNumber": "1",
+                    "episodeNumber": "25",
+                    "duration": "23m",
+                    "episodeCode": "S1-E25",
+                    "episodeName": "Urvashi's Wish Is Her Command",
+                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031147/1797355950319240_LO_CHUDAIL_CHALI_SASURAL_EP_25_landscape_thumb.jpg",
+                    "updateDate": "16-12-2026",
+                    "episodeUrl": "https://www.sonyliv.com/shows/lo-chudail-chali-sasural-1790007924/urvashis-wish-is-her-command-1090559583?watch=true"
+                },
+                {
+                    "seasonNumber": "1",
                     "episodeNumber": "24",
                     "duration": "22m",
                     "episodeCode": "S1-E24",
@@ -128,10 +138,10 @@
                     "episodeNumber": "13",
                     "duration": "22m",
                     "episodeCode": "S1-E13",
-                    "episodeName": "Can Aarav Convince Meenakshi?",
+                    "episodeName": "Can Aarav Convince Kamini?",
                     "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030478/1796149488376492_LO_CHUDAIL_CHALI_SASURAL_EP_13_landscape_thumb.jpg",
                     "updateDate": "02-12-2026",
-                    "episodeUrl": "https://www.sonyliv.com/shows/lo-chudail-chali-sasural-1790007924/can-aarav-convince-meenakshi-1090557792?watch=true"
+                    "episodeUrl": "https://www.sonyliv.com/shows/lo-chudail-chali-sasural-1790007924/can-aarav-convince-kamini-1090557792?watch=true"
                 },
                 {
                     "seasonNumber": "1",
