@@ -15,6 +15,16 @@
             "episodes": [
                 {
                     "seasonNumber": "18",
+                    "episodeNumber": "83",
+                    "duration": "77m",
+                    "episodeCode": "S18-E83",
+                    "episodeName": "Shreya Dhanta Takes The Hotseat",
+                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031159/1797409653779590_KAUN-BANEGA-CROREPATI-S18-EP-83_landscape_thumb.jpg",
+                    "updateDate": "16-12-2026",
+                    "episodeUrl": "https://www.sonyliv.com/shows/kaun-banega-crorepati-1700000195/shreya-dhanta-takes-the-hotseat-1090559580?watch=true"
+                },
+                {
+                    "seasonNumber": "18",
                     "episodeNumber": "82",
                     "duration": "76m",
                     "episodeCode": "S18-E82",
