@@ -15,6 +15,16 @@
             "episodes": [
                 {
                     "seasonNumber": "1",
+                    "episodeNumber": "26",
+                    "duration": "22m",
+                    "episodeCode": "S1-E26",
+                    "episodeName": "Urvashi's Fan Club Gets Out Of Hand",
+                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031201/1797444064630328_LO_CHUDAIL_CHALI_SASURAL_EP_26_landscape_thumb.jpg",
+                    "updateDate": "17-12-2026",
+                    "episodeUrl": "https://www.sonyliv.com/shows/lo-chudail-chali-sasural-1790007924/urvashis-fan-club-gets-out-of-hand-1090559681?watch=true"
+                },
+                {
+                    "seasonNumber": "1",
                     "episodeNumber": "25",
                     "duration": "23m",
                     "episodeCode": "S1-E25",
