@@ -15,6 +15,16 @@
             "episodes": [
                 {
                     "seasonNumber": "5",
+                    "episodeNumber": "58",
+                    "duration": "59m",
+                    "episodeCode": "S5-E58",
+                    "episodeName": "Sandhya Tanksale Takes The Hotseat",
+                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031205/1797485216027308_KON-HONAR-CROREPATI-S05-EP_58_landscape_thumb.jpg",
+                    "updateDate": "17-12-2026",
+                    "episodeUrl": "https://www.sonyliv.com/shows/kon-honaar-crorepati-1790007862/sandhya-tanksale-takes-the-hotseat-1090559672?watch=true"
+                },
+                {
+                    "seasonNumber": "5",
                     "episodeNumber": "57",
                     "duration": "49m",
                     "episodeCode": "S5-E57",
