@@ -15,13 +15,23 @@
             "episodes": [
                 {
                     "seasonNumber": "15",
+                    "episodeNumber": "1418",
+                    "duration": "22m",
+                    "episodeCode": "S15-E1418",
+                    "episodeName": "Varun's Plans Face A Setback",
+                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031201/1797444045540328_PUSHPA_IMPOSSIBLE_EP_1418_landscape_thumb.jpg",
+                    "updateDate": "17-12-2026",
+                    "episodeUrl": ""
+                },
+                {
+                    "seasonNumber": "15",
                     "episodeNumber": "1417",
                     "duration": "21m",
                     "episodeCode": "S15-E1417",
                     "episodeName": "Pushpa Fights For Chirag",
                     "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031147/1797355939297240_PUSHPA_IMPOSSIBLE_EP_1417_landscape_thumb.jpg",
                     "updateDate": "16-12-2026",
-                    "episodeUrl": ""
+                    "episodeUrl": "https://www.sonyliv.com/shows/pushpa-impossible-1700000921/pushpa-fights-for-chirag-1090559588?watch=true"
                 },
                 {
                     "seasonNumber": "15",
