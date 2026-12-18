@@ -10,15 +10,25 @@
             "streaming": "JioHotstar",
             "streamingLogo": "https://img.hotstar.com/image/upload/v1737554969/web-assets/prod/images/rebrand/logo.png",
             "language": "Hindi",
-            "ottReleaseDate": "December 17, 2026",
+            "ottReleaseDate": "December 18, 2026",
             "description": "Braving modern-day evils, power-blessed Sunheri is the sole protector of her celestial clan! But her blood sister Dhara stands in her way! Can she fight her? Watch Apsara - Hindi Fantasy Thriller Romance serial on JioHotstar now.",
             "episodes": [
+                {
+                    "seasonNumber": "1",
+                    "episodeNumber": "59",
+                    "duration": "22m",
+                    "episodeCode": "S1-E59",
+                    "episodeName": "Saira's Search for the Apsara",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/8112/1797554588112-h",
+                    "updateDate": "18-12-2026",
+                    "episodeUrl": ""
+                },
                 {
                     "seasonNumber": "1",
                     "episodeNumber": "58",
                     "duration": "21m",
                     "episodeCode": "S1-E58",
-                    "episodeName": "Saira's New Suspicion",
+                    "episodeName": "Saira Doubts Sunheri's Involvement",
                     "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/9702/1797469999702-h",
                     "updateDate": "17-12-2026",
                     "episodeUrl": ""
