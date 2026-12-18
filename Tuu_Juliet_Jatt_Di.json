@@ -2,7 +2,7 @@
     "tvShows": [
         {
             "name": "Tuu Juliet Jatt Di",
-            "banner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/5487/1791934975487-i",
+            "banner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/5274/1797485935274-i",
             "genre": "Drama, Entertainment",
             "rating": "8.0",
             "year": "2026",
@@ -10,9 +10,19 @@
             "streaming": "JioHotstar",
             "streamingLogo": "https://img.hotstar.com/image/upload/v1737554969/web-assets/prod/images/rebrand/logo.png",
             "language": "Hindi",
-            "ottReleaseDate": "December 17, 2026",
+            "ottReleaseDate": "December 18, 2026",
             "description": "Heer and Nawab's bitter past resurfaces when three juniors face a complicated romance, making them question if their love deserves another chance. Watch Tuu Juliet Jatt Di - Hindi Romance Drama serial on JioHotstar now.",
             "episodes": [
+                {
+                    "seasonNumber": "1",
+                    "episodeNumber": "397",
+                    "duration": "28m",
+                    "episodeCode": "S1-E397",
+                    "episodeName": "Gulaab Confronts Fateh",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/649/1797554750649-h",
+                    "updateDate": "18-12-2026",
+                    "episodeUrl": ""
+                },
                 {
                     "seasonNumber": "1",
                     "episodeNumber": "396",
@@ -36,7 +46,7 @@
                 {
                     "seasonNumber": "1",
                     "episodeNumber": "394",
-                    "duration": "33m",
+                    "duration": "31m",
                     "episodeCode": "S1-E394",
                     "episodeName": "Heer Confronts Gulaab",
                     "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/7926/1797290937926-h",
