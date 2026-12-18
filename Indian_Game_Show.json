@@ -15,6 +15,16 @@
             "episodes": [
                 {
                     "seasonNumber": "2",
+                    "episodeNumber": "88",
+                    "duration": "59m",
+                    "episodeCode": "S2-E88",
+                    "episodeName": "Swing, Spin And Survive!",
+                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031160/1797410024189732_IGS_17th_Dec_Ep88_landscape_thumb.jpg",
+                    "updateDate": "17-12-2026",
+                    "episodeUrl": "https://www.sonyliv.com/shows/indian-game-show-1790007836/swing-spin-and-survive-1090559675?watch=true"
+                },
+                {
+                    "seasonNumber": "2",
                     "episodeNumber": "87",
                     "duration": "58m",
                     "episodeCode": "S2-E87",
