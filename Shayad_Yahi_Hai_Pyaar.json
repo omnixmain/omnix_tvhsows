@@ -10,15 +10,25 @@
             "streaming": "JioHotstar",
             "streamingLogo": "https://img.hotstar.com/image/upload/v1737554969/web-assets/prod/images/rebrand/logo.png",
             "language": "Hindi",
-            "ottReleaseDate": "December 17, 2026",
+            "ottReleaseDate": "December 18, 2026",
             "description": "Escaping a toxic relationship, 35-year-old Preeti finds love and solace with Aarav. But the age gap stigma follows them everywhere! Can love overpower it all? Watch Shayad Yahi Hai Pyaar - Hindi Romance Drama serial on JioHotstar now.",
             "episodes": [
+                {
+                    "seasonNumber": "1",
+                    "episodeNumber": "65",
+                    "duration": "28m",
+                    "episodeCode": "S1-E65",
+                    "episodeName": "Sandhya Discovers Aarav-Preeti's Love",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/9653/1797554739653-h",
+                    "updateDate": "18-12-2026",
+                    "episodeUrl": ""
+                },
                 {
                     "seasonNumber": "1",
                     "episodeNumber": "64",
                     "duration": "30m",
                     "episodeCode": "S1-E64",
-                    "episodeName": "Preeti's Bold Rejection",
+                    "episodeName": "Preeti Rejects Nakul's Proprosal",
                     "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/6817/1797470986817-h",
                     "updateDate": "17-12-2026",
                     "episodeUrl": ""
