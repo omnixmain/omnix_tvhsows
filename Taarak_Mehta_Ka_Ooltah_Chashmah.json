@@ -15,13 +15,23 @@
             "episodes": [
                 {
                     "seasonNumber": "49",
+                    "episodeNumber": "4896",
+                    "duration": "22m",
+                    "episodeCode": "S49-E4896",
+                    "episodeName": "Ratan Falls Victim To Online Fraud",
+                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031219/1797496832639521_Taarak_Mehta_Ka_Oolta_Chashmah_4896_landscape_thumb.jpg",
+                    "updateDate": "17-12-2026",
+                    "episodeUrl": ""
+                },
+                {
+                    "seasonNumber": "49",
                     "episodeNumber": "4895",
                     "duration": "21m",
                     "episodeCode": "S49-E4895",
                     "episodeName": "Ratan Blames Rupa ",
                     "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031167/1797420781911955_Taarak_Mehta_Ka_Oolta_Chashmah_4895_landscape_thumb.jpg",
                     "updateDate": "16-12-2026",
-                    "episodeUrl": ""
+                    "episodeUrl": "https://www.sonyliv.com/shows/taarak-mehta-ka-ooltah-chashmah-1700000084/ratan-blames-rupa-1090559586?watch=true"
                 },
                 {
                     "seasonNumber": "49",
