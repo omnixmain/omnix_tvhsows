@@ -15,13 +15,23 @@
             "episodes": [
                 {
                     "seasonNumber": "1",
+                    "episodeNumber": "76",
+                    "duration": "22m",
+                    "episodeCode": "S1-E76",
+                    "episodeName": "Pawan Uncovers The Hair Thief's Secret",
+                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031239/1797525274942995_KYUNKI_PAPA_KEHTE_HAIN_EP_76_landscape_thumb.jpg",
+                    "updateDate": "18-12-2026",
+                    "episodeUrl": ""
+                },
+                {
+                    "seasonNumber": "1",
                     "episodeNumber": "75",
                     "duration": "22m",
                     "episodeCode": "S1-E75",
                     "episodeName": "The Great Hair Protection Plan",
                     "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031201/1797444086850328_KYUNKI_PAPA_KEHTE_HAIN_EP_75_landscape_thumb.jpg",
                     "updateDate": "17-12-2026",
-                    "episodeUrl": ""
+                    "episodeUrl": "https://www.sonyliv.com/shows/kyunki-papa-kehte-hain-1790007859/the-great-hair-protection-plan-1090559680?watch=true"
                 },
                 {
                     "seasonNumber": "1",
