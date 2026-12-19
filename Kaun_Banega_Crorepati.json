@@ -15,6 +15,16 @@
             "episodes": [
                 {
                     "seasonNumber": "18",
+                    "episodeNumber": "85",
+                    "duration": "85m",
+                    "episodeCode": "S18-E85",
+                    "episodeName": "Jyoti Sharma Faces The Ultimate Challenge",
+                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031244/1797572053254209_KAUN-BANEGA-CROREPATI-S18-EP-85_landscape_thumb.jpg",
+                    "updateDate": "18-12-2026",
+                    "episodeUrl": "https://www.sonyliv.com/shows/kaun-banega-crorepati-1700000195/jyoti-sharma-faces-the-ultimate-challenge-1090559833?watch=true"
+                },
+                {
+                    "seasonNumber": "18",
                     "episodeNumber": "84",
                     "duration": "86m",
                     "episodeCode": "S18-E84",
