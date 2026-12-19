@@ -15,6 +15,16 @@
             "episodes": [
                 {
                     "seasonNumber": "5",
+                    "episodeNumber": "59",
+                    "duration": "54m",
+                    "episodeCode": "S5-E59",
+                    "episodeName": "Amey Kanzarkar Steps Into The Spotlight",
+                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031257/1797586141182148_KON-HONAR-CROREPATI-S05-EP_59_landscape_thumb.jpg",
+                    "updateDate": "18-12-2026",
+                    "episodeUrl": "https://www.sonyliv.com/shows/kon-honaar-crorepati-1790007862/amey-kanzarkar-steps-into-the-spotlight-1090559826?watch=true"
+                },
+                {
+                    "seasonNumber": "5",
                     "episodeNumber": "58",
                     "duration": "59m",
                     "episodeCode": "S5-E58",
