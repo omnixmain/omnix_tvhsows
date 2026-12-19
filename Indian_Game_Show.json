@@ -15,6 +15,16 @@
             "episodes": [
                 {
                     "seasonNumber": "2",
+                    "episodeNumber": "89",
+                    "duration": "50m",
+                    "episodeCode": "S2-E89",
+                    "episodeName": "Match, Smash And Splash!",
+                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031239/1797525287777995_INDIAN_GAME_SHOW_WITH_BHARTI_AND_HARSSH_S01_EP_89_landscape_thumb.jpg",
+                    "updateDate": "18-12-2026",
+                    "episodeUrl": "https://www.sonyliv.com/shows/indian-game-show-1790007836/match-smash-and-splash-1090559829?watch=true"
+                },
+                {
+                    "seasonNumber": "2",
                     "episodeNumber": "88",
                     "duration": "59m",
                     "episodeCode": "S2-E88",
