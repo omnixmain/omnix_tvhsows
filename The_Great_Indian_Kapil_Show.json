@@ -2,7 +2,7 @@
     "tvShows": [
         {
             "name": "The Great Indian Kapil Show",
-            "banner": "https://occ-0-4875-2186.1.nflxso.net/dnm/api/v6/MgXQGyNr1xbI8tJSYiMWv5kXg5g/AAAABeItBbKRGx9UuwBCBeAcUmOZgrqWpdmZk0B1QUKI_xa3vgO3kTpXCTF5v_7W-8y9lQ2AyI7G74gdluLC6IzjtHb3msKGuCJgeO3g3h-0oYBZ5hS5SdSUYdig_w.webp?r=104",
+            "banner": "https://occ-0-4875-2186.1.nflxso.net/dnm/api/v6/MgXQGyNr1xbI8tJSYiMWv5kXg5g/AAAABYuwnozV4lTBUuTOl9T-6q00qmdJ0HlMOIKGeKmnXR2UfmqZmzi9sTtRV4fefQoU_szuN69G1LViWk1GjWU-VUDkdVBtq_WFjksVYLLq76QebIHuGLSg6WhGQQ.webp?r=f96",
             "genre": "Talk Shows, Comedies, Variety TV",
             "rating": "8.2",
             "year": "2026",
@@ -13,6 +13,16 @@
             "ottReleaseDate": "March 30, 2024",
             "description": "Comedian Kapil Sharma hosts this laugh-out-loud variety talk show with celebrity guests, hilarious antics and his signature supporting cast.",
             "episodes": [
+                {
+                    "seasonNumber": "5",
+                    "episodeNumber": "13",
+                    "duration": "1h 5m",
+                    "episodeCode": "S5-E13",
+                    "episodeName": "The Kapoor Boys' Club - Boney Kapoor; Sanjay Kapoor & Arjun Kapoor",
+                    "episodeBanner": "https://occ-0-4875-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYsKcVcXVWYJFoqsBMPMV41u62DuBRlaOz4CGlg6EzEZC4STP-pC2pETwjhL_dbbnZXVnmYLIrDoVi_IUCHUIjs-kQ75uVfrgTmOa7LbN_pt3z2Z4Yf_qeMl.webp?r=212",
+                    "updateDate": "19-12-2026",
+                    "episodeUrl": ""
+                },
                 {
                     "seasonNumber": "5",
                     "episodeNumber": "12",
@@ -101,16 +111,6 @@
                     "episodeName": "Royally Funny - Saif Ali Khan and Kareena Kapoor Khan",
                     "episodeBanner": "https://occ-0-4875-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYENnQvrQ3HZIbA8Oj4Y3WLpMOydnEg7mf3BVnjFqjRVTixcWyiqby0kjuBBIuSyMUsVGFR-R9gZZqElNvir988LkHe2omO2s3xsRz-ktUVSPJEGvEo9v1jr.webp?r=a7a",
                     "updateDate": "17-10-2026",
-                    "episodeUrl": ""
-                },
-                {
-                    "seasonNumber": "5",
-                    "episodeNumber": "3",
-                    "duration": "1h 5m",
-                    "episodeCode": "S5-E3",
-                    "episodeName": "Beyond the Boundary - Ravi Shastri and Sunil Gavaskar",
-                    "episodeBanner": "https://occ-0-4875-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbWczF28mzNKEP14zMgm_R0PsCD2qTiLvimi2E2h8_5RKHE_tNFKWMV6KJdngY5ooC-WA9MOz78pf_chdsRcij9w6dcp600yHUc.webp?r=159",
-                    "updateDate": "10-10-2026",
                     "episodeUrl": ""
                 },
                 {
