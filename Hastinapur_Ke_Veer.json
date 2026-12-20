@@ -15,13 +15,23 @@
             "episodes": [
                 {
                     "seasonNumber": "2",
+                    "episodeNumber": "173",
+                    "duration": "23m",
+                    "episodeCode": "S2-E173",
+                    "episodeName": "Putna's Sinister Plan For Krishna",
+                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031282/1797614093561913_Hastinapur_Ke_Veer_Ep173_landscape_thumb.jpg",
+                    "updateDate": "19-12-2026",
+                    "episodeUrl": ""
+                },
+                {
+                    "seasonNumber": "2",
                     "episodeNumber": "172",
                     "duration": "22m",
                     "episodeCode": "S2-E172",
                     "episodeName": "Putna Comes Face To Face With Krishna",
                     "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031239/1797525297401995_Hastinapur_Ke_Veer_Ep_172_landscape_thumb.jpg",
                     "updateDate": "18-12-2026",
-                    "episodeUrl": ""
+                    "episodeUrl": "https://www.sonyliv.com/shows/hastinapur-ke-veer-1790007734/putna-comes-face-to-face-with-krishna-1090559838?watch=true"
                 },
                 {
                     "seasonNumber": "2",
