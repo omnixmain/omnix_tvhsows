@@ -15,6 +15,16 @@
             "episodes": [
                 {
                     "seasonNumber": "1",
+                    "episodeNumber": "27",
+                    "duration": "67m",
+                    "episodeCode": "S1-E27",
+                    "episodeName": "Kota Express Vs Mangalore Express: Full Speed Ahead!",
+                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031282/1797614127847913_FAMILY_FULL_HOUSE_WITH_ROHIT_SHARMA_EP_27_landscape_thumb.jpg",
+                    "updateDate": "19-12-2026",
+                    "episodeUrl": "https://www.sonyliv.com/shows/family-full-house-with-rohit-sharma-1790007851/kota-express-vs-mangalore-express-full-speed-ahead-1090560025?watch=true"
+                },
+                {
+                    "seasonNumber": "1",
                     "episodeNumber": "26",
                     "duration": "68m",
                     "episodeCode": "S1-E26",
