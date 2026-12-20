@@ -15,13 +15,23 @@
             "episodes": [
                 {
                     "seasonNumber": "1",
+                    "episodeNumber": "77",
+                    "duration": "22m",
+                    "episodeCode": "S1-E77",
+                    "episodeName": "Pawan Plans To Outsmart The Hair Thief",
+                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031282/1797614053024913_KYUNKI_PAPA_KEHTE_HAIN_EP_77_landscape_thumb.jpg",
+                    "updateDate": "19-12-2026",
+                    "episodeUrl": ""
+                },
+                {
+                    "seasonNumber": "1",
                     "episodeNumber": "76",
                     "duration": "22m",
                     "episodeCode": "S1-E76",
                     "episodeName": "Pawan Uncovers The Hair Thief's Secret",
                     "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031239/1797525274942995_KYUNKI_PAPA_KEHTE_HAIN_EP_76_landscape_thumb.jpg",
                     "updateDate": "18-12-2026",
-                    "episodeUrl": ""
+                    "episodeUrl": "https://www.sonyliv.com/shows/kyunki-papa-kehte-hain-1790007859/pawan-uncovers-the-hair-thiefs-secret-1090559835?watch=true"
                 },
                 {
                     "seasonNumber": "1",
