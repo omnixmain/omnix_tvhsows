@@ -15,6 +15,16 @@
             "episodes": [
                 {
                     "seasonNumber": "1",
+                    "episodeNumber": "28",
+                    "duration": "22m",
+                    "episodeCode": "S1-E28",
+                    "episodeName": "Urvashi Becomes Darshan's Divine Guide",
+                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031282/1797614000099913_LO_CHUDAIL_CHALI_SASURAL_EP_28_landscape_thumb.jpg",
+                    "updateDate": "19-12-2026",
+                    "episodeUrl": "https://www.sonyliv.com/shows/lo-chudail-chali-sasural-1790007924/urvashi-becomes-darshans-divine-guide-1090560028?watch=true"
+                },
+                {
+                    "seasonNumber": "1",
                     "episodeNumber": "27",
                     "duration": "23m",
                     "episodeCode": "S1-E27",
