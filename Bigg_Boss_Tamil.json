@@ -15,6 +15,16 @@
             "episodes": [
                 {
                     "seasonNumber": "10",
+                    "episodeNumber": "106",
+                    "duration": "2h 49m",
+                    "episodeCode": "S10-E106",
+                    "episodeName": "BBTam Day 105: Grand Finale",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/7816/1797766207816-h",
+                    "updateDate": "20-12-2026",
+                    "episodeUrl": ""
+                },
+                {
+                    "seasonNumber": "10",
                     "episodeNumber": "105",
                     "duration": "1h 4m",
                     "episodeCode": "S10-E105",
