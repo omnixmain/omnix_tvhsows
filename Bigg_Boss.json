@@ -15,6 +15,16 @@
             "episodes": [
                 {
                     "seasonNumber": "20",
+                    "episodeNumber": "106",
+                    "duration": "45m",
+                    "episodeCode": "S20-E106",
+                    "episodeName": "BBHin Grand Finale: Ye Season Kiske Naam?",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/3683/1797782303683-h",
+                    "updateDate": "20-12-2026",
+                    "episodeUrl": "https://serialtvmaza.net/bigg-boss-20-grand-finale-20th-december-2026-today-episode-update/"
+                },
+                {
+                    "seasonNumber": "20",
                     "episodeNumber": "105",
                     "duration": "1h 14m",
                     "episodeCode": "S20-E105",
