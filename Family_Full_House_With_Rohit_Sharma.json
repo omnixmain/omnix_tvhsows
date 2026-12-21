@@ -15,6 +15,16 @@
             "episodes": [
                 {
                     "seasonNumber": "1",
+                    "episodeNumber": "28",
+                    "duration": "63m",
+                    "episodeCode": "S1-E28",
+                    "episodeName": "Dhamaka Cousins Vs Patakha Cousins: Full-On Fireworks!",
+                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031306/1797698411240172_FAMILY_FULL_HOUSE_WITH_ROHIT_SHARMA_EP_28_landscape_thumb.jpg",
+                    "updateDate": "20-12-2026",
+                    "episodeUrl": "https://www.sonyliv.com/shows/family-full-house-with-rohit-sharma-1790007851/dhamaka-cousins-vs-patakha-cousins-full-on-fireworks-1090560139?watch=true"
+                },
+                {
+                    "seasonNumber": "1",
                     "episodeNumber": "27",
                     "duration": "67m",
                     "episodeCode": "S1-E27",
