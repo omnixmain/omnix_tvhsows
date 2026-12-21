@@ -10,9 +10,19 @@
             "streaming": "JioHotstar",
             "streamingLogo": "https://img.hotstar.com/image/upload/v1737554969/web-assets/prod/images/rebrand/logo.png",
             "language": "Hindi",
-            "ottReleaseDate": "December 20, 2026",
+            "ottReleaseDate": "December 21, 2026",
             "description": "Fresh jodis, fresh chemistry, and full-on pange! Get ready for a fun-filled new season, where love meets nok-jhok, and the end result—bang-on dhamaal. Watch Dhamaal with Pati Patni Aur Panga - Jodiyon Ka Reality Check - Hindi Reality Comedy serial on JioHotstar now.",
             "episodes": [
+                {
+                    "seasonNumber": "2",
+                    "episodeNumber": "22",
+                    "duration": "1h 38m",
+                    "episodeCode": "S2-E22",
+                    "episodeName": "When Laughter Meets Panga",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/1917/1797685501917-h",
+                    "updateDate": "20-12-2026",
+                    "episodeUrl": "https://serialtvmaza.net/dhamaal-with-pati-patni-aur-panga-season-2-20th-december-2026-today-episode-update/"
+                },
                 {
                     "seasonNumber": "2",
                     "episodeNumber": "21",
