@@ -10,16 +10,16 @@
             "streaming": "JioHotstar",
             "streamingLogo": "https://img.hotstar.com/image/upload/v1737554969/web-assets/prod/images/rebrand/logo.png",
             "language": "Hindi",
-            "ottReleaseDate": "December 20, 2026",
+            "ottReleaseDate": "December 21, 2026",
             "description": "Watch Bigg Boss on JioHotstar.",
             "episodes": [
                 {
                     "seasonNumber": "20",
                     "episodeNumber": "106",
-                    "duration": "45m",
+                    "duration": "2h 40m",
                     "episodeCode": "S20-E106",
                     "episodeName": "BBHin Grand Finale: Ye Season Kiske Naam?",
-                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/3683/1797782303683-h",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/8867/1797794978867-h",
                     "updateDate": "20-12-2026",
                     "episodeUrl": "https://serialtvmaza.net/bigg-boss-20-grand-finale-20th-december-2026-today-episode-update/"
                 },
