@@ -15,6 +15,16 @@
             "episodes": [
                 {
                     "seasonNumber": "1",
+                    "episodeNumber": "20",
+                    "duration": "74m",
+                    "episodeCode": "S1-E20",
+                    "episodeName": "The Semifinal Score Steal",
+                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031306/1797698381528172_INDIAN_IDOL_LEGENDS_RETURN_EP_20_landscape_thumb.jpg",
+                    "updateDate": "20-12-2026",
+                    "episodeUrl": "https://www.sonyliv.com/shows/indian-idol-legends-return-1790007916/the-semifinal-score-steal-1090560137?watch=true"
+                },
+                {
+                    "seasonNumber": "1",
                     "episodeNumber": "19",
                     "duration": "74m",
                     "episodeCode": "S1-E19",
