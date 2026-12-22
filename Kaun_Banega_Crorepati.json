@@ -15,6 +15,16 @@
             "episodes": [
                 {
                     "seasonNumber": "18",
+                    "episodeNumber": "86",
+                    "duration": "80m",
+                    "episodeCode": "S18-E86",
+                    "episodeName": "Advik Dash Takes The Junior Hot Seat",
+                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031341/179785251484589_KAUN-BANEGA-CROREPATI-S18-EP-86_landscape_thumb.jpg",
+                    "updateDate": "21-12-2026",
+                    "episodeUrl": "https://www.sonyliv.com/shows/kaun-banega-crorepati-1700000195/advik-dash-takes-the-junior-hot-seat-1090560286?watch=true"
+                },
+                {
+                    "seasonNumber": "18",
                     "episodeNumber": "85",
                     "duration": "85m",
                     "episodeCode": "S18-E85",
