@@ -15,6 +15,16 @@
             "episodes": [
                 {
                     "seasonNumber": "1",
+                    "episodeNumber": "29",
+                    "duration": "22m",
+                    "episodeCode": "S1-E29",
+                    "episodeName": "Darshan's Honesty Backfires",
+                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031327/1797832579099996_LO_CHUDAIL_CHALI_SASURAL_EP_29_landscape_thumb.jpg",
+                    "updateDate": "21-12-2026",
+                    "episodeUrl": "https://www.sonyliv.com/shows/lo-chudail-chali-sasural-1790007924/darshans-honesty-backfires-1090560243?watch=true"
+                },
+                {
+                    "seasonNumber": "1",
                     "episodeNumber": "28",
                     "duration": "22m",
                     "episodeCode": "S1-E28",
