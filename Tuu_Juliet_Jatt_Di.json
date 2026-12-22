@@ -10,9 +10,19 @@
             "streaming": "JioHotstar",
             "streamingLogo": "https://img.hotstar.com/image/upload/v1737554969/web-assets/prod/images/rebrand/logo.png",
             "language": "Hindi",
-            "ottReleaseDate": "December 21, 2026",
+            "ottReleaseDate": "December 22, 2026",
             "description": "Heer and Nawab's bitter past resurfaces when three juniors face a complicated romance, making them question if their love deserves another chance. Watch Tuu Juliet Jatt Di - Hindi Romance Drama serial on JioHotstar now.",
             "episodes": [
+                {
+                    "seasonNumber": "1",
+                    "episodeNumber": "401",
+                    "duration": "24m",
+                    "episodeCode": "S1-E401",
+                    "episodeName": "Nawab Exposes Fateh's Edited Video",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/9316/1797908289316-h",
+                    "updateDate": "22-12-2026",
+                    "episodeUrl": "https://serialtvmaza.net/tu-juliet-jatt-di-22nd-december-2026-today-episode-update/"
+                },
                 {
                     "seasonNumber": "1",
                     "episodeNumber": "400",
