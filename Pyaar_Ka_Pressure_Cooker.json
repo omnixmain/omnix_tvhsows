@@ -1,0 +1,29 @@
+{
+    "tvShows": [
+        {
+            "name": "Pyaar Ka Pressure Cooker",
+            "banner": "https://img.airtel.tv/unsafe/fit-in/242x0/filters:format(webp)/https://xstreamcp-assets-msp.streamready.in/assets/HOTSTAR_DTH/SERIES/6b298535fb30ad21f5706563/images/PORTRAIT/1796968915688-v?o=production",
+            "genre": "Drama, Entertainment",
+            "rating": "8.0",
+            "year": "2026",
+            "ageRating": "U/A 13+",
+            "streaming": "JioHotstar",
+            "streamingLogo": "https://img.hotstar.com/image/upload/v1737554969/web-assets/prod/images/rebrand/logo.png",
+            "language": "Hindi",
+            "ottReleaseDate": "December 22, 2026",
+            "description": "Ten couples, one house and seven weeks of relationship reality checks! With parents in the picture, will love win or will the pressure cooker explode? Watch Pyaar Ka Pressure Cooker - Hindi Reality Family serial on JioHotstar now.",
+            "episodes": [
+                {
+                    "seasonNumber": "1",
+                    "episodeNumber": "1",
+                    "duration": "1h 53m",
+                    "episodeCode": "S1-E1",
+                    "episodeName": "Grand Premiere: Pyaar Ya Pressure?",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/1419/1797870131419-h",
+                    "updateDate": "21-12-2026",
+                    "episodeUrl": "https://serialtvmaza.net/pyaar-ka-pressure-cooker-21st-december-2026-today-episode-update/"
+                }
+            ]
+        }
+    ]
+}
