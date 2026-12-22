@@ -15,6 +15,16 @@
             "episodes": [
                 {
                     "seasonNumber": "13",
+                    "episodeNumber": "108",
+                    "duration": "1h 6m",
+                    "episodeCode": "S13-E108",
+                    "episodeName": "BBKan Day 107: A Podcast Studio",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/9898/1797947179898-h",
+                    "updateDate": "22-12-2026",
+                    "episodeUrl": ""
+                },
+                {
+                    "seasonNumber": "13",
                     "episodeNumber": "107",
                     "duration": "1h 5m",
                     "episodeCode": "S13-E107",
