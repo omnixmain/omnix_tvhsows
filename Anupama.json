@@ -10,9 +10,19 @@
             "streaming": "JioHotstar",
             "streamingLogo": "https://img.hotstar.com/image/upload/v1737554969/web-assets/prod/images/rebrand/logo.png",
             "language": "Hindi",
-            "ottReleaseDate": "December 21, 2026",
+            "ottReleaseDate": "December 22, 2026",
             "description": "From broken ambitions to changing relationships, Anupama has seen it all! A new journey brings her to the serene Goa. Will her passion find a new home? Watch Anupama - Hindi Drama Family serial on JioHotstar now.",
             "episodes": [
+                {
+                    "seasonNumber": "1",
+                    "episodeNumber": "2240",
+                    "duration": "25m",
+                    "episodeCode": "S1-E2240",
+                    "episodeName": "Anupama Finds a Key",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/1561/1797903881561-h",
+                    "updateDate": "22-12-2026",
+                    "episodeUrl": "https://serialtvmaza.net/anupamaa-22nd-december-2026-today-episode-update/"
+                },
                 {
                     "seasonNumber": "1",
                     "episodeNumber": "2239",
