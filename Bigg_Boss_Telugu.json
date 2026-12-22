@@ -2,7 +2,7 @@
     "tvShows": [
         {
             "name": "Bigg Boss Telugu",
-            "banner": "https://img10.hotstar.com/image/upload/f_auto,q_auto/sources/r1/cms/prod/3545/1793019063545-i",
+            "banner": "https://img10.hotstar.com/image/upload/f_auto,q_auto/sources/r1/cms/prod/1367/1792060211367-i",
             "genre": "Drama, Entertainment",
             "rating": "8.0",
             "year": "2026",
@@ -10,7 +10,7 @@
             "streaming": "JioHotstar",
             "streamingLogo": "https://img.hotstar.com/image/upload/v1737554969/web-assets/prod/images/rebrand/logo.png",
             "language": "Telugu",
-            "ottReleaseDate": "December 21, 2026",
+            "ottReleaseDate": "December 22, 2026",
             "description": "Watch Bigg Boss Telugu on JioHotstar.",
             "episodes": [
                 {
@@ -19,7 +19,7 @@
                     "duration": "2h 53m",
                     "episodeCode": "S10-E106",
                     "episodeName": "BBTel Day 105: Grand Finale",
-                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/5594/1797775065594-h",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/8686/1797863688686-h",
                     "updateDate": "20-12-2026",
                     "episodeUrl": ""
                 },
