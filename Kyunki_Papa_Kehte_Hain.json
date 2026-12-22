@@ -15,6 +15,16 @@
             "episodes": [
                 {
                     "seasonNumber": "1",
+                    "episodeNumber": "78",
+                    "duration": "22m",
+                    "episodeCode": "S1-E78",
+                    "episodeName": "Amber's Christmas Vacation Wish",
+                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031327/1797832603329996_KYUNKI_PAPA_KEHTE_HAIN_EP_78_landscape_thumb.jpg",
+                    "updateDate": "21-12-2026",
+                    "episodeUrl": "https://serialtvmaza.net/kyunki-papa-kehte-hain-21st-december-2026-today-episode-update/"
+                },
+                {
+                    "seasonNumber": "1",
                     "episodeNumber": "77",
                     "duration": "22m",
                     "episodeCode": "S1-E77",
