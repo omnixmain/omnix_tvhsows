@@ -15,6 +15,16 @@
             "episodes": [
                 {
                     "seasonNumber": "1",
+                    "episodeNumber": "3",
+                    "duration": "1h 2m",
+                    "episodeCode": "S1-E3",
+                    "episodeName": "Pyar Ka Experiment in Love Labs",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/4575/1798021104575-h",
+                    "updateDate": "23-12-2026",
+                    "episodeUrl": "https://serialtvmaza.net/pyaar-ka-pressure-cooker-23rd-december-2026-today-episode-update/"
+                },
+                {
+                    "seasonNumber": "1",
                     "episodeNumber": "2",
                     "duration": "1h 41m",
                     "episodeCode": "S1-E2",
