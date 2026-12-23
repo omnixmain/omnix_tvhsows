@@ -15,13 +15,23 @@
             "episodes": [
                 {
                     "seasonNumber": "2",
+                    "episodeNumber": "175",
+                    "duration": "23m",
+                    "episodeCode": "S2-E175",
+                    "episodeName": "Krishna's Playful Adventures In Gokul",
+                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031363/1797876108609948_Hastinapur_Ke_Veer_Ep175_landscape_thumb.jpg",
+                    "updateDate": "22-12-2026",
+                    "episodeUrl": "https://serialtvmaza.net/hastinapur-ke-veer-22nd-december-2026-today-episode-update/"
+                },
+                {
+                    "seasonNumber": "2",
                     "episodeNumber": "174",
                     "duration": "22m",
                     "episodeCode": "S2-E174",
                     "episodeName": "The Divine Leelas Of Krishna",
                     "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031327/1797832627185996_Hastinapur-Ke-Veer-Ep-174_landscape_thumb.jpg",
                     "updateDate": "21-12-2026",
-                    "episodeUrl": "https://serialtvmaza.net/hastinapur-ke-veer-21st-december-2026-today-episode-update/"
+                    "episodeUrl": "https://www.sonyliv.com/shows/hastinapur-ke-veer-1790007734/the-divine-leelas-of-krishna-1090560246?watch=true"
                 },
                 {
                     "seasonNumber": "2",
