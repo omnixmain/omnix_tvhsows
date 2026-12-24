@@ -15,6 +15,16 @@
             "episodes": [
                 {
                     "seasonNumber": "5",
+                    "episodeNumber": "63",
+                    "duration": "63m",
+                    "episodeCode": "S5-E63",
+                    "episodeName": "Trupti Bhadane Takes The Hotseat",
+                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031405/1798009236944466_KON-HONAR-CROREPATI-S05-EP_63_landscape.png",
+                    "updateDate": "23-12-2026",
+                    "episodeUrl": "https://www.sonyliv.com/shows/kon-honaar-crorepati-1790007862/trupti-bhadane-takes-the-hotseat-1090560468?watch=true"
+                },
+                {
+                    "seasonNumber": "5",
                     "episodeNumber": "62",
                     "duration": "54m",
                     "episodeCode": "S5-E62",
