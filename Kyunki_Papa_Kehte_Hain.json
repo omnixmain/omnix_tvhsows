@@ -15,13 +15,23 @@
             "episodes": [
                 {
                     "seasonNumber": "1",
+                    "episodeNumber": "80",
+                    "duration": "22m",
+                    "episodeCode": "S1-E80",
+                    "episodeName": "Ambar Goes Missing",
+                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031395/1797962164152884_KYUNKI_PAPA_KEHTE_HAIN_EP_80_landscape_thumb.jpg",
+                    "updateDate": "23-12-2026",
+                    "episodeUrl": "https://serialtvmaza.net/kyunki-papa-kehte-hain-23rd-december-2026-today-episode-update/"
+                },
+                {
+                    "seasonNumber": "1",
                     "episodeNumber": "79",
                     "duration": "22m",
                     "episodeCode": "S1-E79",
                     "episodeName": "Ambar Or Chotu Kaka?",
                     "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031363/1797876078306948_KYUNKI_PAPA_KEHTE_HAIN_EP_79_landscape_thumb.jpg",
                     "updateDate": "22-12-2026",
-                    "episodeUrl": "https://serialtvmaza.net/kyunki-papa-kehte-hain-22nd-december-2026-today-episode-update/"
+                    "episodeUrl": "https://www.sonyliv.com/shows/kyunki-papa-kehte-hain-1790007859/ambar-or-chotu-kaka-1090560432?watch=true"
                 },
                 {
                     "seasonNumber": "1",
