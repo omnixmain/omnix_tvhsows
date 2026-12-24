@@ -15,6 +15,16 @@
             "episodes": [
                 {
                     "seasonNumber": "18",
+                    "episodeNumber": "88",
+                    "duration": "75m",
+                    "episodeCode": "S18-E88",
+                    "episodeName": "Arish Dutta Continues His Hotseat Journey",
+                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031400/1798003263863903_KAUN-BANEGA-CROREPATI-S18-EP-88_landscape_thumb.jpg",
+                    "updateDate": "23-12-2026",
+                    "episodeUrl": "https://www.sonyliv.com/shows/kaun-banega-crorepati-1700000195/arish-dutta-continues-his-hotseat-journey-1090560471?watch=true"
+                },
+                {
+                    "seasonNumber": "18",
                     "episodeNumber": "87",
                     "duration": "82m",
                     "episodeCode": "S18-E87",
