@@ -15,6 +15,16 @@
             "episodes": [
                 {
                     "seasonNumber": "1",
+                    "episodeNumber": "31",
+                    "duration": "21m",
+                    "episodeCode": "S1-E31",
+                    "episodeName": "Darshan Finds His Inner Strength",
+                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031395/1797962131241884_LO_CHUDAIL_CHALI_SASURAL_EP_31_landscape_thumb.jpg",
+                    "updateDate": "23-12-2026",
+                    "episodeUrl": "https://www.sonyliv.com/shows/lo-chudail-chali-sasural-1790007924/darshan-finds-his-inner-strength-1090560474?watch=true"
+                },
+                {
+                    "seasonNumber": "1",
                     "episodeNumber": "30",
                     "duration": "22m",
                     "episodeCode": "S1-E30",
