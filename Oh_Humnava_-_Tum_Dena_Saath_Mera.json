@@ -10,18 +10,28 @@
             "streaming": "JioHotstar",
             "streamingLogo": "https://img.hotstar.com/image/upload/v1737554969/web-assets/prod/images/rebrand/logo.png",
             "language": "Hindi",
-            "ottReleaseDate": "December 24, 2026",
+            "ottReleaseDate": "December 25, 2026",
             "description": "Radhika is a reserved lawyer who stays away from the spotlight. When fate ties her to Bollywood superstar Krish, their hate-to-love story becomes a hot goss! Watch Oh Humnava - Tum Dena Saath Mera - Hindi Romance Drama serial on JioHotstar now.",
             "episodes": [
+                {
+                    "seasonNumber": "2",
+                    "episodeNumber": "23",
+                    "duration": "21m",
+                    "episodeCode": "S2-E23",
+                    "episodeName": "Renuka Takes a Bold Step",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/6752/1798164546752-h",
+                    "updateDate": "25-12-2026",
+                    "episodeUrl": "https://serialtvmaza.net/o-humnava-tum-dena-saath-mera-25th-december-2026-today-episode-update/"
+                },
                 {
                     "seasonNumber": "2",
                     "episodeNumber": "22",
                     "duration": "21m",
                     "episodeCode": "S2-E22",
                     "episodeName": "Radhika Thanks Krish",
-                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/1101/1798024021101-h",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/623/1798088120623-h",
                     "updateDate": "24-12-2026",
-                    "episodeUrl": ""
+                    "episodeUrl": "https://serialtvmaza.net/o-humnava-tum-dena-saath-mera-24th-december-2026-today-episode-update/"
                 },
                 {
                     "seasonNumber": "2",
