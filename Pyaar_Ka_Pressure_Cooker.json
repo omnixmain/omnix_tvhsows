@@ -10,9 +10,19 @@
             "streaming": "JioHotstar",
             "streamingLogo": "https://img.hotstar.com/image/upload/v1737554969/web-assets/prod/images/rebrand/logo.png",
             "language": "Hindi",
-            "ottReleaseDate": "December 24, 2026",
+            "ottReleaseDate": "December 25, 2026",
             "description": "Ten couples, one house and seven weeks of relationship reality checks! With parents in the picture, will love win or will the pressure cooker explode? Watch Pyaar Ka Pressure Cooker - Hindi Reality Family serial on JioHotstar now.",
             "episodes": [
+                {
+                    "seasonNumber": "1",
+                    "episodeNumber": "4",
+                    "duration": "1h 16m",
+                    "episodeCode": "S1-E4",
+                    "episodeName": "Synced or Shocked!",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/8017/1798098118017-h",
+                    "updateDate": "24-12-2026",
+                    "episodeUrl": "https://serialtvmaza.net/pyaar-ka-pressure-cooker-24th-december-2026-today-episode-update/"
+                },
                 {
                     "seasonNumber": "1",
                     "episodeNumber": "3",
