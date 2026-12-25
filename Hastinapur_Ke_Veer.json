@@ -15,13 +15,23 @@
             "episodes": [
                 {
                     "seasonNumber": "2",
+                    "episodeNumber": "177",
+                    "duration": "23m",
+                    "episodeCode": "S2-E177",
+                    "episodeName": "Trinavarta's Sinister Plan For Gokul",
+                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031423/1798049539150570_Hastinapur_Ke_Veer_Ep177_landscape_thumb.jpg",
+                    "updateDate": "24-12-2026",
+                    "episodeUrl": "https://serialtvmaza.net/hastinapur-ke-veer-24th-december-2026-today-episode-update/"
+                },
+                {
+                    "seasonNumber": "2",
                     "episodeNumber": "176",
                     "duration": "23m",
                     "episodeCode": "S2-E176",
                     "episodeName": "Krishna And The Missing Cows",
                     "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031405/1798009187542466_Hastinapur-Ke-Veer-Ep-176_landscape.png",
                     "updateDate": "23-12-2026",
-                    "episodeUrl": "https://serialtvmaza.net/hastinapur-ke-veer-23rd-december-2026-today-episode-update/"
+                    "episodeUrl": "https://www.sonyliv.com/shows/hastinapur-ke-veer-1790007734/krishna-and-the-missing-cows-1090560478?watch=true"
                 },
                 {
                     "seasonNumber": "2",
