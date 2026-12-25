@@ -15,6 +15,16 @@
             "episodes": [
                 {
                     "seasonNumber": "5",
+                    "episodeNumber": "64",
+                    "duration": "52m",
+                    "episodeCode": "S5-E64",
+                    "episodeName": "Kirtika Jadhav Takes The Hotseat",
+                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031426/1798090376692742_KON-HONAR-CROREPATI_S05_EP_64_landscape_thumb.jpg",
+                    "updateDate": "24-12-2026",
+                    "episodeUrl": "https://www.sonyliv.com/shows/kon-honaar-crorepati-1790007862/kirtika-jadhav-takes-the-hotseat-1090560618?watch=true"
+                },
+                {
+                    "seasonNumber": "5",
                     "episodeNumber": "63",
                     "duration": "63m",
                     "episodeCode": "S5-E63",
