@@ -10,16 +10,26 @@
             "streaming": "JioHotstar",
             "streamingLogo": "https://img.hotstar.com/image/upload/v1737554969/web-assets/prod/images/rebrand/logo.png",
             "language": "Hindi",
-            "ottReleaseDate": "December 24, 2026",
+            "ottReleaseDate": "December 25, 2026",
             "description": "Reclusive Saumya finds the strength to reclaim her life when she meets Jeet, a free-spirited rebel. A passionate love story blooms in the heart of Prayagraj. Watch Yeh Fitoor Tera - Hindi Romance Drama serial on JioHotstar now.",
             "episodes": [
+                {
+                    "seasonNumber": "1",
+                    "episodeNumber": "141",
+                    "duration": "24m",
+                    "episodeCode": "S1-E141",
+                    "episodeName": "Saumya Keeps the Truth Hidden",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/1870/1798164591870-h",
+                    "updateDate": "25-12-2026",
+                    "episodeUrl": "https://serialtvmaza.net/yeh-fitoor-tera-25th-december-2026-today-episode-update/"
+                },
                 {
                     "seasonNumber": "1",
                     "episodeNumber": "140",
                     "duration": "23m",
                     "episodeCode": "S1-E140",
                     "episodeName": "Saumya Refuses to Quit College",
-                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/8239/1798024878239-h",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/1443/1798088101443-h",
                     "updateDate": "24-12-2026",
                     "episodeUrl": "https://serialtvmaza.net/yeh-fitoor-tera-24th-december-2026-today-episode-update/"
                 },
