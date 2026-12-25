@@ -15,13 +15,23 @@
             "episodes": [
                 {
                     "seasonNumber": "50",
+                    "episodeNumber": "4902",
+                    "duration": "21m",
+                    "episodeCode": "S50-E4902",
+                    "episodeName": "Tapu Sena's Plan To Catch The Hackers",
+                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031438/1798112842868240_Taarak_Mehta_Ka_Oolta_Chashmah_4902_landscape_thumb.jpg",
+                    "updateDate": "24-12-2026",
+                    "episodeUrl": "https://serialtvmaza.net/taarak-mehta-ka-ooltah-chashmah-24th-december-2026-today-episode-update/"
+                },
+                {
+                    "seasonNumber": "50",
                     "episodeNumber": "4901",
                     "duration": "21m",
                     "episodeCode": "S50-E4901",
                     "episodeName": "A New Twist In Ratan's Case",
                     "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031420/1798029611860642_Taarak_Mehta_Ka_Oolta_Chashmah_4901_landscape_thumb.jpg",
                     "updateDate": "23-12-2026",
-                    "episodeUrl": "https://serialtvmaza.net/taarak-mehta-ka-ooltah-chashmah-23rd-december-2026-today-episode-update/"
+                    "episodeUrl": "https://www.sonyliv.com/shows/taarak-mehta-ka-ooltah-chashmah-1700000084/a-new-twist-in-ratans-case-1090560475?watch=true"
                 },
                 {
                     "seasonNumber": "49",
