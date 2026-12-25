@@ -10,18 +10,28 @@
             "streaming": "JioHotstar",
             "streamingLogo": "https://img.hotstar.com/image/upload/v1737554969/web-assets/prod/images/rebrand/logo.png",
             "language": "Hindi",
-            "ottReleaseDate": "December 24, 2026",
+            "ottReleaseDate": "December 25, 2026",
             "description": "For young Saanvi, the word mother equals world. When fate brings her close to her long-lost mother, a promise stands between their reunion! But for how long? Watch Sayoneee - Hindi Drama Family serial on JioHotstar now.",
             "episodes": [
+                {
+                    "seasonNumber": "1",
+                    "episodeNumber": "94",
+                    "duration": "21m",
+                    "episodeCode": "S1-E94",
+                    "episodeName": "Kabir Confronts Aditya",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/2934/1798164532934-h",
+                    "updateDate": "25-12-2026",
+                    "episodeUrl": "https://serialtvmaza.net/sayonee-25th-december-2026-today-episode-update/"
+                },
                 {
                     "seasonNumber": "1",
                     "episodeNumber": "93",
                     "duration": "21m",
                     "episodeCode": "S1-E93",
                     "episodeName": "Kabir Confronts Saanvi Over the Lie",
-                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/726/1798034130726-h",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/5416/1798087995416-h",
                     "updateDate": "24-12-2026",
-                    "episodeUrl": ""
+                    "episodeUrl": "https://serialtvmaza.net/sayonee-24th-december-2026-today-episode-update/"
                 },
                 {
                     "seasonNumber": "1",
