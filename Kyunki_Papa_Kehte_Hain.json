@@ -15,13 +15,23 @@
             "episodes": [
                 {
                     "seasonNumber": "1",
+                    "episodeNumber": "82",
+                    "duration": "22m",
+                    "episodeCode": "S1-E82",
+                    "episodeName": "Amber's Fake Possession Revealed",
+                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031450/1798133155475565_KYUNKI_PAPA_KEHTE_HAIN_EP_82_landscape_thumb.jpg",
+                    "updateDate": "25-12-2026",
+                    "episodeUrl": "https://serialtvmaza.net/kyunki-papa-kehte-hain-25th-december-2026-today-episode-update/"
+                },
+                {
+                    "seasonNumber": "1",
                     "episodeNumber": "81",
                     "duration": "22m",
                     "episodeCode": "S1-E81",
                     "episodeName": "Ambar's Strange Behaviour Raises Concerns",
                     "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031424/1798049520353826_KYUNKI_PAPA_KEHTE_HAIN_EP_81_landscape_thumb.jpg",
                     "updateDate": "24-12-2026",
-                    "episodeUrl": "https://serialtvmaza.net/kyunki-papa-kehte-hain-24th-december-2026-today-episode-update/"
+                    "episodeUrl": "https://www.sonyliv.com/shows/kyunki-papa-kehte-hain-1790007859/ambars-strange-behaviour-raises-concerns-1090560623?watch=true"
                 },
                 {
                     "seasonNumber": "1",
