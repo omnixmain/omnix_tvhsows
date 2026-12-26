@@ -15,6 +15,16 @@
             "episodes": [
                 {
                     "seasonNumber": "5",
+                    "episodeNumber": "65",
+                    "duration": "65m",
+                    "episodeCode": "S5-E65",
+                    "episodeName": "Malaika's Special Hotseat Appearance",
+                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031467/1798204225446139_KON-HONAR-CROREPATI-S05-EP_65_landscape_thumb.jpg",
+                    "updateDate": "25-12-2026",
+                    "episodeUrl": "https://www.sonyliv.com/shows/kon-honaar-crorepati-1790007862/malaikas-special-hotseat-appearance-1090560670?watch=true"
+                },
+                {
+                    "seasonNumber": "5",
                     "episodeNumber": "64",
                     "duration": "52m",
                     "episodeCode": "S5-E64",
