@@ -15,6 +15,16 @@
             "episodes": [
                 {
                     "seasonNumber": "18",
+                    "episodeNumber": "90",
+                    "duration": "74m",
+                    "episodeCode": "S18-E90",
+                    "episodeName": "Priyansh Jani Takes On The Hotseat Challenge",
+                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031467/1798204247545139_KAUN-BANEGA-CROREPATI-S18-EP-90_landscape_thumb.jpg",
+                    "updateDate": "25-12-2026",
+                    "episodeUrl": "https://www.sonyliv.com/shows/kaun-banega-crorepati-1700000195/priyansh-jani-takes-on-the-hotseat-challenge-1090560673?watch=true"
+                },
+                {
+                    "seasonNumber": "18",
                     "episodeNumber": "89",
                     "duration": "81m",
                     "episodeCode": "S18-E89",
