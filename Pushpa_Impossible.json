@@ -15,13 +15,23 @@
             "episodes": [
                 {
                     "seasonNumber": "15",
+                    "episodeNumber": "1425",
+                    "duration": "21m",
+                    "episodeCode": "S15-E1425",
+                    "episodeName": "Varun's Unexpected Testimony",
+                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031450/1798133120320565_PUSHPA_IMPOSSIBLE_EP_1425_landscape_thumb.jpg",
+                    "updateDate": "25-12-2026",
+                    "episodeUrl": "https://serialtvmaza.net/pushpa-impossible-25th-december-2026-today-episode-update/"
+                },
+                {
+                    "seasonNumber": "15",
                     "episodeNumber": "1424",
                     "duration": "21m",
                     "episodeCode": "S15-E1424",
                     "episodeName": "New Evidence Puts Chirag In Trouble",
                     "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031424/1798049448574826_PUSHPA_IMPOSSIBLE_EP_1424_landscape_thumb.jpg",
                     "updateDate": "24-12-2026",
-                    "episodeUrl": "https://serialtvmaza.net/pushpa-impossible-24th-december-2026-today-episode-update/"
+                    "episodeUrl": "https://www.sonyliv.com/shows/pushpa-impossible-1700000921/new-evidence-puts-chirag-in-trouble-1090560640?watch=true"
                 },
                 {
                     "seasonNumber": "15",
