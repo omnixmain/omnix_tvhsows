@@ -10,9 +10,19 @@
             "streaming": "JioHotstar",
             "streamingLogo": "https://img.hotstar.com/image/upload/v1737554969/web-assets/prod/images/rebrand/logo.png",
             "language": "Hindi",
-            "ottReleaseDate": "December 25, 2026",
+            "ottReleaseDate": "December 26, 2026",
             "description": "Heer and Nawab's bitter past resurfaces when three juniors face a complicated romance, making them question if their love deserves another chance. Watch Tuu Juliet Jatt Di - Hindi Romance Drama serial on JioHotstar now.",
             "episodes": [
+                {
+                    "seasonNumber": "1",
+                    "episodeNumber": "405",
+                    "duration": "25m",
+                    "episodeCode": "S1-E405",
+                    "episodeName": "Heer's Risky Hostel Plan",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/2251/1798207092251-h",
+                    "updateDate": "26-12-2026",
+                    "episodeUrl": "https://serialtvmaza.net/tu-juliet-jatt-di-26th-december-2026-today-episode-update/"
+                },
                 {
                     "seasonNumber": "1",
                     "episodeNumber": "404",
