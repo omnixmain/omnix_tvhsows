@@ -15,13 +15,23 @@
             "episodes": [
                 {
                     "seasonNumber": "15",
+                    "episodeNumber": "1426",
+                    "duration": "22m",
+                    "episodeCode": "S15-E1426",
+                    "episodeName": "Pushpa's Growing Doubts",
+                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031480/1798267871851190_PUSHPA_IMPOSSIBLE_EP_1426_landscape_thumb.jpg",
+                    "updateDate": "26-12-2026",
+                    "episodeUrl": "https://serialtvmaza.net/pushpa-impossible-26th-december-2026-today-episode-update/"
+                },
+                {
+                    "seasonNumber": "15",
                     "episodeNumber": "1425",
                     "duration": "21m",
                     "episodeCode": "S15-E1425",
                     "episodeName": "Varun's Unexpected Testimony",
                     "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031450/1798133120320565_PUSHPA_IMPOSSIBLE_EP_1425_landscape_thumb.jpg",
                     "updateDate": "25-12-2026",
-                    "episodeUrl": "https://serialtvmaza.net/pushpa-impossible-25th-december-2026-today-episode-update/"
+                    "episodeUrl": "https://www.sonyliv.com/shows/pushpa-impossible-1700000921/varuns-unexpected-testimony-1090560679?watch=true"
                 },
                 {
                     "seasonNumber": "15",
