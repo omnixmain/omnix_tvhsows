@@ -15,6 +15,16 @@
             "episodes": [
                 {
                     "seasonNumber": "1",
+                    "episodeNumber": "29",
+                    "duration": "60m",
+                    "episodeCode": "S1-E29",
+                    "episodeName": "Team 37 Biradri vs Team Bloopers",
+                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031480/1798268194419190_FAMILY-FULL-HOUSE-WITH-ROHIT-SHARMA_EP_29_landscape_thumb.jpg",
+                    "updateDate": "26-12-2026",
+                    "episodeUrl": "https://www.sonyliv.com/shows/family-full-house-with-rohit-sharma-1790007851/team-37-biradri-vs-team-bloopers-1090560763?watch=true"
+                },
+                {
+                    "seasonNumber": "1",
                     "episodeNumber": "28",
                     "duration": "63m",
                     "episodeCode": "S1-E28",
