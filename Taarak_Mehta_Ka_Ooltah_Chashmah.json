@@ -15,13 +15,23 @@
             "episodes": [
                 {
                     "seasonNumber": "50",
+                    "episodeNumber": "4904",
+                    "duration": "22m",
+                    "episodeCode": "S50-E4904",
+                    "episodeName": "The Hunt For The Hacker",
+                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031485/1798282483277277_Taarak_Mehta_Ka_Oolta_Chashmah_4904_landscape_thumb.jpg",
+                    "updateDate": "26-12-2026",
+                    "episodeUrl": "https://serialtvmaza.net/taarak-mehta-ka-ooltah-chashmah-26th-december-2026-today-episode-update/"
+                },
+                {
+                    "seasonNumber": "50",
                     "episodeNumber": "4903",
                     "duration": "22m",
                     "episodeCode": "S50-E4903",
                     "episodeName": "Rupa Bhabi's Hunt For Cyber Fraudsters",
                     "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031462/1798203091420524_Taarak_Mehta_Ka_Oolta_Chashmah_4903_landscape_thumb.jpg",
                     "updateDate": "25-12-2026",
-                    "episodeUrl": "https://serialtvmaza.net/taarak-mehta-ka-ooltah-chashmah-25th-december-2026-today-episode-update/"
+                    "episodeUrl": "https://www.sonyliv.com/shows/taarak-mehta-ka-ooltah-chashmah-1700000084/rupa-bhabis-hunt-for-cyber-fraudsters-1090560677?watch=true"
                 },
                 {
                     "seasonNumber": "50",
