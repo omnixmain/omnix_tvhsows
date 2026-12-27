@@ -15,6 +15,16 @@
             "episodes": [
                 {
                     "seasonNumber": "1",
+                    "episodeNumber": "21",
+                    "duration": "72m",
+                    "episodeCode": "S1-E21",
+                    "episodeName": "Legends Meet the Queen of Melody",
+                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031491/1798289485957422_INDIAN_IDOL_LEGENDS_RETURN_EP_21_landscape_thumb.jpg",
+                    "updateDate": "26-12-2026",
+                    "episodeUrl": "https://www.sonyliv.com/shows/indian-idol-legends-return-1790007916/legends-meet-the-queen-of-melody-1090560759?watch=true"
+                },
+                {
+                    "seasonNumber": "1",
                     "episodeNumber": "20",
                     "duration": "74m",
                     "episodeCode": "S1-E20",
