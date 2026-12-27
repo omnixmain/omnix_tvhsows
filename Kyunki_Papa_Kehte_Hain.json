@@ -15,13 +15,23 @@
             "episodes": [
                 {
                     "seasonNumber": "1",
+                    "episodeNumber": "83",
+                    "duration": "22m",
+                    "episodeCode": "S1-E83",
+                    "episodeName": "Christmas Celebration Takes A Twist",
+                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031480/1798268144752190_KYUNKI_PAPA_KEHTE_HAIN_EP_83_landscape_thumb.jpg",
+                    "updateDate": "26-12-2026",
+                    "episodeUrl": "https://serialtvmaza.net/kyunki-papa-kehte-hain-26th-december-2026-today-episode-update/"
+                },
+                {
+                    "seasonNumber": "1",
                     "episodeNumber": "82",
                     "duration": "22m",
                     "episodeCode": "S1-E82",
                     "episodeName": "Amber's Fake Possession Revealed",
                     "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031450/1798133155475565_KYUNKI_PAPA_KEHTE_HAIN_EP_82_landscape_thumb.jpg",
                     "updateDate": "25-12-2026",
-                    "episodeUrl": "https://serialtvmaza.net/kyunki-papa-kehte-hain-25th-december-2026-today-episode-update/"
+                    "episodeUrl": "https://www.sonyliv.com/shows/kyunki-papa-kehte-hain-1790007859/ambers-fake-possession-revealed-1090560675?watch=true"
                 },
                 {
                     "seasonNumber": "1",
