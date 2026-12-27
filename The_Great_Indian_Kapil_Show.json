@@ -2,7 +2,7 @@
     "tvShows": [
         {
             "name": "The Great Indian Kapil Show",
-            "banner": "https://occ-0-4875-2164.1.nflxso.net/dnm/api/v6/MgXQGyNr1xbI8tJSYiMWv5kXg5g/AAAABYuwnozV4lTBUuTOl9T-6q00qmdJ0HlMOIKGeKmnXR2UfmqZmzi9sTtRV4fefQoU_szuN69G1LViWk1GjWU-VUDkdVBtq_WFjksVYLLq76QebIHuGLSg6WhGQQ.webp?r=f96",
+            "banner": "https://occ-0-4875-2164.1.nflxso.net/dnm/api/v6/MgXQGyNr1xbI8tJSYiMWv5kXg5g/AAAABRu08gIW9jpjmPza7vfRg3pwmY8ANFVNznM5JmGFQyfFAam1ZxxCnoxzQhG-kfObTxV8w5tuoVUWC3O7C9395IIDlNE5iG6S_oiJHz0t-WnqsYt6Y2VgqtyTKQ.webp?r=c7b",
             "genre": "Talk Shows, Comedies, Variety TV",
             "rating": "8.2",
             "year": "2026",
@@ -13,6 +13,16 @@
             "ottReleaseDate": "March 30, 2024",
             "description": "Comedian Kapil Sharma hosts this laugh-out-loud variety talk show with celebrity guests, hilarious antics and his signature supporting cast.",
             "episodes": [
+                {
+                    "seasonNumber": "5",
+                    "episodeNumber": "14",
+                    "duration": "1h 6m",
+                    "episodeCode": "S5-E14",
+                    "episodeName": "Theatre Ke Sikandar - Piyush Mishra, Manav Kaul, Rajpal Yadav & Deven Bhojani",
+                    "episodeBanner": "https://occ-0-4875-2164.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVUw9n2igEJplarT4V-H2WezR3eqazPVuEWaBeA_H1DtyZuYf7NWu-qXLzEOInfVRT9hGAfjSerL2mXOEaldlv5aHIe8ThA1bwYH5_Q3mGYh4uU_-pDubNMs.webp?r=65d",
+                    "updateDate": "26-12-2026",
+                    "episodeUrl": ""
+                },
                 {
                     "seasonNumber": "5",
                     "episodeNumber": "13",
@@ -101,16 +111,6 @@
                     "episodeName": "Music Ke Dhurandhar - With Rishabh Rikhiram, Jasmine Sandlas, Satinder Sartaaj and Shashwat Sachdev",
                     "episodeBanner": "https://occ-0-4875-2164.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSkDZl1E07m-TaZvOVyTZW6dvjPbdRVWt0QNzy74n_xyOF_vzhZ7g6P8GtJs_uWRwrC706dyFEffma21GtFsdKt_yy9lEB5FmY_K2gga_75xB9trJikXFBnZ.webp?r=457",
                     "updateDate": "24-10-2026",
-                    "episodeUrl": ""
-                },
-                {
-                    "seasonNumber": "5",
-                    "episodeNumber": "4",
-                    "duration": "1h 4m",
-                    "episodeCode": "S5-E4",
-                    "episodeName": "Royally Funny - Saif Ali Khan and Kareena Kapoor Khan",
-                    "episodeBanner": "https://occ-0-4875-2164.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYENnQvrQ3HZIbA8Oj4Y3WLpMOydnEg7mf3BVnjFqjRVTixcWyiqby0kjuBBIuSyMUsVGFR-R9gZZqElNvir988LkHe2omO2s3xsRz-ktUVSPJEGvEo9v1jr.webp?r=a7a",
-                    "updateDate": "17-10-2026",
                     "episodeUrl": ""
                 },
                 {
