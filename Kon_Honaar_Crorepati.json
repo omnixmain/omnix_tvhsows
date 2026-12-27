@@ -15,6 +15,16 @@
             "episodes": [
                 {
                     "seasonNumber": "5",
+                    "episodeNumber": "66",
+                    "duration": "77m",
+                    "episodeCode": "S5-E66",
+                    "episodeName": "Rahul Sendane's Journey To Victory",
+                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031480/1798268158483190_KON-HONAR-CROREPATI_S05_EP_66_landscape_thumb.jpg",
+                    "updateDate": "26-12-2026",
+                    "episodeUrl": "https://www.sonyliv.com/shows/kon-honaar-crorepati-1790007862/rahul-sendanes-journey-to-victory-1090560671?watch=true"
+                },
+                {
+                    "seasonNumber": "5",
                     "episodeNumber": "65",
                     "duration": "65m",
                     "episodeCode": "S5-E65",
