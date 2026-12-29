@@ -15,6 +15,16 @@
             "episodes": [
                 {
                     "seasonNumber": "18",
+                    "episodeNumber": "91",
+                    "duration": "75m",
+                    "episodeCode": "S18-E91",
+                    "episodeName": "Christina Kapur Claims the Hot Seat!",
+                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031544/179845258121597_KAUN-BANEGA-CROREPATI-S18-EP-91_landscape.png",
+                    "updateDate": "28-12-2026",
+                    "episodeUrl": "https://www.sonyliv.com/shows/kaun-banega-crorepati-1700000195/christina-kapur-claims-the-hot-seat-1090560946?watch=true"
+                },
+                {
+                    "seasonNumber": "18",
                     "episodeNumber": "90",
                     "duration": "74m",
                     "episodeCode": "S18-E90",
