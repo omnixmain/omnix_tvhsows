@@ -10,9 +10,19 @@
             "streaming": "JioHotstar",
             "streamingLogo": "https://img.hotstar.com/image/upload/v1737554969/web-assets/prod/images/rebrand/logo.png",
             "language": "Hindi",
-            "ottReleaseDate": "December 28, 2026",
+            "ottReleaseDate": "December 29, 2026",
             "description": "Radhika is a reserved lawyer who stays away from the spotlight. When fate ties her to Bollywood superstar Krish, their hate-to-love story becomes a hot goss! Watch Oh Humnava - Tum Dena Saath Mera - Hindi Romance Drama serial on JioHotstar now.",
             "episodes": [
+                {
+                    "seasonNumber": "2",
+                    "episodeNumber": "27",
+                    "duration": "24m",
+                    "episodeCode": "S2-E27",
+                    "episodeName": "Rajiv's Shocking Revelation",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/1297/1798507251297-h",
+                    "updateDate": "29-12-2026",
+                    "episodeUrl": "https://serialtvmaza.net/o-humnava-tum-dena-saath-mera-29th-december-2026-today-episode-update/"
+                },
                 {
                     "seasonNumber": "2",
                     "episodeNumber": "26",
