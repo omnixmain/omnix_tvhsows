@@ -15,6 +15,16 @@
             "episodes": [
                 {
                     "seasonNumber": "2",
+                    "episodeNumber": "180",
+                    "duration": "21m",
+                    "episodeCode": "S2-E180",
+                    "episodeName": "Yashoda Confronts Kanha",
+                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031527/179837763014617_Hastinapur-Ke-Veer-Ep-180_landscape_thumb.jpg",
+                    "updateDate": "28-12-2026",
+                    "episodeUrl": "https://serialtvmaza.net/hastinapur-ke-veer-28th-december-2026-today-episode-update/"
+                },
+                {
+                    "seasonNumber": "2",
                     "episodeNumber": "179",
                     "duration": "23m",
                     "episodeCode": "S2-E179",
