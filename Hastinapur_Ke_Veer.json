@@ -15,13 +15,23 @@
             "episodes": [
                 {
                     "seasonNumber": "2",
+                    "episodeNumber": "182",
+                    "duration": "22m",
+                    "episodeCode": "S2-E182",
+                    "episodeName": "Kanha Defeats Trinavat",
+                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031601/1798571063453273_Hastinapur_Ke_Veer_Ep182_landscape_thumb.jpg",
+                    "updateDate": "30-12-2026",
+                    "episodeUrl": "https://serialtvmaza.net/hastinapur-ke-veer-30th-december-2026-today-episode-update/"
+                },
+                {
+                    "seasonNumber": "2",
                     "episodeNumber": "181",
                     "duration": "21m",
                     "episodeCode": "S2-E181",
                     "episodeName": "Kanha To The Rescue!",
                     "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031563/1798474923134283_Hastinapur_Ke_Veer_Ep_181_landscape_thumb.jpg",
                     "updateDate": "29-12-2026",
-                    "episodeUrl": "https://serialtvmaza.net/hastinapur-ke-veer-29th-december-2026-today-episode-update/"
+                    "episodeUrl": "https://www.sonyliv.com/shows/hastinapur-ke-veer-1790007734/kanha-to-the-rescue-1090561013?watch=true"
                 },
                 {
                     "seasonNumber": "2",
