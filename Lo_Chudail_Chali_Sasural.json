@@ -15,6 +15,16 @@
             "episodes": [
                 {
                     "seasonNumber": "1",
+                    "episodeNumber": "36",
+                    "duration": "22m",
+                    "episodeCode": "S1-E36",
+                    "episodeName": "A New Shop Inauguration",
+                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031563/1798474860153283_LO_CHUDAIL_CHALI_SASURAL_EP_36_landscape_thumb.jpg",
+                    "updateDate": "29-12-2026",
+                    "episodeUrl": "https://www.sonyliv.com/shows/lo-chudail-chali-sasural-1790007924/a-new-shop-inauguration-1090561011?watch=true"
+                },
+                {
+                    "seasonNumber": "1",
                     "episodeNumber": "35",
                     "duration": "22m",
                     "episodeCode": "S1-E35",
