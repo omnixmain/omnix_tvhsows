@@ -15,13 +15,23 @@
             "episodes": [
                 {
                     "seasonNumber": "50",
+                    "episodeNumber": "4906",
+                    "duration": "16m",
+                    "episodeCode": "S50-E4906",
+                    "episodeName": "Tapu And Sonu Take Charge Of Bhide's Plan",
+                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031572/1798528354763294_TMKOC-EP-4906_landscape.png",
+                    "updateDate": "29-12-2026",
+                    "episodeUrl": "https://serialtvmaza.net/taarak-mehta-ka-ooltah-chashmah-29th-december-2026-today-episode-update/"
+                },
+                {
+                    "seasonNumber": "50",
                     "episodeNumber": "4905",
                     "duration": "21m",
                     "episodeCode": "S50-E4905",
                     "episodeName": "Gokuldham Celebrates Victory Over Cybercrime",
                     "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031554/1798460774987835_Taarak_Mehta_Ka_Oolta_Chashmah_4905_landscape_thumb.jpg",
                     "updateDate": "28-12-2026",
-                    "episodeUrl": "https://serialtvmaza.net/taarak-mehta-ka-ooltah-chashmah-28th-december-2026-today-episode-update/"
+                    "episodeUrl": "https://www.sonyliv.com/shows/taarak-mehta-ka-ooltah-chashmah-1700000084/gokuldham-celebrates-victory-over-cybercrime-1090560952?watch=true"
                 },
                 {
                     "seasonNumber": "50",
@@ -3412,16 +3422,6 @@
                     "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000011853/1764245329523427_Taarak_Mehta_Ka_Oolta_Chashmah_4566_landscape.jpg",
                     "updateDate": "27-11-2025",
                     "episodeUrl": "https://www.sonyliv.com/shows/taarak-mehta-ka-ooltah-chashmah-1700000084/cycle-ki-kundli-1090496210?watch=true"
-                },
-                {
-                    "seasonNumber": "46",
-                    "episodeNumber": "4565",
-                    "duration": "18m",
-                    "episodeCode": "S46-E4565",
-                    "episodeName": "Cycle Ka Raaz",
-                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000011810/1764155604553479_Taarak_Mehta_Ka_Oolta_Chashmah_4565_landscape.jpg",
-                    "updateDate": "26-11-2025",
-                    "episodeUrl": "https://www.sonyliv.com/shows/taarak-mehta-ka-ooltah-chashmah-1700000084/cycle-ka-raaz-1090495971?watch=true"
                 },
                 {
                     "seasonNumber": "46",
