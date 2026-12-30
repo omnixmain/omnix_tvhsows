@@ -10,9 +10,19 @@
             "streaming": "JioHotstar",
             "streamingLogo": "https://img.hotstar.com/image/upload/v1737554969/web-assets/prod/images/rebrand/logo.png",
             "language": "Hindi",
-            "ottReleaseDate": "December 29, 2026",
+            "ottReleaseDate": "December 30, 2026",
             "description": "Ten couples, one house and seven weeks of relationship reality checks! With parents in the picture, will love win or will the pressure cooker explode? Watch Pyaar Ka Pressure Cooker - Hindi Reality Family serial on JioHotstar now.",
             "episodes": [
+                {
+                    "seasonNumber": "1",
+                    "episodeNumber": "9",
+                    "duration": "1h 12m",
+                    "episodeCode": "S1-E9",
+                    "episodeName": "Shilpa Lights Up Bollywood Night",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/8541/1798528018541-h",
+                    "updateDate": "29-12-2026",
+                    "episodeUrl": "https://serialtvmaza.net/pyaar-ka-pressure-cooker-29th-december-2026-today-episode-update/"
+                },
                 {
                     "seasonNumber": "1",
                     "episodeNumber": "8",
