@@ -15,13 +15,23 @@
             "episodes": [
                 {
                     "seasonNumber": "15",
+                    "episodeNumber": "1430",
+                    "duration": "22m",
+                    "episodeCode": "S15-E1430",
+                    "episodeName": "Tiger's Nefarious Plan",
+                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031646/17986555182393_PUSHPA_IMPOSSIBLE_EP_1430_landscape_thumb.jpg",
+                    "updateDate": "31-12-2026",
+                    "episodeUrl": "https://serialtvmaza.net/pushpa-impossible-31st-december-2026-today-episode-update/"
+                },
+                {
+                    "seasonNumber": "15",
                     "episodeNumber": "1429",
                     "duration": "22m",
                     "episodeCode": "S15-E1429",
                     "episodeName": "Shanaya Faces An Ultimatum",
                     "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031601/1798571009613273_PUSHPA_IMPOSSIBLE_EP_1429_landscape_thumb.jpg",
                     "updateDate": "30-12-2026",
-                    "episodeUrl": "https://serialtvmaza.net/pushpa-impossible-30th-december-2026-today-episode-update/"
+                    "episodeUrl": "https://www.sonyliv.com/shows/pushpa-impossible-1700000921/shanaya-faces-an-ultimatum-1090561113?watch=true"
                 },
                 {
                     "seasonNumber": "15",
