@@ -15,13 +15,23 @@
             "episodes": [
                 {
                     "seasonNumber": "50",
+                    "episodeNumber": "4908",
+                    "duration": "21m",
+                    "episodeCode": "S50-E4908",
+                    "episodeName": "Jethalal's Morning Takes A Twist",
+                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031663/179871575189942_Taarak_Mehta_Ka_Oolta_Chashmah_4908_landscape_thumb.jpg",
+                    "updateDate": "31-12-2026",
+                    "episodeUrl": "https://serialtvmaza.net/taarak-mehta-ka-ooltah-chashmah-31st-december-2026-today-episode-update/"
+                },
+                {
+                    "seasonNumber": "50",
                     "episodeNumber": "4907",
                     "duration": "13m",
                     "episodeCode": "S50-E4907",
                     "episodeName": "Christmas Celebrations And Vacation Plans",
                     "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031633/1798641592864695_Taarak_Mehta_Ka_Oolta_Chashmah_4907_landscape_thumb.jpg",
                     "updateDate": "30-12-2026",
-                    "episodeUrl": "https://serialtvmaza.net/taarak-mehta-ka-ooltah-chashmah-30th-december-2026-today-episode-update/"
+                    "episodeUrl": "https://www.sonyliv.com/shows/taarak-mehta-ka-ooltah-chashmah-1700000084/christmas-celebrations-and-vacation-plans-1090561133?watch=true"
                 },
                 {
                     "seasonNumber": "50",
