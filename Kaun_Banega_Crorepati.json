@@ -15,11 +15,21 @@
             "episodes": [
                 {
                     "seasonNumber": "18",
+                    "episodeNumber": "95",
+                    "duration": "81m",
+                    "episodeCode": "S18-E95",
+                    "episodeName": "A New Year With The Golmaal Gang",
+                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031685/179880652557074_KAUN-BANEGA-CROREPATI-S18-EP-95_landscape_thumb.jpg",
+                    "updateDate": "01-01-2027",
+                    "episodeUrl": "https://www.sonyliv.com/shows/kaun-banega-crorepati-1700000195/a-new-year-with-the-golmaal-gang-1090561286?watch=true"
+                },
+                {
+                    "seasonNumber": "18",
                     "episodeNumber": "94",
                     "duration": "89m",
                     "episodeCode": "S18-E94",
                     "episodeName": "Golmaal Team Is In The House",
-                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031656/1798710597934550_KAUN-BANEGA-CROREPATI-S18-EP-94_landscape_thumb.jpg",
+                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031685/179880652557074_KAUN-BANEGA-CROREPATI-S18-EP-95_landscape_thumb.jpg",
                     "updateDate": "31-12-2026",
                     "episodeUrl": "https://www.sonyliv.com/shows/kaun-banega-crorepati-1700000195/golmaal-team-is-in-the-house-1090561202?watch=true"
                 },
