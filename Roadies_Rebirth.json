@@ -10,9 +10,19 @@
             "streaming": "JioHotstar",
             "streamingLogo": "https://img.hotstar.com/image/upload/v1737554969/web-assets/prod/images/rebrand/logo.png",
             "language": "Hindi",
-            "ottReleaseDate": "January 01, 2027",
+            "ottReleaseDate": "January 02, 2027",
             "description": "A new era begins as Roadies returns with Rebirth! 6 Gang Leaders, 2 gangs and the ultimate OGs vs NewGs showdown. Who will rule the road? Watch Roadies - Rebirth - Hindi Reality Adventure serial on JioHotstar now.",
             "episodes": [
+                {
+                    "seasonNumber": "21",
+                    "episodeNumber": "23",
+                    "duration": "1h 26m",
+                    "episodeCode": "S21-E23",
+                    "episodeName": "Do Dhaari Talwar",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/6947/1798792786947-h",
+                    "updateDate": "01-01-2027",
+                    "episodeUrl": "https://serialtvmaza.net/mtv-roadies-rebirth-1st-january-2027-today-episode-update/"
+                },
                 {
                     "seasonNumber": "21",
                     "episodeNumber": "22",
