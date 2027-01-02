@@ -15,6 +15,16 @@
             "episodes": [
                 {
                     "seasonNumber": "1",
+                    "episodeNumber": "39",
+                    "duration": "22m",
+                    "episodeCode": "S1-E39",
+                    "episodeName": "A New Year Dilemma",
+                    "episodeBanner": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031673/1798740372167980_LO_CHUDAIL_CHALI_SASURAL_EP_39_landscape_thumb.jpg",
+                    "updateDate": "01-01-2027",
+                    "episodeUrl": "https://www.sonyliv.com/shows/lo-chudail-chali-sasural-1790007924/a-new-year-dilemma-1090561294?watch=true"
+                },
+                {
+                    "seasonNumber": "1",
                     "episodeNumber": "38",
                     "duration": "22m",
                     "episodeCode": "S1-E38",
