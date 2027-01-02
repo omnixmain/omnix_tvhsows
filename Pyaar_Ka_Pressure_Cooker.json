@@ -10,9 +10,19 @@
             "streaming": "JioHotstar",
             "streamingLogo": "https://img.hotstar.com/image/upload/v1737554969/web-assets/prod/images/rebrand/logo.png",
             "language": "Hindi",
-            "ottReleaseDate": "January 01, 2027",
+            "ottReleaseDate": "January 02, 2027",
             "description": "Ten couples, one house and seven weeks of relationship reality checks! With parents in the picture, will love win or will the pressure cooker explode? Watch Pyaar Ka Pressure Cooker - Hindi Reality Family serial on JioHotstar now.",
             "episodes": [
+                {
+                    "seasonNumber": "1",
+                    "episodeNumber": "12",
+                    "duration": "1h 2m",
+                    "episodeCode": "S1-E12",
+                    "episodeName": "Love, Trust and New Beginnings",
+                    "episodeBanner": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/5835/1798785005835-h",
+                    "updateDate": "01-01-2027",
+                    "episodeUrl": "https://serialtvmaza.net/pyaar-ka-pressure-cooker-1st-january-2027-today-episode-update/"
+                },
                 {
                     "seasonNumber": "1",
                     "episodeNumber": "11",
